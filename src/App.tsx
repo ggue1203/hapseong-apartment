@@ -1,5 +1,6 @@
 import { useLayout } from './hooks/useLayout';
 import { TABS, go, useRoute } from './nav';
+import { Practice } from './screens/Practice';
 
 function Screen({ tab }: { tab: string }) {
   return <div className="page"><h1 className="page-title">{TABS.find(t => t.id === tab)?.label}</h1><p className="muted">준비 중</p></div>;
@@ -7,7 +8,7 @@ function Screen({ tab }: { tab: string }) {
 
 export default function App() {
   const layout = useLayout();
-  const { tab } = useRoute();
+  const { tab, params } = useRoute();
   return (
     <div className={`app app-${layout}`}>
       <nav className="nav" aria-label="메뉴">
@@ -20,7 +21,7 @@ export default function App() {
         ))}
       </nav>
       <main className="main">
-        <Screen tab={tab} />
+        {tab === 'practice' ? <Practice key={params.toString()} params={params} /> : <Screen tab={tab} />}
       </main>
     </div>
   );

@@ -21,13 +21,13 @@
   :root:not([data-theme="light"]) {
     --bg: #141822; --card: #1d2230; --fg: #eceef3; --muted: #9aa0ad; --line: #2e3445;
     --accent: #ffcf5a; --accent-fg: #1d2333; --ok: #4fc883; --ok-bg: #173325; --bad: #ff7a6e; --bad-bg: #3a1d1b;
-    --dark-window: #333a4c; --struct-bg: #f7f5f0; color-scheme: dark;
+    --dark-window: #333a4c; --struct-bg: #ffffff; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #141822; --card: #1d2230; --fg: #eceef3; --muted: #9aa0ad; --line: #2e3445;
   --accent: #ffcf5a; --accent-fg: #1d2333; --ok: #4fc883; --ok-bg: #173325; --bad: #ff7a6e; --bad-bg: #3a1d1b;
-  --dark-window: #333a4c; --struct-bg: #f7f5f0; color-scheme: dark;
+  --dark-window: #333a4c; --struct-bg: #ffffff; color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }

@@ -24,7 +24,7 @@ const GROUPS: { label: string; ids: string[]; note: string }[] = [
 ];
 
 export function MockExam() {
-  const [run, setRunState] = useState<Run | null>(loadRun);
+  const [run, setRunState] = useState<Run | null>(null);
   const [finished, setFinished] = useState<Run | null>(null);
   const setRun = (r: Run | null) => { setRunState(r); saveRun(r); };
 

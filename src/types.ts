@@ -18,6 +18,7 @@ export type Basic = {
   id: string;
   category: BasicCategory;
   name: string;
+  answer: string;
   aliases: string[];
   code3?: string;
   code1?: string;
@@ -28,5 +29,5 @@ export type Basic = {
 
 export type QuestionMode = 'drug-id' | 'basic-name' | 'basic-draw' | 'peptide-draw';
 
-export type ExamItem = { no: number; ref: string; mode: QuestionMode };
+export type ExamItem = { no: number; ref: string; mode: QuestionMode; prompt?: string };
 export type Exam = { id: string; title: string; kind: 'drug' | 'basic'; items: ExamItem[] };

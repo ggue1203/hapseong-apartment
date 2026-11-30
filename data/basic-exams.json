@@ -1,0 +1,1804 @@
+[
+ {
+  "id": "basic-A",
+  "title": "구조암기 예비시험 A형",
+  "kind": "basic",
+  "items": [
+   {
+    "no": 1,
+    "ref": "b001",
+    "mode": "basic-name"
+   },
+   {
+    "no": 2,
+    "ref": "b002",
+    "mode": "basic-name"
+   },
+   {
+    "no": 3,
+    "ref": "b003",
+    "mode": "basic-name"
+   },
+   {
+    "no": 4,
+    "ref": "b004",
+    "mode": "basic-name"
+   },
+   {
+    "no": 5,
+    "ref": "b005",
+    "mode": "basic-name"
+   },
+   {
+    "no": 6,
+    "ref": "b006",
+    "mode": "basic-name"
+   },
+   {
+    "no": 7,
+    "ref": "b007",
+    "mode": "basic-name"
+   },
+   {
+    "no": 8,
+    "ref": "b008",
+    "mode": "basic-name"
+   },
+   {
+    "no": 9,
+    "ref": "b009",
+    "mode": "basic-name"
+   },
+   {
+    "no": 10,
+    "ref": "b010",
+    "mode": "basic-name"
+   },
+   {
+    "no": 11,
+    "ref": "b011",
+    "mode": "basic-name"
+   },
+   {
+    "no": 12,
+    "ref": "b012",
+    "mode": "basic-name"
+   },
+   {
+    "no": 13,
+    "ref": "b013",
+    "mode": "basic-name"
+   },
+   {
+    "no": 14,
+    "ref": "b014",
+    "mode": "basic-name"
+   },
+   {
+    "no": 15,
+    "ref": "b015",
+    "mode": "basic-name"
+   },
+   {
+    "no": 16,
+    "ref": "b016",
+    "mode": "basic-name"
+   },
+   {
+    "no": 17,
+    "ref": "b017",
+    "mode": "basic-name"
+   },
+   {
+    "no": 18,
+    "ref": "b018",
+    "mode": "basic-name"
+   },
+   {
+    "no": 19,
+    "ref": "b019",
+    "mode": "basic-name"
+   },
+   {
+    "no": 20,
+    "ref": "b020",
+    "mode": "basic-name"
+   },
+   {
+    "no": 21,
+    "ref": "b021",
+    "mode": "basic-name"
+   },
+   {
+    "no": 22,
+    "ref": "b022",
+    "mode": "basic-name"
+   },
+   {
+    "no": 23,
+    "ref": "b023",
+    "mode": "basic-name"
+   },
+   {
+    "no": 24,
+    "ref": "b024",
+    "mode": "basic-name"
+   },
+   {
+    "no": 25,
+    "ref": "b025",
+    "mode": "basic-name"
+   },
+   {
+    "no": 26,
+    "ref": "b026",
+    "mode": "basic-name"
+   },
+   {
+    "no": 27,
+    "ref": "b027",
+    "mode": "basic-name"
+   },
+   {
+    "no": 28,
+    "ref": "b028",
+    "mode": "basic-name"
+   },
+   {
+    "no": 29,
+    "ref": "b029",
+    "mode": "basic-name"
+   },
+   {
+    "no": 30,
+    "ref": "b030",
+    "mode": "basic-name"
+   },
+   {
+    "no": 31,
+    "ref": "b031",
+    "mode": "basic-name"
+   },
+   {
+    "no": 32,
+    "ref": "b032",
+    "mode": "basic-name"
+   },
+   {
+    "no": 33,
+    "ref": "b033",
+    "mode": "basic-name"
+   },
+   {
+    "no": 34,
+    "ref": "b034",
+    "mode": "basic-name"
+   },
+   {
+    "no": 35,
+    "ref": "b035",
+    "mode": "basic-name"
+   },
+   {
+    "no": 36,
+    "ref": "b036",
+    "mode": "basic-name"
+   },
+   {
+    "no": 37,
+    "ref": "b037",
+    "mode": "basic-name"
+   },
+   {
+    "no": 38,
+    "ref": "b038",
+    "mode": "basic-name"
+   },
+   {
+    "no": 39,
+    "ref": "b039",
+    "mode": "basic-name"
+   },
+   {
+    "no": 40,
+    "ref": "b040",
+    "mode": "basic-name"
+   },
+   {
+    "no": 41,
+    "ref": "b041",
+    "mode": "basic-name"
+   },
+   {
+    "no": 42,
+    "ref": "b042",
+    "mode": "basic-name"
+   },
+   {
+    "no": 43,
+    "ref": "b043",
+    "mode": "basic-name"
+   },
+   {
+    "no": 44,
+    "ref": "b044",
+    "mode": "basic-name"
+   },
+   {
+    "no": 45,
+    "ref": "b045",
+    "mode": "basic-name"
+   },
+   {
+    "no": 46,
+    "ref": "b046",
+    "mode": "basic-name"
+   },
+   {
+    "no": 47,
+    "ref": "b047",
+    "mode": "basic-name"
+   },
+   {
+    "no": 48,
+    "ref": "b048",
+    "mode": "basic-name"
+   },
+   {
+    "no": 49,
+    "ref": "b049",
+    "mode": "basic-name"
+   },
+   {
+    "no": 50,
+    "ref": "b050",
+    "mode": "basic-name"
+   },
+   {
+    "no": 51,
+    "ref": "b051",
+    "mode": "basic-name"
+   },
+   {
+    "no": 52,
+    "ref": "b052",
+    "mode": "basic-name"
+   },
+   {
+    "no": 53,
+    "ref": "b053",
+    "mode": "basic-name"
+   },
+   {
+    "no": 54,
+    "ref": "b054",
+    "mode": "basic-name"
+   },
+   {
+    "no": 55,
+    "ref": "b055",
+    "mode": "basic-name"
+   },
+   {
+    "no": 56,
+    "ref": "b056",
+    "mode": "basic-name"
+   },
+   {
+    "no": 57,
+    "ref": "b057",
+    "mode": "basic-name"
+   },
+   {
+    "no": 58,
+    "ref": "b058",
+    "mode": "basic-name"
+   },
+   {
+    "no": 59,
+    "ref": "b059",
+    "mode": "basic-name"
+   },
+   {
+    "no": 60,
+    "ref": "b060",
+    "mode": "basic-name"
+   },
+   {
+    "no": 61,
+    "ref": "b061",
+    "mode": "basic-name"
+   },
+   {
+    "no": 62,
+    "ref": "b062",
+    "mode": "basic-name"
+   },
+   {
+    "no": 63,
+    "ref": "b063",
+    "mode": "basic-name"
+   },
+   {
+    "no": 64,
+    "ref": "b064",
+    "mode": "basic-name"
+   },
+   {
+    "no": 65,
+    "ref": "b065",
+    "mode": "basic-name"
+   },
+   {
+    "no": 66,
+    "ref": "b066",
+    "mode": "basic-name"
+   },
+   {
+    "no": 67,
+    "ref": "b067",
+    "mode": "basic-name"
+   },
+   {
+    "no": 68,
+    "ref": "b068",
+    "mode": "basic-name"
+   },
+   {
+    "no": 69,
+    "ref": "b069",
+    "mode": "basic-name"
+   },
+   {
+    "no": 70,
+    "ref": "b070",
+    "mode": "basic-name"
+   },
+   {
+    "no": 71,
+    "ref": "b071",
+    "mode": "basic-name"
+   },
+   {
+    "no": 72,
+    "ref": "b072",
+    "mode": "basic-name"
+   },
+   {
+    "no": 73,
+    "ref": "b073",
+    "mode": "basic-name"
+   },
+   {
+    "no": 74,
+    "ref": "b074",
+    "mode": "basic-name"
+   },
+   {
+    "no": 75,
+    "ref": "b075",
+    "mode": "basic-name"
+   },
+   {
+    "no": 76,
+    "ref": "b076",
+    "mode": "basic-name"
+   },
+   {
+    "no": 77,
+    "ref": "b077",
+    "mode": "basic-name"
+   },
+   {
+    "no": 78,
+    "ref": "b078",
+    "mode": "basic-name"
+   },
+   {
+    "no": 79,
+    "ref": "b079",
+    "mode": "basic-draw",
+    "prompt": "Thionyl chloride"
+   },
+   {
+    "no": 80,
+    "ref": "b080",
+    "mode": "basic-draw",
+    "prompt": "Fumarate"
+   },
+   {
+    "no": 81,
+    "ref": "b081",
+    "mode": "basic-draw",
+    "prompt": "Valine"
+   },
+   {
+    "no": 82,
+    "ref": "b082",
+    "mode": "basic-draw",
+    "prompt": "Tetrahydrothiophene"
+   },
+   {
+    "no": 83,
+    "ref": "b083",
+    "mode": "basic-draw",
+    "prompt": "Diethyl carbonate"
+   },
+   {
+    "no": 84,
+    "ref": "b084",
+    "mode": "basic-draw",
+    "prompt": "Guanosine"
+   },
+   {
+    "no": 85,
+    "ref": "b085",
+    "mode": "basic-draw",
+    "prompt": "Phenothiazine"
+   },
+   {
+    "no": 86,
+    "ref": "b086",
+    "mode": "basic-draw",
+    "prompt": "Pyrrolidine"
+   },
+   {
+    "no": 87,
+    "ref": "b087",
+    "mode": "basic-draw",
+    "prompt": "Phenylalanine"
+   },
+   {
+    "no": 88,
+    "ref": "b088",
+    "mode": "basic-draw",
+    "prompt": "Coumarin"
+   },
+   {
+    "no": 89,
+    "ref": "b089",
+    "mode": "basic-draw",
+    "prompt": "dCMP (2'-deoxycytidine 5'-monophosphate)"
+   },
+   {
+    "no": 90,
+    "ref": "b090",
+    "mode": "basic-draw",
+    "prompt": "Histamine"
+   },
+   {
+    "no": 91,
+    "ref": "b091",
+    "mode": "basic-draw",
+    "prompt": "Benzothiazole"
+   },
+   {
+    "no": 92,
+    "ref": "b092",
+    "mode": "basic-draw",
+    "prompt": "Cinnamic acid"
+   },
+   {
+    "no": 93,
+    "ref": "b093",
+    "mode": "basic-draw",
+    "prompt": "Guanidine"
+   },
+   {
+    "no": 94,
+    "ref": "b094",
+    "mode": "basic-draw",
+    "prompt": "Morpholine"
+   },
+   {
+    "no": 95,
+    "ref": "b095",
+    "mode": "basic-draw",
+    "prompt": "Methionine"
+   },
+   {
+    "no": 96,
+    "ref": "b096",
+    "mode": "basic-draw",
+    "prompt": "Malate (malic acid)"
+   },
+   {
+    "no": 97,
+    "ref": "b097",
+    "mode": "basic-draw",
+    "prompt": "Imine"
+   },
+   {
+    "no": 98,
+    "ref": "b098",
+    "mode": "basic-draw",
+    "prompt": "Isoleucine"
+   },
+   {
+    "no": 99,
+    "ref": "b099",
+    "mode": "basic-draw",
+    "prompt": "Sulfone"
+   },
+   {
+    "no": 100,
+    "ref": "b100",
+    "mode": "basic-draw",
+    "prompt": "4H-Pyran"
+   },
+   {
+    "no": 101,
+    "ref": "b101",
+    "mode": "basic-draw",
+    "prompt": "Gly (3자리 코드)"
+   },
+   {
+    "no": 102,
+    "ref": "b102",
+    "mode": "basic-draw",
+    "prompt": "Pteridine"
+   },
+   {
+    "no": 103,
+    "ref": "b103",
+    "mode": "basic-draw",
+    "prompt": "Hydrazone"
+   },
+   {
+    "no": 104,
+    "ref": "b104",
+    "mode": "basic-draw",
+    "prompt": "β-Lactam 항생제 골격 (penicillin core)"
+   },
+   {
+    "no": 105,
+    "ref": "b105",
+    "mode": "basic-draw",
+    "prompt": "Barbital"
+   },
+   {
+    "no": 106,
+    "ref": "b106",
+    "mode": "basic-draw",
+    "prompt": "Urea"
+   },
+   {
+    "no": 107,
+    "ref": "b107",
+    "mode": "basic-draw",
+    "prompt": "Carbamic acid"
+   },
+   {
+    "no": 108,
+    "ref": "b108",
+    "mode": "basic-draw",
+    "prompt": "dTMP (thymidine 5'-monophosphate)"
+   },
+   {
+    "no": 109,
+    "ref": "b109",
+    "mode": "basic-draw",
+    "prompt": "Purine"
+   },
+   {
+    "no": 110,
+    "ref": "b110",
+    "mode": "basic-draw",
+    "prompt": "Adenosine"
+   },
+   {
+    "no": 111,
+    "ref": "b111",
+    "mode": "basic-draw",
+    "prompt": "Pyruvic acid"
+   },
+   {
+    "no": 112,
+    "ref": "b112",
+    "mode": "basic-draw",
+    "prompt": "Cepha 계열의 골격 (cephalosporin core)"
+   },
+   {
+    "no": 113,
+    "ref": "b113",
+    "mode": "basic-draw",
+    "prompt": "Isoxazole"
+   },
+   {
+    "no": 114,
+    "ref": "b114",
+    "mode": "basic-draw",
+    "prompt": "Imide"
+   },
+   {
+    "no": 115,
+    "ref": "b115",
+    "mode": "basic-draw",
+    "prompt": "Thiourea"
+   },
+   {
+    "no": 116,
+    "ref": "b116",
+    "mode": "basic-draw",
+    "prompt": "Adrenaline (epinephrine)"
+   },
+   {
+    "no": 117,
+    "ref": "b117",
+    "mode": "basic-draw",
+    "prompt": "Arginine"
+   },
+   {
+    "no": 118,
+    "ref": "b118",
+    "mode": "basic-draw",
+    "prompt": "Iminium salt"
+   },
+   {
+    "no": 119,
+    "ref": "b119",
+    "mode": "basic-draw",
+    "prompt": "Pyrimidine"
+   },
+   {
+    "no": 120,
+    "ref": "b120",
+    "mode": "basic-draw",
+    "prompt": "Thymidine"
+   },
+   {
+    "no": 121,
+    "ref": "b121",
+    "mode": "basic-draw",
+    "prompt": "Acetylcholine"
+   },
+   {
+    "no": 122,
+    "ref": "b122",
+    "mode": "basic-draw",
+    "prompt": "DOPA (3,4-dihydroxy-L-phenylalanine)"
+   },
+   {
+    "no": 123,
+    "ref": "b123",
+    "mode": "basic-draw",
+    "prompt": "Isocyanate"
+   },
+   {
+    "no": 124,
+    "ref": "b124",
+    "mode": "basic-draw",
+    "prompt": "Sodium nitrate"
+   },
+   {
+    "no": 125,
+    "ref": "b125",
+    "mode": "basic-draw",
+    "prompt": "PABA (p-aminobenzoic acid)"
+   },
+   {
+    "no": 126,
+    "ref": "b126",
+    "mode": "basic-draw",
+    "prompt": "Pyrazolidine"
+   },
+   {
+    "no": 127,
+    "ref": "b127",
+    "mode": "basic-draw",
+    "prompt": "Lactam (δ-lactam, 6원환)"
+   },
+   {
+    "no": 128,
+    "ref": "b128",
+    "mode": "basic-draw",
+    "prompt": "Maleate (maleic acid)"
+   },
+   {
+    "no": 129,
+    "ref": "b129",
+    "mode": "basic-draw",
+    "prompt": "Catechol"
+   },
+   {
+    "no": 130,
+    "ref": "b130",
+    "mode": "basic-draw",
+    "prompt": "dGMP (2'-deoxyguanosine 5'-monophosphate)"
+   },
+   {
+    "no": 131,
+    "ref": "b131",
+    "mode": "basic-draw",
+    "prompt": "Ethyl chloroformate"
+   },
+   {
+    "no": 132,
+    "ref": "b132",
+    "mode": "basic-draw",
+    "prompt": "Pyrazole"
+   },
+   {
+    "no": 133,
+    "ref": "b133",
+    "mode": "basic-draw",
+    "prompt": "Asp (3자리 코드)"
+   },
+   {
+    "no": 134,
+    "ref": "b134",
+    "mode": "basic-draw",
+    "prompt": "Glucose (D-glucose)"
+   },
+   {
+    "no": 135,
+    "ref": "b135",
+    "mode": "basic-draw",
+    "prompt": "Benzophenone"
+   },
+   {
+    "no": 136,
+    "ref": "b136",
+    "mode": "basic-draw",
+    "prompt": "Xanthene"
+   },
+   {
+    "no": 137,
+    "ref": "b137",
+    "mode": "basic-draw",
+    "prompt": "Benzofuran"
+   },
+   {
+    "no": 138,
+    "ref": "b138",
+    "mode": "basic-draw",
+    "prompt": "Sulfoxide"
+   },
+   {
+    "no": 139,
+    "ref": "b139",
+    "mode": "basic-draw",
+    "prompt": "1,2-Thiazine"
+   },
+   {
+    "no": 140,
+    "ref": "b140",
+    "mode": "basic-draw",
+    "prompt": "Thymine"
+   },
+   {
+    "no": 141,
+    "ref": "b141",
+    "mode": "basic-draw",
+    "prompt": "Acetone"
+   },
+   {
+    "no": 142,
+    "ref": "b142",
+    "mode": "basic-draw",
+    "prompt": "Pyrrole"
+   },
+   {
+    "no": 143,
+    "ref": "b143",
+    "mode": "basic-draw",
+    "prompt": "A (1자리 코드)"
+   },
+   {
+    "no": 144,
+    "ref": "b144",
+    "mode": "basic-draw",
+    "prompt": "P (1자리 코드)"
+   },
+   {
+    "no": 145,
+    "ref": "b145",
+    "mode": "basic-draw",
+    "prompt": "Thiazole"
+   },
+   {
+    "no": 146,
+    "ref": "b146",
+    "mode": "basic-draw",
+    "prompt": "2-Thiapiperidine"
+   },
+   {
+    "no": 147,
+    "ref": "b147",
+    "mode": "basic-draw",
+    "prompt": "Citrate (citric acid)"
+   },
+   {
+    "no": 148,
+    "ref": "b148",
+    "mode": "basic-draw",
+    "prompt": "β-Keto acid"
+   },
+   {
+    "no": 149,
+    "ref": "b149",
+    "mode": "basic-draw",
+    "prompt": "Allyl"
+   },
+   {
+    "no": 150,
+    "ref": "b150",
+    "mode": "basic-draw",
+    "prompt": "3H-1,4-Benzodiazepine"
+   },
+   {
+    "no": 151,
+    "ref": "b151",
+    "mode": "basic-draw",
+    "prompt": "Benzyl"
+   },
+   {
+    "no": 152,
+    "ref": "b152",
+    "mode": "basic-draw",
+    "prompt": "Uracil"
+   },
+   {
+    "no": 153,
+    "ref": "b153",
+    "mode": "basic-draw",
+    "prompt": "Cytidine"
+   },
+   {
+    "no": 154,
+    "ref": "b154",
+    "mode": "basic-draw",
+    "prompt": "1,2,4-Triazole"
+   },
+   {
+    "no": 155,
+    "ref": "b155",
+    "mode": "basic-draw",
+    "prompt": "Piperazine"
+   },
+   {
+    "no": 156,
+    "ref": "b156",
+    "mode": "basic-draw",
+    "prompt": "Naphthalene"
+   },
+   {
+    "no": 157,
+    "ref": "b157",
+    "mode": "basic-draw",
+    "prompt": "Piperidine"
+   },
+   {
+    "no": 158,
+    "ref": "b158",
+    "mode": "basic-draw",
+    "prompt": "Hydantoin"
+   },
+   {
+    "no": 159,
+    "ref": "b159",
+    "mode": "basic-draw",
+    "prompt": "Oxalic acid"
+   },
+   {
+    "no": 160,
+    "ref": "b160",
+    "mode": "basic-draw",
+    "prompt": "Leu (3자리 코드)"
+   },
+   {
+    "no": 161,
+    "ref": "b161",
+    "mode": "peptide-draw",
+    "prompt": "NH2-GAD-CO2H"
+   },
+   {
+    "no": 162,
+    "ref": "b162",
+    "mode": "peptide-draw",
+    "prompt": "NH2-SKF-CO2H"
+   }
+  ]
+ },
+ {
+  "id": "basic-B",
+  "title": "구조암기 예비시험 B형",
+  "kind": "basic",
+  "items": [
+   {
+    "no": 1,
+    "ref": "b147",
+    "mode": "basic-name"
+   },
+   {
+    "no": 2,
+    "ref": "b136",
+    "mode": "basic-name"
+   },
+   {
+    "no": 3,
+    "ref": "b097",
+    "mode": "basic-name"
+   },
+   {
+    "no": 4,
+    "ref": "b082",
+    "mode": "basic-name"
+   },
+   {
+    "no": 5,
+    "ref": "b115",
+    "mode": "basic-name"
+   },
+   {
+    "no": 6,
+    "ref": "b157",
+    "mode": "basic-name"
+   },
+   {
+    "no": 7,
+    "ref": "b131",
+    "mode": "basic-name"
+   },
+   {
+    "no": 8,
+    "ref": "b156",
+    "mode": "basic-name"
+   },
+   {
+    "no": 9,
+    "ref": "b138",
+    "mode": "basic-name"
+   },
+   {
+    "no": 10,
+    "ref": "b159",
+    "mode": "basic-name"
+   },
+   {
+    "no": 11,
+    "ref": "b096",
+    "mode": "basic-name"
+   },
+   {
+    "no": 12,
+    "ref": "b145",
+    "mode": "basic-name"
+   },
+   {
+    "no": 13,
+    "ref": "b114",
+    "mode": "basic-name"
+   },
+   {
+    "no": 14,
+    "ref": "b099",
+    "mode": "basic-name"
+   },
+   {
+    "no": 15,
+    "ref": "b113",
+    "mode": "basic-name"
+   },
+   {
+    "no": 16,
+    "ref": "b085",
+    "mode": "basic-name"
+   },
+   {
+    "no": 17,
+    "ref": "b139",
+    "mode": "basic-name"
+   },
+   {
+    "no": 18,
+    "ref": "b106",
+    "mode": "basic-name"
+   },
+   {
+    "no": 19,
+    "ref": "b089",
+    "mode": "basic-name"
+   },
+   {
+    "no": 20,
+    "ref": "b100",
+    "mode": "basic-name"
+   },
+   {
+    "no": 21,
+    "ref": "b144",
+    "mode": "basic-name"
+   },
+   {
+    "no": 22,
+    "ref": "b149",
+    "mode": "basic-name"
+   },
+   {
+    "no": 23,
+    "ref": "b105",
+    "mode": "basic-name"
+   },
+   {
+    "no": 24,
+    "ref": "b079",
+    "mode": "basic-name"
+   },
+   {
+    "no": 25,
+    "ref": "b112",
+    "mode": "basic-name"
+   },
+   {
+    "no": 26,
+    "ref": "b128",
+    "mode": "basic-name"
+   },
+   {
+    "no": 27,
+    "ref": "b124",
+    "mode": "basic-name"
+   },
+   {
+    "no": 28,
+    "ref": "b121",
+    "mode": "basic-name"
+   },
+   {
+    "no": 29,
+    "ref": "b109",
+    "mode": "basic-name"
+   },
+   {
+    "no": 30,
+    "ref": "b086",
+    "mode": "basic-name"
+   },
+   {
+    "no": 31,
+    "ref": "b127",
+    "mode": "basic-name"
+   },
+   {
+    "no": 32,
+    "ref": "b125",
+    "mode": "basic-name"
+   },
+   {
+    "no": 33,
+    "ref": "b123",
+    "mode": "basic-name"
+   },
+   {
+    "no": 34,
+    "ref": "b094",
+    "mode": "basic-name"
+   },
+   {
+    "no": 35,
+    "ref": "b081",
+    "mode": "basic-name"
+   },
+   {
+    "no": 36,
+    "ref": "b154",
+    "mode": "basic-name"
+   },
+   {
+    "no": 37,
+    "ref": "b142",
+    "mode": "basic-name"
+   },
+   {
+    "no": 38,
+    "ref": "b150",
+    "mode": "basic-name"
+   },
+   {
+    "no": 39,
+    "ref": "b102",
+    "mode": "basic-name"
+   },
+   {
+    "no": 40,
+    "ref": "b134",
+    "mode": "basic-name"
+   },
+   {
+    "no": 41,
+    "ref": "b104",
+    "mode": "basic-name"
+   },
+   {
+    "no": 42,
+    "ref": "b117",
+    "mode": "basic-name"
+   },
+   {
+    "no": 43,
+    "ref": "b098",
+    "mode": "basic-name"
+   },
+   {
+    "no": 44,
+    "ref": "b152",
+    "mode": "basic-name"
+   },
+   {
+    "no": 45,
+    "ref": "b151",
+    "mode": "basic-name"
+   },
+   {
+    "no": 46,
+    "ref": "b118",
+    "mode": "basic-name"
+   },
+   {
+    "no": 47,
+    "ref": "b090",
+    "mode": "basic-name"
+   },
+   {
+    "no": 48,
+    "ref": "b101",
+    "mode": "basic-name"
+   },
+   {
+    "no": 49,
+    "ref": "b108",
+    "mode": "basic-name"
+   },
+   {
+    "no": 50,
+    "ref": "b148",
+    "mode": "basic-name"
+   },
+   {
+    "no": 51,
+    "ref": "b119",
+    "mode": "basic-name"
+   },
+   {
+    "no": 52,
+    "ref": "b133",
+    "mode": "basic-name"
+   },
+   {
+    "no": 53,
+    "ref": "b093",
+    "mode": "basic-name"
+   },
+   {
+    "no": 54,
+    "ref": "b129",
+    "mode": "basic-name"
+   },
+   {
+    "no": 55,
+    "ref": "b087",
+    "mode": "basic-name"
+   },
+   {
+    "no": 56,
+    "ref": "b135",
+    "mode": "basic-name"
+   },
+   {
+    "no": 57,
+    "ref": "b111",
+    "mode": "basic-name"
+   },
+   {
+    "no": 58,
+    "ref": "b141",
+    "mode": "basic-name"
+   },
+   {
+    "no": 59,
+    "ref": "b103",
+    "mode": "basic-name"
+   },
+   {
+    "no": 60,
+    "ref": "b116",
+    "mode": "basic-name"
+   },
+   {
+    "no": 61,
+    "ref": "b095",
+    "mode": "basic-name"
+   },
+   {
+    "no": 62,
+    "ref": "b122",
+    "mode": "basic-name"
+   },
+   {
+    "no": 63,
+    "ref": "b132",
+    "mode": "basic-name"
+   },
+   {
+    "no": 64,
+    "ref": "b160",
+    "mode": "basic-name"
+   },
+   {
+    "no": 65,
+    "ref": "b126",
+    "mode": "basic-name"
+   },
+   {
+    "no": 66,
+    "ref": "b080",
+    "mode": "basic-name"
+   },
+   {
+    "no": 67,
+    "ref": "b083",
+    "mode": "basic-name"
+   },
+   {
+    "no": 68,
+    "ref": "b091",
+    "mode": "basic-name"
+   },
+   {
+    "no": 69,
+    "ref": "b140",
+    "mode": "basic-name"
+   },
+   {
+    "no": 70,
+    "ref": "b158",
+    "mode": "basic-name"
+   },
+   {
+    "no": 71,
+    "ref": "b155",
+    "mode": "basic-name"
+   },
+   {
+    "no": 72,
+    "ref": "b143",
+    "mode": "basic-name"
+   },
+   {
+    "no": 73,
+    "ref": "b146",
+    "mode": "basic-name"
+   },
+   {
+    "no": 74,
+    "ref": "b130",
+    "mode": "basic-name"
+   },
+   {
+    "no": 75,
+    "ref": "b137",
+    "mode": "basic-name"
+   },
+   {
+    "no": 76,
+    "ref": "b088",
+    "mode": "basic-name"
+   },
+   {
+    "no": 77,
+    "ref": "b092",
+    "mode": "basic-name"
+   },
+   {
+    "no": 78,
+    "ref": "b107",
+    "mode": "basic-name"
+   },
+   {
+    "no": 79,
+    "ref": "b055",
+    "mode": "basic-draw",
+    "prompt": "T (1자리 코드)"
+   },
+   {
+    "no": 80,
+    "ref": "b077",
+    "mode": "basic-draw",
+    "prompt": "Dimethyl sulfate"
+   },
+   {
+    "no": 81,
+    "ref": "b009",
+    "mode": "basic-draw",
+    "prompt": "Asn (3자리 코드)"
+   },
+   {
+    "no": 82,
+    "ref": "b018",
+    "mode": "basic-draw",
+    "prompt": "Tropane"
+   },
+   {
+    "no": 83,
+    "ref": "b033",
+    "mode": "basic-draw",
+    "prompt": "Boc (tert-butoxycarbonyl)"
+   },
+   {
+    "no": 84,
+    "ref": "b026",
+    "mode": "basic-draw",
+    "prompt": "Amyl"
+   },
+   {
+    "no": 85,
+    "ref": "b057",
+    "mode": "basic-draw",
+    "prompt": "Octahydroazocine"
+   },
+   {
+    "no": 86,
+    "ref": "b032",
+    "mode": "basic-draw",
+    "prompt": "Hydrazine"
+   },
+   {
+    "no": 87,
+    "ref": "b004",
+    "mode": "basic-draw",
+    "prompt": "Toluene"
+   },
+   {
+    "no": 88,
+    "ref": "b063",
+    "mode": "basic-draw",
+    "prompt": "Pyridine"
+   },
+   {
+    "no": 89,
+    "ref": "b008",
+    "mode": "basic-draw",
+    "prompt": "Glu (3자리 코드)"
+   },
+   {
+    "no": 90,
+    "ref": "b068",
+    "mode": "basic-draw",
+    "prompt": "Serine"
+   },
+   {
+    "no": 91,
+    "ref": "b041",
+    "mode": "basic-draw",
+    "prompt": "1,3,4-Thiadiazole"
+   },
+   {
+    "no": 92,
+    "ref": "b020",
+    "mode": "basic-draw",
+    "prompt": "α-Ketoglutarate"
+   },
+   {
+    "no": 93,
+    "ref": "b052",
+    "mode": "basic-draw",
+    "prompt": "C (1자리 코드)"
+   },
+   {
+    "no": 94,
+    "ref": "b072",
+    "mode": "basic-draw",
+    "prompt": "Triglyceride (TG)"
+   },
+   {
+    "no": 95,
+    "ref": "b036",
+    "mode": "basic-draw",
+    "prompt": "Aziridine"
+   },
+   {
+    "no": 96,
+    "ref": "b048",
+    "mode": "basic-draw",
+    "prompt": "GABA"
+   },
+   {
+    "no": 97,
+    "ref": "b075",
+    "mode": "basic-draw",
+    "prompt": "dAMP (2'-deoxyadenosine 5'-monophosphate)"
+   },
+   {
+    "no": 98,
+    "ref": "b027",
+    "mode": "basic-draw",
+    "prompt": "Pyridazine"
+   },
+   {
+    "no": 99,
+    "ref": "b031",
+    "mode": "basic-draw",
+    "prompt": "Thiophene"
+   },
+   {
+    "no": 100,
+    "ref": "b061",
+    "mode": "basic-draw",
+    "prompt": "Tryptophan"
+   },
+   {
+    "no": 101,
+    "ref": "b034",
+    "mode": "basic-draw",
+    "prompt": "Cbz (benzyloxycarbonyl)"
+   },
+   {
+    "no": 102,
+    "ref": "b007",
+    "mode": "basic-draw",
+    "prompt": "Aspirin"
+   },
+   {
+    "no": 103,
+    "ref": "b002",
+    "mode": "basic-draw",
+    "prompt": "Choline"
+   },
+   {
+    "no": 104,
+    "ref": "b005",
+    "mode": "basic-draw",
+    "prompt": "Uridine"
+   },
+   {
+    "no": 105,
+    "ref": "b028",
+    "mode": "basic-draw",
+    "prompt": "Succinic acid"
+   },
+   {
+    "no": 106,
+    "ref": "b014",
+    "mode": "basic-draw",
+    "prompt": "Acridine"
+   },
+   {
+    "no": 107,
+    "ref": "b078",
+    "mode": "basic-draw",
+    "prompt": "Sodium nitrite"
+   },
+   {
+    "no": 108,
+    "ref": "b060",
+    "mode": "basic-draw",
+    "prompt": "Quinazoline"
+   },
+   {
+    "no": 109,
+    "ref": "b066",
+    "mode": "basic-draw",
+    "prompt": "Isothiazole"
+   },
+   {
+    "no": 110,
+    "ref": "b001",
+    "mode": "basic-draw",
+    "prompt": "Histidine"
+   },
+   {
+    "no": 111,
+    "ref": "b045",
+    "mode": "basic-draw",
+    "prompt": "Tetrahydrofuran"
+   },
+   {
+    "no": 112,
+    "ref": "b029",
+    "mode": "basic-draw",
+    "prompt": "Azocine"
+   },
+   {
+    "no": 113,
+    "ref": "b065",
+    "mode": "basic-draw",
+    "prompt": "Nicotinamide"
+   },
+   {
+    "no": 114,
+    "ref": "b011",
+    "mode": "basic-draw",
+    "prompt": "Ethyl cyanoacetate"
+   },
+   {
+    "no": 115,
+    "ref": "b062",
+    "mode": "basic-draw",
+    "prompt": "Oxazole"
+   },
+   {
+    "no": 116,
+    "ref": "b038",
+    "mode": "basic-draw",
+    "prompt": "Diazonium salt"
+   },
+   {
+    "no": 117,
+    "ref": "b074",
+    "mode": "basic-draw",
+    "prompt": "Benzimidazole"
+   },
+   {
+    "no": 118,
+    "ref": "b016",
+    "mode": "basic-draw",
+    "prompt": "Xanthine"
+   },
+   {
+    "no": 119,
+    "ref": "b067",
+    "mode": "basic-draw",
+    "prompt": "Lactic acid"
+   },
+   {
+    "no": 120,
+    "ref": "b042",
+    "mode": "basic-draw",
+    "prompt": "Cytosine"
+   },
+   {
+    "no": 121,
+    "ref": "b064",
+    "mode": "basic-draw",
+    "prompt": "Aniline"
+   },
+   {
+    "no": 122,
+    "ref": "b059",
+    "mode": "basic-draw",
+    "prompt": "Tyr (3자리 코드)"
+   },
+   {
+    "no": 123,
+    "ref": "b076",
+    "mode": "basic-draw",
+    "prompt": "Pyrazine"
+   },
+   {
+    "no": 124,
+    "ref": "b040",
+    "mode": "basic-draw",
+    "prompt": "Lysine"
+   },
+   {
+    "no": 125,
+    "ref": "b006",
+    "mode": "basic-draw",
+    "prompt": "Formic acid"
+   },
+   {
+    "no": 126,
+    "ref": "b046",
+    "mode": "basic-draw",
+    "prompt": "Imidazole"
+   },
+   {
+    "no": 127,
+    "ref": "b035",
+    "mode": "basic-draw",
+    "prompt": "Indan"
+   },
+   {
+    "no": 128,
+    "ref": "b021",
+    "mode": "basic-draw",
+    "prompt": "Indole"
+   },
+   {
+    "no": 129,
+    "ref": "b053",
+    "mode": "basic-draw",
+    "prompt": "Mesyl chloride"
+   },
+   {
+    "no": 130,
+    "ref": "b050",
+    "mode": "basic-draw",
+    "prompt": "Glutaric acid"
+   },
+   {
+    "no": 131,
+    "ref": "b025",
+    "mode": "basic-draw",
+    "prompt": "Furan"
+   },
+   {
+    "no": 132,
+    "ref": "b049",
+    "mode": "basic-draw",
+    "prompt": "2H-1,2,4-Benzothiadiazine-1,1-dioxide"
+   },
+   {
+    "no": 133,
+    "ref": "b022",
+    "mode": "basic-draw",
+    "prompt": "Acid anhydride"
+   },
+   {
+    "no": 134,
+    "ref": "b015",
+    "mode": "basic-draw",
+    "prompt": "Guanine"
+   },
+   {
+    "no": 135,
+    "ref": "b003",
+    "mode": "basic-draw",
+    "prompt": "Fructose (D-fructose)"
+   },
+   {
+    "no": 136,
+    "ref": "b013",
+    "mode": "basic-draw",
+    "prompt": "Acetyl CoA"
+   },
+   {
+    "no": 137,
+    "ref": "b056",
+    "mode": "basic-draw",
+    "prompt": "Lactone (γ-lactone, 5원환)"
+   },
+   {
+    "no": 138,
+    "ref": "b069",
+    "mode": "basic-draw",
+    "prompt": "Phthalic acid"
+   },
+   {
+    "no": 139,
+    "ref": "b044",
+    "mode": "basic-draw",
+    "prompt": "Glycerol"
+   },
+   {
+    "no": 140,
+    "ref": "b047",
+    "mode": "basic-draw",
+    "prompt": "Quinoline"
+   },
+   {
+    "no": 141,
+    "ref": "b012",
+    "mode": "basic-draw",
+    "prompt": "Benzoic acid"
+   },
+   {
+    "no": 142,
+    "ref": "b110",
+    "mode": "basic-draw",
+    "prompt": "Adenosine"
+   },
+   {
+    "no": 143,
+    "ref": "b071",
+    "mode": "basic-draw",
+    "prompt": "Lactam (γ-lactam, 5원환)"
+   },
+   {
+    "no": 144,
+    "ref": "b043",
+    "mode": "basic-draw",
+    "prompt": "Acyl chloride"
+   },
+   {
+    "no": 145,
+    "ref": "b054",
+    "mode": "basic-draw",
+    "prompt": "5-Pyrazolone"
+   },
+   {
+    "no": 146,
+    "ref": "b017",
+    "mode": "basic-draw",
+    "prompt": "Tosyl chloride"
+   },
+   {
+    "no": 147,
+    "ref": "b070",
+    "mode": "basic-draw",
+    "prompt": "Lactone (δ-lactone, 6원환)"
+   },
+   {
+    "no": 148,
+    "ref": "b019",
+    "mode": "basic-draw",
+    "prompt": "Phenol"
+   },
+   {
+    "no": 149,
+    "ref": "b084",
+    "mode": "basic-draw",
+    "prompt": "Guanosine"
+   },
+   {
+    "no": 150,
+    "ref": "b030",
+    "mode": "basic-draw",
+    "prompt": "Lactam (β-lactam, 4원환)"
+   },
+   {
+    "no": 151,
+    "ref": "b058",
+    "mode": "basic-draw",
+    "prompt": "Oxaloacetate"
+   },
+   {
+    "no": 152,
+    "ref": "b073",
+    "mode": "basic-draw",
+    "prompt": "Adenine"
+   },
+   {
+    "no": 153,
+    "ref": "b153",
+    "mode": "basic-draw",
+    "prompt": "Cytidine"
+   },
+   {
+    "no": 154,
+    "ref": "b039",
+    "mode": "basic-draw",
+    "prompt": "Isothiocyanate"
+   },
+   {
+    "no": 155,
+    "ref": "b024",
+    "mode": "basic-draw",
+    "prompt": "Q (1자리 코드)"
+   },
+   {
+    "no": 156,
+    "ref": "b120",
+    "mode": "basic-draw",
+    "prompt": "Thymidine"
+   },
+   {
+    "no": 157,
+    "ref": "b023",
+    "mode": "basic-draw",
+    "prompt": "Carbamazepine"
+   },
+   {
+    "no": 158,
+    "ref": "b051",
+    "mode": "basic-draw",
+    "prompt": "Malonic acid"
+   },
+   {
+    "no": 159,
+    "ref": "b037",
+    "mode": "basic-draw",
+    "prompt": "Amide"
+   },
+   {
+    "no": 160,
+    "ref": "b010",
+    "mode": "basic-draw",
+    "prompt": "Isoquinoline"
+   },
+   {
+    "no": 161,
+    "ref": "b163",
+    "mode": "peptide-draw",
+    "prompt": "NH2-YCE-CO2H"
+   },
+   {
+    "no": 162,
+    "ref": "b164",
+    "mode": "peptide-draw",
+    "prompt": "NH2-MHW-CO2H"
+   }
+  ]
+ }
+]

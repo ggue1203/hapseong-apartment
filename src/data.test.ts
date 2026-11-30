@@ -54,3 +54,32 @@ describe('drug-exams.json', () => {
     expect(a.filter(x => b.includes(x))).toEqual([]);
   });
 });
+
+import basics from '../data/basics.json';
+import basicExams from '../data/basic-exams.json';
+
+describe('basics.json', () => {
+  it('164개(화합물 160 + 펩타이드 4), id 중복 없음, 그림 존재', () => {
+    expect(basics.length).toBe(164);
+    expect(new Set(basics.map(b => b.id)).size).toBe(164);
+    expect(basics.filter(b => b.category === 'peptide').length).toBe(4);
+    for (const b of basics) expect(fs.existsSync('public/' + b.image), b.image).toBe(true);
+  });
+  it('아미노산 20개, 3자리·1자리 코드가 있다', () => {
+    const aa = basics.filter(b => b.category === 'aminoacid');
+    expect(aa.length).toBe(20);
+    for (const b of aa) { expect(b.code3, b.name).toMatch(/^[A-Z][a-z]{2}$/); expect(b.code1, b.name).toMatch(/^[A-Z]$/); }
+    expect(new Set(aa.map(b => b.code1)).size).toBe(20);
+  });
+  it('예비시험 A·B 각 162문항, ref 존재, Ⅰ부 78문항은 구조→이름', () => {
+    for (const e of basicExams) {
+      expect(e.items.length).toBe(162);
+      for (const it of e.items) expect(basics.some(b => b.id === it.ref), `${e.id} ${it.no}`).toBe(true);
+      expect(e.items.filter(i => i.mode === 'basic-name').length).toBe(78);
+      expect(e.items.filter(i => i.mode === 'peptide-draw').length).toBe(2);
+    }
+  });
+  it('Ⅱ부 문항에는 질문 글이 있다', () => {
+    for (const e of basicExams) for (const it of e.items.filter(i => i.mode !== 'basic-name')) expect((it as { prompt?: string }).prompt, `${e.id} ${it.no}`).toBeTruthy();
+  });
+});

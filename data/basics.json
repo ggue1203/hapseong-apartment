@@ -1,0 +1,1716 @@
+[
+ {
+  "id": "b001",
+  "category": "aminoacid",
+  "name": "Histidine",
+  "answer": "Histidine (His, H)",
+  "aliases": [],
+  "code3": "His",
+  "code1": "H",
+  "smiles": "N[C@@H](Cc1c[nH]cn1)C(=O)O",
+  "image": "structures/basics/b001.svg"
+ },
+ {
+  "id": "b002",
+  "category": "organic",
+  "name": "Choline",
+  "answer": "Choline",
+  "aliases": [],
+  "smiles": "C[N+](C)(C)CCO.* |$;;;;;;;X<sup>-</sup>$|",
+  "image": "structures/basics/b002.svg"
+ },
+ {
+  "id": "b003",
+  "category": "organic",
+  "name": "Fructose",
+  "answer": "Fructose (D-fructose)",
+  "aliases": [
+   "D-fructose"
+  ],
+  "smiles": "OC[C@@H](O)[C@@H](O)[C@H](O)C(=O)CO",
+  "image": "structures/basics/b003.svg"
+ },
+ {
+  "id": "b004",
+  "category": "organic",
+  "name": "Toluene",
+  "answer": "Toluene",
+  "aliases": [],
+  "smiles": "Cc1ccccc1",
+  "image": "structures/basics/b004.svg"
+ },
+ {
+  "id": "b005",
+  "category": "nucleic",
+  "name": "Uridine",
+  "answer": "Uridine",
+  "aliases": [],
+  "smiles": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O",
+  "image": "structures/basics/b005.svg"
+ },
+ {
+  "id": "b006",
+  "category": "organic",
+  "name": "Formic acid",
+  "answer": "Formic acid",
+  "aliases": [],
+  "smiles": "O=CO",
+  "image": "structures/basics/b006.svg"
+ },
+ {
+  "id": "b007",
+  "category": "organic",
+  "name": "Aspirin",
+  "answer": "Aspirin",
+  "aliases": [
+   "acetylsalicylic acid"
+  ],
+  "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+  "image": "structures/basics/b007.svg"
+ },
+ {
+  "id": "b008",
+  "category": "aminoacid",
+  "name": "Glutamic acid",
+  "answer": "Glutamic acid (Glu, E)",
+  "aliases": [
+   "glutamate"
+  ],
+  "code3": "Glu",
+  "code1": "E",
+  "smiles": "N[C@@H](CCC(=O)O)C(=O)O",
+  "image": "structures/basics/b008.svg"
+ },
+ {
+  "id": "b009",
+  "category": "aminoacid",
+  "name": "Asparagine",
+  "answer": "Asparagine (Asn, N)",
+  "aliases": [],
+  "code3": "Asn",
+  "code1": "N",
+  "smiles": "N[C@@H](CC(N)=O)C(=O)O",
+  "image": "structures/basics/b009.svg"
+ },
+ {
+  "id": "b010",
+  "category": "heterocycle",
+  "name": "Isoquinoline",
+  "answer": "Isoquinoline",
+  "aliases": [],
+  "smiles": "c1ccc2cnccc2c1",
+  "image": "structures/basics/b010.svg"
+ },
+ {
+  "id": "b011",
+  "category": "organic",
+  "name": "Ethyl cyanoacetate",
+  "answer": "Ethyl cyanoacetate",
+  "aliases": [],
+  "smiles": "CCOC(=O)CC#N",
+  "image": "structures/basics/b011.svg"
+ },
+ {
+  "id": "b012",
+  "category": "organic",
+  "name": "Benzoic acid",
+  "answer": "Benzoic acid",
+  "aliases": [],
+  "smiles": "OC(=O)c1ccccc1",
+  "image": "structures/basics/b012.svg"
+ },
+ {
+  "id": "b013",
+  "category": "organic",
+  "name": "Acetyl CoA",
+  "answer": "Acetyl CoA",
+  "aliases": [
+   "acetyl coenzyme A",
+   "acetylCoA"
+  ],
+  "smiles": "CC(=O)S* |$;;;;CoA$|",
+  "image": "structures/basics/b013.svg"
+ },
+ {
+  "id": "b014",
+  "category": "heterocycle",
+  "name": "Acridine",
+  "answer": "Acridine",
+  "aliases": [],
+  "smiles": "c1ccc2nc3ccccc3cc2c1",
+  "image": "structures/basics/b014.svg"
+ },
+ {
+  "id": "b015",
+  "category": "nucleic",
+  "name": "Guanine",
+  "answer": "Guanine",
+  "aliases": [],
+  "smiles": "Nc1nc2[nH]cnc2c(=O)[nH]1",
+  "image": "structures/basics/b015.svg"
+ },
+ {
+  "id": "b016",
+  "category": "nucleic",
+  "name": "Xanthine",
+  "answer": "Xanthine",
+  "aliases": [],
+  "smiles": "O=c1[nH]c(=O)c2[nH]cnc2[nH]1",
+  "image": "structures/basics/b016.svg"
+ },
+ {
+  "id": "b017",
+  "category": "organic",
+  "name": "Tosyl chloride",
+  "answer": "Tosyl chloride",
+  "aliases": [
+   "TsCl",
+   "p-toluenesulfonyl chloride"
+  ],
+  "smiles": "Cc1ccc(cc1)S(=O)(=O)Cl",
+  "image": "structures/basics/b017.svg"
+ },
+ {
+  "id": "b018",
+  "category": "heterocycle",
+  "name": "Tropane",
+  "answer": "Tropane",
+  "aliases": [],
+  "smiles": "CN1C2CCC1CCC2",
+  "image": "structures/basics/b018.svg"
+ },
+ {
+  "id": "b019",
+  "category": "organic",
+  "name": "Phenol",
+  "answer": "Phenol",
+  "aliases": [],
+  "smiles": "Oc1ccccc1",
+  "image": "structures/basics/b019.svg"
+ },
+ {
+  "id": "b020",
+  "category": "organic",
+  "name": "α-Ketoglutarate",
+  "answer": "α-Ketoglutarate",
+  "aliases": [
+   "alpha-ketoglutaric acid",
+   "α-ketoglutaric acid",
+   "2-oxoglutarate"
+  ],
+  "smiles": "[O-]C(=O)CCC(=O)C(=O)[O-]",
+  "image": "structures/basics/b020.svg"
+ },
+ {
+  "id": "b021",
+  "category": "heterocycle",
+  "name": "Indole",
+  "answer": "Indole",
+  "aliases": [],
+  "smiles": "c1ccc2[nH]ccc2c1",
+  "image": "structures/basics/b021.svg"
+ },
+ {
+  "id": "b022",
+  "category": "organic",
+  "name": "Acid anhydride",
+  "answer": "Acid anhydride",
+  "aliases": [
+   "anhydride"
+  ],
+  "smiles": "*C(=O)OC(*)=O |$R;;;;;R;$|",
+  "image": "structures/basics/b022.svg"
+ },
+ {
+  "id": "b023",
+  "category": "organic",
+  "name": "Carbamazepine",
+  "answer": "Carbamazepine",
+  "aliases": [],
+  "smiles": "NC(=O)N1c2ccccc2C=Cc2ccccc21",
+  "image": "structures/basics/b023.svg"
+ },
+ {
+  "id": "b024",
+  "category": "aminoacid",
+  "name": "Glutamine",
+  "answer": "Glutamine (Gln, Q)",
+  "aliases": [],
+  "code3": "Gln",
+  "code1": "Q",
+  "smiles": "N[C@@H](CCC(N)=O)C(=O)O",
+  "image": "structures/basics/b024.svg"
+ },
+ {
+  "id": "b025",
+  "category": "heterocycle",
+  "name": "Furan",
+  "answer": "Furan",
+  "aliases": [],
+  "smiles": "c1ccoc1",
+  "image": "structures/basics/b025.svg"
+ },
+ {
+  "id": "b026",
+  "category": "organic",
+  "name": "Amyl",
+  "answer": "Amyl",
+  "aliases": [
+   "pentyl",
+   "n-amyl",
+   "n-pentyl"
+  ],
+  "smiles": "*CCCCC",
+  "image": "structures/basics/b026.svg"
+ },
+ {
+  "id": "b027",
+  "category": "heterocycle",
+  "name": "Pyridazine",
+  "answer": "Pyridazine",
+  "aliases": [],
+  "smiles": "c1ccnnc1",
+  "image": "structures/basics/b027.svg"
+ },
+ {
+  "id": "b028",
+  "category": "organic",
+  "name": "Succinic acid",
+  "answer": "Succinic acid",
+  "aliases": [
+   "succinate"
+  ],
+  "smiles": "OC(=O)CCC(=O)O",
+  "image": "structures/basics/b028.svg"
+ },
+ {
+  "id": "b029",
+  "category": "heterocycle",
+  "name": "Azocine",
+  "answer": "Azocine",
+  "aliases": [],
+  "smiles": "C1=CC=NC=CC=C1",
+  "image": "structures/basics/b029.svg"
+ },
+ {
+  "id": "b030",
+  "category": "heterocycle",
+  "name": "β-Lactam",
+  "answer": "Lactam (β-lactam, 4원환)",
+  "aliases": [
+   "β-lactam",
+   "Lactam",
+   "azetidinone",
+   "2-azetidinone",
+   "beta-lactam"
+  ],
+  "smiles": "O=C1CCN1",
+  "image": "structures/basics/b030.svg"
+ },
+ {
+  "id": "b031",
+  "category": "heterocycle",
+  "name": "Thiophene",
+  "answer": "Thiophene",
+  "aliases": [],
+  "smiles": "c1ccsc1",
+  "image": "structures/basics/b031.svg"
+ },
+ {
+  "id": "b032",
+  "category": "organic",
+  "name": "Hydrazine",
+  "answer": "Hydrazine",
+  "aliases": [],
+  "smiles": "NN",
+  "image": "structures/basics/b032.svg"
+ },
+ {
+  "id": "b033",
+  "category": "organic",
+  "name": "Boc",
+  "answer": "Boc (tert-butoxycarbonyl)",
+  "aliases": [
+   "tert-butoxycarbonyl",
+   "t-butoxycarbonyl"
+  ],
+  "smiles": "*C(=O)OC(C)(C)C",
+  "image": "structures/basics/b033.svg"
+ },
+ {
+  "id": "b034",
+  "category": "organic",
+  "name": "Cbz",
+  "answer": "Cbz (benzyloxycarbonyl)",
+  "aliases": [
+   "benzyloxycarbonyl",
+   "Z",
+   "carbobenzyloxy"
+  ],
+  "smiles": "*C(=O)OCc1ccccc1",
+  "image": "structures/basics/b034.svg"
+ },
+ {
+  "id": "b035",
+  "category": "heterocycle",
+  "name": "Indan",
+  "answer": "Indan",
+  "aliases": [
+   "indane"
+  ],
+  "smiles": "C1Cc2ccccc2C1",
+  "image": "structures/basics/b035.svg"
+ },
+ {
+  "id": "b036",
+  "category": "heterocycle",
+  "name": "Aziridine",
+  "answer": "Aziridine",
+  "aliases": [],
+  "smiles": "C1CN1",
+  "image": "structures/basics/b036.svg"
+ },
+ {
+  "id": "b037",
+  "category": "organic",
+  "name": "Amide",
+  "answer": "Amide",
+  "aliases": [],
+  "smiles": "*C(=O)N(*)* |$R;;;;R';R\"$|",
+  "image": "structures/basics/b037.svg"
+ },
+ {
+  "id": "b038",
+  "category": "organic",
+  "name": "Diazonium salt",
+  "answer": "Diazonium salt",
+  "aliases": [
+   "diazonium"
+  ],
+  "smiles": "*[N+]#N",
+  "image": "structures/basics/b038.svg"
+ },
+ {
+  "id": "b039",
+  "category": "organic",
+  "name": "Isothiocyanate",
+  "answer": "Isothiocyanate",
+  "aliases": [],
+  "smiles": "S=C=N* |$;;;R$|",
+  "image": "structures/basics/b039.svg"
+ },
+ {
+  "id": "b040",
+  "category": "aminoacid",
+  "name": "Lysine",
+  "answer": "Lysine (Lys, K)",
+  "aliases": [],
+  "code3": "Lys",
+  "code1": "K",
+  "smiles": "NCCCC[C@H](N)C(=O)O",
+  "image": "structures/basics/b040.svg"
+ },
+ {
+  "id": "b041",
+  "category": "heterocycle",
+  "name": "1,3,4-Thiadiazole",
+  "answer": "1,3,4-Thiadiazole",
+  "aliases": [],
+  "smiles": "c1nncs1",
+  "image": "structures/basics/b041.svg"
+ },
+ {
+  "id": "b042",
+  "category": "nucleic",
+  "name": "Cytosine",
+  "answer": "Cytosine",
+  "aliases": [],
+  "smiles": "Nc1cc[nH]c(=O)n1",
+  "image": "structures/basics/b042.svg"
+ },
+ {
+  "id": "b043",
+  "category": "organic",
+  "name": "Acyl chloride",
+  "answer": "Acyl chloride",
+  "aliases": [
+   "acid chloride"
+  ],
+  "smiles": "*C(Cl)=O |$R;;;$|",
+  "image": "structures/basics/b043.svg"
+ },
+ {
+  "id": "b044",
+  "category": "organic",
+  "name": "Glycerol",
+  "answer": "Glycerol",
+  "aliases": [
+   "glycerin",
+   "glycerine"
+  ],
+  "smiles": "OCC(O)CO",
+  "image": "structures/basics/b044.svg"
+ },
+ {
+  "id": "b045",
+  "category": "heterocycle",
+  "name": "Tetrahydrofuran",
+  "answer": "Tetrahydrofuran",
+  "aliases": [
+   "THF"
+  ],
+  "smiles": "C1CCOC1",
+  "image": "structures/basics/b045.svg"
+ },
+ {
+  "id": "b046",
+  "category": "heterocycle",
+  "name": "Imidazole",
+  "answer": "Imidazole",
+  "aliases": [],
+  "smiles": "c1c[nH]cn1",
+  "image": "structures/basics/b046.svg"
+ },
+ {
+  "id": "b047",
+  "category": "heterocycle",
+  "name": "Quinoline",
+  "answer": "Quinoline",
+  "aliases": [],
+  "smiles": "c1ccc2ncccc2c1",
+  "image": "structures/basics/b047.svg"
+ },
+ {
+  "id": "b048",
+  "category": "organic",
+  "name": "GABA",
+  "answer": "GABA",
+  "aliases": [
+   "γ-aminobutyric acid",
+   "gamma-aminobutyric acid"
+  ],
+  "smiles": "NCCCC(=O)O",
+  "image": "structures/basics/b048.svg"
+ },
+ {
+  "id": "b049",
+  "category": "heterocycle",
+  "name": "2H-1,2,4-Benzothiadiazine-1,1-dioxide",
+  "answer": "2H-1,2,4-Benzothiadiazine-1,1-dioxide",
+  "aliases": [],
+  "smiles": "O=S1(=O)NC=Nc2ccccc21",
+  "image": "structures/basics/b049.svg"
+ },
+ {
+  "id": "b050",
+  "category": "organic",
+  "name": "Glutaric acid",
+  "answer": "Glutaric acid",
+  "aliases": [
+   "glutarate"
+  ],
+  "smiles": "OC(=O)CCCC(=O)O",
+  "image": "structures/basics/b050.svg"
+ },
+ {
+  "id": "b051",
+  "category": "organic",
+  "name": "Malonic acid",
+  "answer": "Malonic acid",
+  "aliases": [
+   "malonate"
+  ],
+  "smiles": "OC(=O)CC(=O)O",
+  "image": "structures/basics/b051.svg"
+ },
+ {
+  "id": "b052",
+  "category": "aminoacid",
+  "name": "Cysteine",
+  "answer": "Cysteine (Cys, C)",
+  "aliases": [],
+  "code3": "Cys",
+  "code1": "C",
+  "smiles": "N[C@@H](CS)C(=O)O",
+  "image": "structures/basics/b052.svg"
+ },
+ {
+  "id": "b053",
+  "category": "organic",
+  "name": "Mesyl chloride",
+  "answer": "Mesyl chloride",
+  "aliases": [
+   "MsCl",
+   "methanesulfonyl chloride"
+  ],
+  "smiles": "CS(=O)(=O)Cl",
+  "image": "structures/basics/b053.svg"
+ },
+ {
+  "id": "b054",
+  "category": "heterocycle",
+  "name": "5-Pyrazolone",
+  "answer": "5-Pyrazolone",
+  "aliases": [
+   "pyrazolone",
+   "pyrazol-5-one"
+  ],
+  "smiles": "O=C1C=CNN1",
+  "image": "structures/basics/b054.svg"
+ },
+ {
+  "id": "b055",
+  "category": "aminoacid",
+  "name": "Threonine",
+  "answer": "Threonine (Thr, T)",
+  "aliases": [],
+  "code3": "Thr",
+  "code1": "T",
+  "smiles": "C[C@@H](O)[C@H](N)C(=O)O",
+  "image": "structures/basics/b055.svg"
+ },
+ {
+  "id": "b056",
+  "category": "heterocycle",
+  "name": "γ-Lactone",
+  "answer": "Lactone (γ-lactone, 5원환)",
+  "aliases": [
+   "γ-lactone",
+   "Lactone",
+   "gamma-lactone",
+   "γ-butyrolactone",
+   "butyrolactone"
+  ],
+  "smiles": "O=C1CCCO1",
+  "image": "structures/basics/b056.svg"
+ },
+ {
+  "id": "b057",
+  "category": "heterocycle",
+  "name": "Octahydroazocine",
+  "answer": "Octahydroazocine",
+  "aliases": [
+   "azocane"
+  ],
+  "smiles": "C1CCCNCCC1",
+  "image": "structures/basics/b057.svg"
+ },
+ {
+  "id": "b058",
+  "category": "organic",
+  "name": "Oxaloacetate",
+  "answer": "Oxaloacetate",
+  "aliases": [
+   "oxaloacetic acid"
+  ],
+  "smiles": "[O-]C(=O)CC(=O)C(=O)[O-]",
+  "image": "structures/basics/b058.svg"
+ },
+ {
+  "id": "b059",
+  "category": "aminoacid",
+  "name": "Tyrosine",
+  "answer": "Tyrosine (Tyr, Y)",
+  "aliases": [],
+  "code3": "Tyr",
+  "code1": "Y",
+  "smiles": "N[C@@H](Cc1ccc(O)cc1)C(=O)O",
+  "image": "structures/basics/b059.svg"
+ },
+ {
+  "id": "b060",
+  "category": "heterocycle",
+  "name": "Quinazoline",
+  "answer": "Quinazoline",
+  "aliases": [],
+  "smiles": "c1ccc2ncncc2c1",
+  "image": "structures/basics/b060.svg"
+ },
+ {
+  "id": "b061",
+  "category": "aminoacid",
+  "name": "Tryptophan",
+  "answer": "Tryptophan (Trp, W)",
+  "aliases": [],
+  "code3": "Trp",
+  "code1": "W",
+  "smiles": "N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O",
+  "image": "structures/basics/b061.svg"
+ },
+ {
+  "id": "b062",
+  "category": "heterocycle",
+  "name": "Oxazole",
+  "answer": "Oxazole",
+  "aliases": [],
+  "smiles": "c1cocn1",
+  "image": "structures/basics/b062.svg"
+ },
+ {
+  "id": "b063",
+  "category": "heterocycle",
+  "name": "Pyridine",
+  "answer": "Pyridine",
+  "aliases": [],
+  "smiles": "c1ccncc1",
+  "image": "structures/basics/b063.svg"
+ },
+ {
+  "id": "b064",
+  "category": "organic",
+  "name": "Aniline",
+  "answer": "Aniline",
+  "aliases": [],
+  "smiles": "Nc1ccccc1",
+  "image": "structures/basics/b064.svg"
+ },
+ {
+  "id": "b065",
+  "category": "heterocycle",
+  "name": "Nicotinamide",
+  "answer": "Nicotinamide",
+  "aliases": [
+   "niacinamide"
+  ],
+  "smiles": "NC(=O)c1cccnc1",
+  "image": "structures/basics/b065.svg"
+ },
+ {
+  "id": "b066",
+  "category": "heterocycle",
+  "name": "Isothiazole",
+  "answer": "Isothiazole",
+  "aliases": [],
+  "smiles": "c1ccsn1",
+  "image": "structures/basics/b066.svg"
+ },
+ {
+  "id": "b067",
+  "category": "organic",
+  "name": "Lactic acid",
+  "answer": "Lactic acid",
+  "aliases": [
+   "lactate"
+  ],
+  "smiles": "CC(O)C(=O)O",
+  "image": "structures/basics/b067.svg"
+ },
+ {
+  "id": "b068",
+  "category": "aminoacid",
+  "name": "Serine",
+  "answer": "Serine (Ser, S)",
+  "aliases": [],
+  "code3": "Ser",
+  "code1": "S",
+  "smiles": "N[C@@H](CO)C(=O)O",
+  "image": "structures/basics/b068.svg"
+ },
+ {
+  "id": "b069",
+  "category": "organic",
+  "name": "Phthalic acid",
+  "answer": "Phthalic acid",
+  "aliases": [],
+  "smiles": "OC(=O)c1ccccc1C(=O)O",
+  "image": "structures/basics/b069.svg"
+ },
+ {
+  "id": "b070",
+  "category": "heterocycle",
+  "name": "δ-Lactone",
+  "answer": "Lactone (δ-lactone, 6원환)",
+  "aliases": [
+   "δ-lactone",
+   "Lactone",
+   "delta-lactone",
+   "δ-valerolactone",
+   "valerolactone"
+  ],
+  "smiles": "O=C1CCCCO1",
+  "image": "structures/basics/b070.svg"
+ },
+ {
+  "id": "b071",
+  "category": "heterocycle",
+  "name": "γ-Lactam",
+  "answer": "Lactam (γ-lactam, 5원환)",
+  "aliases": [
+   "γ-lactam",
+   "Lactam",
+   "gamma-lactam",
+   "pyrrolidinone",
+   "2-pyrrolidone",
+   "pyrrolidone"
+  ],
+  "smiles": "O=C1CCCN1",
+  "image": "structures/basics/b071.svg"
+ },
+ {
+  "id": "b072",
+  "category": "organic",
+  "name": "Triglyceride",
+  "answer": "Triglyceride (TG)",
+  "aliases": [
+   "TG",
+   "triacylglycerol"
+  ],
+  "smiles": "*C(=O)OCC(COC(*)=O)OC(*)=O |$R;;;;;;;;;R\";;;;R';$|",
+  "image": "structures/basics/b072.svg"
+ },
+ {
+  "id": "b073",
+  "category": "nucleic",
+  "name": "Adenine",
+  "answer": "Adenine",
+  "aliases": [],
+  "smiles": "Nc1ncnc2[nH]cnc12",
+  "image": "structures/basics/b073.svg"
+ },
+ {
+  "id": "b074",
+  "category": "heterocycle",
+  "name": "Benzimidazole",
+  "answer": "Benzimidazole",
+  "aliases": [],
+  "smiles": "c1ccc2[nH]cnc2c1",
+  "image": "structures/basics/b074.svg"
+ },
+ {
+  "id": "b075",
+  "category": "nucleic",
+  "name": "dAMP",
+  "answer": "dAMP (2'-deoxyadenosine 5'-monophosphate)",
+  "aliases": [
+   "2'-deoxyadenosine 5'-monophosphate",
+   "deoxyadenosine monophosphate"
+  ],
+  "smiles": "C1[C@@H]([C@H](O[C@H]1n2cnc3c(N)ncnc32)COP(=O)(O)O)O",
+  "image": "structures/basics/b075.svg"
+ },
+ {
+  "id": "b076",
+  "category": "heterocycle",
+  "name": "Pyrazine",
+  "answer": "Pyrazine",
+  "aliases": [],
+  "smiles": "c1cnccn1",
+  "image": "structures/basics/b076.svg"
+ },
+ {
+  "id": "b077",
+  "category": "organic",
+  "name": "Dimethyl sulfate",
+  "answer": "Dimethyl sulfate",
+  "aliases": [],
+  "smiles": "COS(=O)(=O)OC",
+  "image": "structures/basics/b077.svg"
+ },
+ {
+  "id": "b078",
+  "category": "organic",
+  "name": "Sodium nitrite",
+  "answer": "Sodium nitrite",
+  "aliases": [
+   "NaNO2"
+  ],
+  "smiles": "[Na+].[O-]N=O",
+  "image": "structures/basics/b078.svg"
+ },
+ {
+  "id": "b079",
+  "category": "organic",
+  "name": "Thionyl chloride",
+  "answer": "Thionyl chloride",
+  "aliases": [
+   "SOCl2"
+  ],
+  "smiles": "O=S(Cl)Cl",
+  "image": "structures/basics/b079.svg"
+ },
+ {
+  "id": "b080",
+  "category": "organic",
+  "name": "Fumarate",
+  "answer": "Fumarate",
+  "aliases": [
+   "fumaric acid"
+  ],
+  "smiles": "[O-]C(=O)/C=C/C(=O)[O-]",
+  "image": "structures/basics/b080.svg"
+ },
+ {
+  "id": "b081",
+  "category": "aminoacid",
+  "name": "Valine",
+  "answer": "Valine (Val, V)",
+  "aliases": [],
+  "code3": "Val",
+  "code1": "V",
+  "smiles": "CC(C)[C@H](N)C(=O)O",
+  "image": "structures/basics/b081.svg"
+ },
+ {
+  "id": "b082",
+  "category": "heterocycle",
+  "name": "Tetrahydrothiophene",
+  "answer": "Tetrahydrothiophene",
+  "aliases": [
+   "thiolane"
+  ],
+  "smiles": "C1CCSC1",
+  "image": "structures/basics/b082.svg"
+ },
+ {
+  "id": "b083",
+  "category": "organic",
+  "name": "Diethyl carbonate",
+  "answer": "Diethyl carbonate",
+  "aliases": [],
+  "smiles": "CCOC(=O)OCC",
+  "image": "structures/basics/b083.svg"
+ },
+ {
+  "id": "b084",
+  "category": "nucleic",
+  "name": "Guanosine",
+  "answer": "Guanosine",
+  "aliases": [],
+  "smiles": "C1=NC2=C(N1[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)N=C(NC2=O)N",
+  "image": "structures/basics/b084.svg"
+ },
+ {
+  "id": "b085",
+  "category": "heterocycle",
+  "name": "Phenothiazine",
+  "answer": "Phenothiazine",
+  "aliases": [],
+  "smiles": "c1ccc2c(c1)Nc1ccccc1S2",
+  "image": "structures/basics/b085.svg"
+ },
+ {
+  "id": "b086",
+  "category": "heterocycle",
+  "name": "Pyrrolidine",
+  "answer": "Pyrrolidine",
+  "aliases": [],
+  "smiles": "C1CCNC1",
+  "image": "structures/basics/b086.svg"
+ },
+ {
+  "id": "b087",
+  "category": "aminoacid",
+  "name": "Phenylalanine",
+  "answer": "Phenylalanine (Phe, F)",
+  "aliases": [],
+  "code3": "Phe",
+  "code1": "F",
+  "smiles": "N[C@@H](Cc1ccccc1)C(=O)O",
+  "image": "structures/basics/b087.svg"
+ },
+ {
+  "id": "b088",
+  "category": "heterocycle",
+  "name": "Coumarin",
+  "answer": "Coumarin",
+  "aliases": [],
+  "smiles": "O=c1ccc2ccccc2o1",
+  "image": "structures/basics/b088.svg"
+ },
+ {
+  "id": "b089",
+  "category": "nucleic",
+  "name": "dCMP",
+  "answer": "dCMP (2'-deoxycytidine 5'-monophosphate)",
+  "aliases": [
+   "2'-deoxycytidine 5'-monophosphate",
+   "deoxycytidine monophosphate"
+  ],
+  "smiles": "C1[C@@H]([C@H](O[C@H]1N2C=CC(=NC2=O)N)COP(=O)(O)O)O",
+  "image": "structures/basics/b089.svg"
+ },
+ {
+  "id": "b090",
+  "category": "heterocycle",
+  "name": "Histamine",
+  "answer": "Histamine",
+  "aliases": [],
+  "smiles": "NCCc1c[nH]cn1",
+  "image": "structures/basics/b090.svg"
+ },
+ {
+  "id": "b091",
+  "category": "heterocycle",
+  "name": "Benzothiazole",
+  "answer": "Benzothiazole",
+  "aliases": [],
+  "smiles": "c1ccc2scnc2c1",
+  "image": "structures/basics/b091.svg"
+ },
+ {
+  "id": "b092",
+  "category": "organic",
+  "name": "Cinnamic acid",
+  "answer": "Cinnamic acid",
+  "aliases": [],
+  "smiles": "OC(=O)/C=C/c1ccccc1",
+  "image": "structures/basics/b092.svg"
+ },
+ {
+  "id": "b093",
+  "category": "organic",
+  "name": "Guanidine",
+  "answer": "Guanidine",
+  "aliases": [],
+  "smiles": "NC(N)=N",
+  "image": "structures/basics/b093.svg"
+ },
+ {
+  "id": "b094",
+  "category": "heterocycle",
+  "name": "Morpholine",
+  "answer": "Morpholine",
+  "aliases": [],
+  "smiles": "C1COCCN1",
+  "image": "structures/basics/b094.svg"
+ },
+ {
+  "id": "b095",
+  "category": "aminoacid",
+  "name": "Methionine",
+  "answer": "Methionine (Met, M)",
+  "aliases": [],
+  "code3": "Met",
+  "code1": "M",
+  "smiles": "CSCC[C@H](N)C(=O)O",
+  "image": "structures/basics/b095.svg"
+ },
+ {
+  "id": "b096",
+  "category": "organic",
+  "name": "Malate",
+  "answer": "Malate (malic acid)",
+  "aliases": [
+   "malic acid"
+  ],
+  "smiles": "[O-]C(=O)CC(O)C(=O)[O-]",
+  "image": "structures/basics/b096.svg"
+ },
+ {
+  "id": "b097",
+  "category": "organic",
+  "name": "Imine",
+  "answer": "Imine",
+  "aliases": [],
+  "smiles": "*C(*)=N* |$R<sub>1</sub>;;R<sub>2</sub>;;R<sub>3</sub>$|",
+  "image": "structures/basics/b097.svg"
+ },
+ {
+  "id": "b098",
+  "category": "aminoacid",
+  "name": "Isoleucine",
+  "answer": "Isoleucine (Ile, I)",
+  "aliases": [],
+  "code3": "Ile",
+  "code1": "I",
+  "smiles": "CC[C@H](C)[C@H](N)C(=O)O",
+  "image": "structures/basics/b098.svg"
+ },
+ {
+  "id": "b099",
+  "category": "organic",
+  "name": "Sulfone",
+  "answer": "Sulfone",
+  "aliases": [],
+  "smiles": "*S(=O)(=O)* |$R;;;;R'$|",
+  "image": "structures/basics/b099.svg"
+ },
+ {
+  "id": "b100",
+  "category": "heterocycle",
+  "name": "4H-Pyran",
+  "answer": "4H-Pyran",
+  "aliases": [
+   "pyran"
+  ],
+  "smiles": "C1C=COC=C1",
+  "image": "structures/basics/b100.svg"
+ },
+ {
+  "id": "b101",
+  "category": "aminoacid",
+  "name": "Glycine",
+  "answer": "Glycine (Gly, G)",
+  "aliases": [],
+  "code3": "Gly",
+  "code1": "G",
+  "smiles": "NCC(=O)O",
+  "image": "structures/basics/b101.svg"
+ },
+ {
+  "id": "b102",
+  "category": "heterocycle",
+  "name": "Pteridine",
+  "answer": "Pteridine",
+  "aliases": [],
+  "smiles": "c1cnc2ncncc2n1",
+  "image": "structures/basics/b102.svg"
+ },
+ {
+  "id": "b103",
+  "category": "organic",
+  "name": "Hydrazone",
+  "answer": "Hydrazone",
+  "aliases": [],
+  "smiles": "NN=C(*)* |$;;;R<sub>1</sub>;R<sub>2</sub>$|",
+  "image": "structures/basics/b103.svg"
+ },
+ {
+  "id": "b104",
+  "category": "heterocycle",
+  "name": "Penicillin core",
+  "answer": "β-Lactam 항생제 골격 (penicillin core)",
+  "aliases": [
+   "penicillin core",
+   "β-Lactam 항생제 골격",
+   "penam",
+   "penicillin",
+   "6-APA"
+  ],
+  "smiles": "*NC1C(=O)N2C1SC(C)(C)C2C(=O)O |$R;;;;;;;;;;;;;;$|",
+  "image": "structures/basics/b104.svg"
+ },
+ {
+  "id": "b105",
+  "category": "heterocycle",
+  "name": "Barbital",
+  "answer": "Barbital",
+  "aliases": [],
+  "smiles": "CCC1(CC)C(=O)NC(=O)NC1=O",
+  "image": "structures/basics/b105.svg"
+ },
+ {
+  "id": "b106",
+  "category": "organic",
+  "name": "Urea",
+  "answer": "Urea",
+  "aliases": [],
+  "smiles": "NC(N)=O",
+  "image": "structures/basics/b106.svg"
+ },
+ {
+  "id": "b107",
+  "category": "organic",
+  "name": "Carbamic acid",
+  "answer": "Carbamic acid",
+  "aliases": [],
+  "smiles": "NC(=O)O",
+  "image": "structures/basics/b107.svg"
+ },
+ {
+  "id": "b108",
+  "category": "nucleic",
+  "name": "dTMP",
+  "answer": "dTMP (thymidine 5'-monophosphate)",
+  "aliases": [
+   "thymidine 5'-monophosphate",
+   "thymidine monophosphate",
+   "TMP"
+  ],
+  "smiles": "CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)COP(=O)(O)O)O",
+  "image": "structures/basics/b108.svg"
+ },
+ {
+  "id": "b109",
+  "category": "heterocycle",
+  "name": "Purine",
+  "answer": "Purine",
+  "aliases": [],
+  "smiles": "c1ncc2[nH]cnc2n1",
+  "image": "structures/basics/b109.svg"
+ },
+ {
+  "id": "b110",
+  "category": "nucleic",
+  "name": "Adenosine",
+  "answer": "Adenosine",
+  "aliases": [],
+  "smiles": "C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)N",
+  "image": "structures/basics/b110.svg"
+ },
+ {
+  "id": "b111",
+  "category": "organic",
+  "name": "Pyruvic acid",
+  "answer": "Pyruvic acid",
+  "aliases": [
+   "pyruvate"
+  ],
+  "smiles": "CC(=O)C(=O)O",
+  "image": "structures/basics/b111.svg"
+ },
+ {
+  "id": "b112",
+  "category": "heterocycle",
+  "name": "Cephalosporin core",
+  "answer": "Cepha 계열의 골격 (cephalosporin core)",
+  "aliases": [
+   "cephalosporin core",
+   "Cepha 계열의 골격",
+   "cephem",
+   "cepham",
+   "cephalosporin",
+   "7-ACA"
+  ],
+  "smiles": "*NC1C(=O)N2C(C(=O)O)=C(COC(C)=O)CSC12 |$R;;;;;;;;;;;;;;;;;;;$|",
+  "image": "structures/basics/b112.svg"
+ },
+ {
+  "id": "b113",
+  "category": "heterocycle",
+  "name": "Isoxazole",
+  "answer": "Isoxazole",
+  "aliases": [],
+  "smiles": "c1cnoc1",
+  "image": "structures/basics/b113.svg"
+ },
+ {
+  "id": "b114",
+  "category": "organic",
+  "name": "Imide",
+  "answer": "Imide",
+  "aliases": [],
+  "smiles": "*C(=O)N(*)C(*)=O |$R<sub>2</sub>;;;;R<sub>1</sub>;;R<sub>3</sub>;$|",
+  "image": "structures/basics/b114.svg"
+ },
+ {
+  "id": "b115",
+  "category": "organic",
+  "name": "Thiourea",
+  "answer": "Thiourea",
+  "aliases": [],
+  "smiles": "NC(N)=S",
+  "image": "structures/basics/b115.svg"
+ },
+ {
+  "id": "b116",
+  "category": "organic",
+  "name": "Adrenaline",
+  "answer": "Adrenaline (epinephrine)",
+  "aliases": [
+   "epinephrine"
+  ],
+  "smiles": "CNC[C@H](O)c1ccc(O)c(O)c1",
+  "image": "structures/basics/b116.svg"
+ },
+ {
+  "id": "b117",
+  "category": "aminoacid",
+  "name": "Arginine",
+  "answer": "Arginine (Arg, R)",
+  "aliases": [],
+  "code3": "Arg",
+  "code1": "R",
+  "smiles": "N[C@@H](CCCNC(=N)N)C(=O)O",
+  "image": "structures/basics/b117.svg"
+ },
+ {
+  "id": "b118",
+  "category": "organic",
+  "name": "Iminium salt",
+  "answer": "Iminium salt",
+  "aliases": [
+   "iminium"
+  ],
+  "smiles": "*C(*)=[N+](*)* |$R<sub>1</sub>;;R<sub>2</sub>;;R<sub>3</sub>;R<sub>4</sub>$|",
+  "image": "structures/basics/b118.svg"
+ },
+ {
+  "id": "b119",
+  "category": "heterocycle",
+  "name": "Pyrimidine",
+  "answer": "Pyrimidine",
+  "aliases": [],
+  "smiles": "c1cncnc1",
+  "image": "structures/basics/b119.svg"
+ },
+ {
+  "id": "b120",
+  "category": "nucleic",
+  "name": "Thymidine",
+  "answer": "Thymidine",
+  "aliases": [
+   "deoxythymidine"
+  ],
+  "smiles": "CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)CO)O",
+  "image": "structures/basics/b120.svg"
+ },
+ {
+  "id": "b121",
+  "category": "organic",
+  "name": "Acetylcholine",
+  "answer": "Acetylcholine",
+  "aliases": [
+   "ACh"
+  ],
+  "smiles": "CC(=O)OCC[N+](C)(C)C",
+  "image": "structures/basics/b121.svg"
+ },
+ {
+  "id": "b122",
+  "category": "organic",
+  "name": "DOPA",
+  "answer": "DOPA (3,4-dihydroxy-L-phenylalanine)",
+  "aliases": [
+   "3",
+   "4-dihydroxy-L-phenylalanine",
+   "L-DOPA",
+   "levodopa"
+  ],
+  "smiles": "N[C@@H](Cc1ccc(O)c(O)c1)C(=O)O",
+  "image": "structures/basics/b122.svg"
+ },
+ {
+  "id": "b123",
+  "category": "organic",
+  "name": "Isocyanate",
+  "answer": "Isocyanate",
+  "aliases": [],
+  "smiles": "O=C=N* |$;;;R$|",
+  "image": "structures/basics/b123.svg"
+ },
+ {
+  "id": "b124",
+  "category": "organic",
+  "name": "Sodium nitrate",
+  "answer": "Sodium nitrate",
+  "aliases": [
+   "NaNO3"
+  ],
+  "smiles": "[Na+].[O-][N+](=O)[O-]",
+  "image": "structures/basics/b124.svg"
+ },
+ {
+  "id": "b125",
+  "category": "organic",
+  "name": "PABA",
+  "answer": "PABA (p-aminobenzoic acid)",
+  "aliases": [
+   "p-aminobenzoic acid",
+   "4-aminobenzoic acid",
+   "para-aminobenzoic acid"
+  ],
+  "smiles": "Nc1ccc(cc1)C(=O)O",
+  "image": "structures/basics/b125.svg"
+ },
+ {
+  "id": "b126",
+  "category": "heterocycle",
+  "name": "Pyrazolidine",
+  "answer": "Pyrazolidine",
+  "aliases": [],
+  "smiles": "C1CNNC1",
+  "image": "structures/basics/b126.svg"
+ },
+ {
+  "id": "b127",
+  "category": "heterocycle",
+  "name": "δ-Lactam",
+  "answer": "Lactam (δ-lactam, 6원환)",
+  "aliases": [
+   "δ-lactam",
+   "Lactam",
+   "delta-lactam",
+   "2-piperidone",
+   "piperidinone",
+   "valerolactam"
+  ],
+  "smiles": "O=C1CCCCN1",
+  "image": "structures/basics/b127.svg"
+ },
+ {
+  "id": "b128",
+  "category": "organic",
+  "name": "Maleate",
+  "answer": "Maleate (maleic acid)",
+  "aliases": [
+   "maleic acid"
+  ],
+  "smiles": "[O-]C(=O)/C=C\\C(=O)[O-]",
+  "image": "structures/basics/b128.svg"
+ },
+ {
+  "id": "b129",
+  "category": "organic",
+  "name": "Catechol",
+  "answer": "Catechol",
+  "aliases": [
+   "pyrocatechol",
+   "1,2-dihydroxybenzene"
+  ],
+  "smiles": "Oc1ccccc1O",
+  "image": "structures/basics/b129.svg"
+ },
+ {
+  "id": "b130",
+  "category": "nucleic",
+  "name": "dGMP",
+  "answer": "dGMP (2'-deoxyguanosine 5'-monophosphate)",
+  "aliases": [
+   "2'-deoxyguanosine 5'-monophosphate",
+   "deoxyguanosine monophosphate"
+  ],
+  "smiles": "C1[C@@H]([C@H](O[C@H]1N2C=NC3=C2N=C(NC3=O)N)COP(=O)(O)O)O",
+  "image": "structures/basics/b130.svg"
+ },
+ {
+  "id": "b131",
+  "category": "organic",
+  "name": "Ethyl chloroformate",
+  "answer": "Ethyl chloroformate",
+  "aliases": [],
+  "smiles": "CCOC(=O)Cl",
+  "image": "structures/basics/b131.svg"
+ },
+ {
+  "id": "b132",
+  "category": "heterocycle",
+  "name": "Pyrazole",
+  "answer": "Pyrazole",
+  "aliases": [],
+  "smiles": "c1cn[nH]c1",
+  "image": "structures/basics/b132.svg"
+ },
+ {
+  "id": "b133",
+  "category": "aminoacid",
+  "name": "Aspartic acid",
+  "answer": "Aspartic acid (Asp, D)",
+  "aliases": [
+   "aspartate"
+  ],
+  "code3": "Asp",
+  "code1": "D",
+  "smiles": "N[C@@H](CC(=O)O)C(=O)O",
+  "image": "structures/basics/b133.svg"
+ },
+ {
+  "id": "b134",
+  "category": "organic",
+  "name": "Glucose",
+  "answer": "Glucose (D-glucose)",
+  "aliases": [
+   "D-glucose"
+  ],
+  "smiles": "O=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+  "image": "structures/basics/b134.svg"
+ },
+ {
+  "id": "b135",
+  "category": "organic",
+  "name": "Benzophenone",
+  "answer": "Benzophenone",
+  "aliases": [],
+  "smiles": "O=C(c1ccccc1)c1ccccc1",
+  "image": "structures/basics/b135.svg"
+ },
+ {
+  "id": "b136",
+  "category": "heterocycle",
+  "name": "Xanthene",
+  "answer": "Xanthene",
+  "aliases": [],
+  "smiles": "c1ccc2c(c1)Cc1ccccc1O2",
+  "image": "structures/basics/b136.svg"
+ },
+ {
+  "id": "b137",
+  "category": "heterocycle",
+  "name": "Benzofuran",
+  "answer": "Benzofuran",
+  "aliases": [],
+  "smiles": "c1ccc2occc2c1",
+  "image": "structures/basics/b137.svg"
+ },
+ {
+  "id": "b138",
+  "category": "organic",
+  "name": "Sulfoxide",
+  "answer": "Sulfoxide",
+  "aliases": [],
+  "smiles": "*S(*)=O |$R;;R';$|",
+  "image": "structures/basics/b138.svg"
+ },
+ {
+  "id": "b139",
+  "category": "heterocycle",
+  "name": "1,2-Thiazine",
+  "answer": "1,2-Thiazine",
+  "aliases": [],
+  "smiles": "C1=CSNC=C1",
+  "image": "structures/basics/b139.svg"
+ },
+ {
+  "id": "b140",
+  "category": "nucleic",
+  "name": "Thymine",
+  "answer": "Thymine",
+  "aliases": [],
+  "smiles": "Cc1c[nH]c(=O)[nH]c1=O",
+  "image": "structures/basics/b140.svg"
+ },
+ {
+  "id": "b141",
+  "category": "organic",
+  "name": "Acetone",
+  "answer": "Acetone",
+  "aliases": [],
+  "smiles": "CC(C)=O",
+  "image": "structures/basics/b141.svg"
+ },
+ {
+  "id": "b142",
+  "category": "heterocycle",
+  "name": "Pyrrole",
+  "answer": "Pyrrole",
+  "aliases": [],
+  "smiles": "c1cc[nH]c1",
+  "image": "structures/basics/b142.svg"
+ },
+ {
+  "id": "b143",
+  "category": "aminoacid",
+  "name": "Alanine",
+  "answer": "Alanine (Ala, A)",
+  "aliases": [],
+  "code3": "Ala",
+  "code1": "A",
+  "smiles": "C[C@H](N)C(=O)O",
+  "image": "structures/basics/b143.svg"
+ },
+ {
+  "id": "b144",
+  "category": "aminoacid",
+  "name": "Proline",
+  "answer": "Proline (Pro, P)",
+  "aliases": [],
+  "code3": "Pro",
+  "code1": "P",
+  "smiles": "OC(=O)[C@@H]1CCCN1",
+  "image": "structures/basics/b144.svg"
+ },
+ {
+  "id": "b145",
+  "category": "heterocycle",
+  "name": "Thiazole",
+  "answer": "Thiazole",
+  "aliases": [],
+  "smiles": "c1cscn1",
+  "image": "structures/basics/b145.svg"
+ },
+ {
+  "id": "b146",
+  "category": "heterocycle",
+  "name": "2-Thiapiperidine",
+  "answer": "2-Thiapiperidine",
+  "aliases": [],
+  "smiles": "C1CCSNC1",
+  "image": "structures/basics/b146.svg"
+ },
+ {
+  "id": "b147",
+  "category": "organic",
+  "name": "Citrate",
+  "answer": "Citrate (citric acid)",
+  "aliases": [
+   "citric acid"
+  ],
+  "smiles": "[O-]C(=O)CC(O)(CC(=O)[O-])C(=O)[O-]",
+  "image": "structures/basics/b147.svg"
+ },
+ {
+  "id": "b148",
+  "category": "organic",
+  "name": "β-Keto acid",
+  "answer": "β-Keto acid",
+  "aliases": [
+   "beta-keto acid",
+   "acetoacetic acid"
+  ],
+  "smiles": "CC(=O)CC(=O)O",
+  "image": "structures/basics/b148.svg"
+ },
+ {
+  "id": "b149",
+  "category": "organic",
+  "name": "Allyl",
+  "answer": "Allyl",
+  "aliases": [],
+  "smiles": "*CC=C",
+  "image": "structures/basics/b149.svg"
+ },
+ {
+  "id": "b150",
+  "category": "heterocycle",
+  "name": "3H-1,4-Benzodiazepine",
+  "answer": "3H-1,4-Benzodiazepine",
+  "aliases": [
+   "benzodiazepine",
+   "1,4-benzodiazepine"
+  ],
+  "smiles": "C1C=Nc2ccccc2C=N1",
+  "image": "structures/basics/b150.svg"
+ },
+ {
+  "id": "b151",
+  "category": "organic",
+  "name": "Benzyl",
+  "answer": "Benzyl",
+  "aliases": [
+   "Bn",
+   "Bzl"
+  ],
+  "smiles": "*Cc1ccccc1",
+  "image": "structures/basics/b151.svg"
+ },
+ {
+  "id": "b152",
+  "category": "nucleic",
+  "name": "Uracil",
+  "answer": "Uracil",
+  "aliases": [],
+  "smiles": "O=c1cc[nH]c(=O)[nH]1",
+  "image": "structures/basics/b152.svg"
+ },
+ {
+  "id": "b153",
+  "category": "nucleic",
+  "name": "Cytidine",
+  "answer": "Cytidine",
+  "aliases": [],
+  "smiles": "C1=CN(C(=O)N=C1N)[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O",
+  "image": "structures/basics/b153.svg"
+ },
+ {
+  "id": "b154",
+  "category": "heterocycle",
+  "name": "1,2,4-Triazole",
+  "answer": "1,2,4-Triazole",
+  "aliases": [],
+  "smiles": "c1nc[nH]n1",
+  "image": "structures/basics/b154.svg"
+ },
+ {
+  "id": "b155",
+  "category": "heterocycle",
+  "name": "Piperazine",
+  "answer": "Piperazine",
+  "aliases": [],
+  "smiles": "C1CNCCN1",
+  "image": "structures/basics/b155.svg"
+ },
+ {
+  "id": "b156",
+  "category": "organic",
+  "name": "Naphthalene",
+  "answer": "Naphthalene",
+  "aliases": [],
+  "smiles": "c1ccc2ccccc2c1",
+  "image": "structures/basics/b156.svg"
+ },
+ {
+  "id": "b157",
+  "category": "heterocycle",
+  "name": "Piperidine",
+  "answer": "Piperidine",
+  "aliases": [],
+  "smiles": "C1CCNCC1",
+  "image": "structures/basics/b157.svg"
+ },
+ {
+  "id": "b158",
+  "category": "heterocycle",
+  "name": "Hydantoin",
+  "answer": "Hydantoin",
+  "aliases": [
+   "imidazolidinedione",
+   "imidazolidine-2,4-dione"
+  ],
+  "smiles": "O=C1CNC(=O)N1",
+  "image": "structures/basics/b158.svg"
+ },
+ {
+  "id": "b159",
+  "category": "organic",
+  "name": "Oxalic acid",
+  "answer": "Oxalic acid",
+  "aliases": [
+   "oxalate"
+  ],
+  "smiles": "OC(=O)C(=O)O",
+  "image": "structures/basics/b159.svg"
+ },
+ {
+  "id": "b160",
+  "category": "aminoacid",
+  "name": "Leucine",
+  "answer": "Leucine (Leu, L)",
+  "aliases": [],
+  "code3": "Leu",
+  "code1": "L",
+  "smiles": "CC(C)C[C@H](N)C(=O)O",
+  "image": "structures/basics/b160.svg"
+ },
+ {
+  "id": "b161",
+  "category": "peptide",
+  "name": "Gly-Ala-Asp",
+  "answer": "NH2-GAD-CO2H (Gly-Ala-Asp)",
+  "aliases": [
+   "NH2-GAD-CO2H",
+   "GAD"
+  ],
+  "sequence": "GAD",
+  "smiles": "NCC(=O)N[C@@H](C)C(=O)N[C@@H](CC(=O)O)C(=O)O",
+  "image": "structures/basics/b161.svg"
+ },
+ {
+  "id": "b162",
+  "category": "peptide",
+  "name": "Ser-Lys-Phe",
+  "answer": "NH2-SKF-CO2H (Ser-Lys-Phe)",
+  "aliases": [
+   "NH2-SKF-CO2H",
+   "SKF"
+  ],
+  "sequence": "SKF",
+  "smiles": "N[C@@H](CO)C(=O)N[C@@H](CCCCN)C(=O)N[C@@H](Cc1ccccc1)C(=O)O",
+  "image": "structures/basics/b162.svg"
+ },
+ {
+  "id": "b163",
+  "category": "peptide",
+  "name": "Tyr-Cys-Glu",
+  "answer": "NH2-YCE-CO2H (Tyr-Cys-Glu)",
+  "aliases": [
+   "NH2-YCE-CO2H",
+   "YCE"
+  ],
+  "sequence": "YCE",
+  "smiles": "N[C@@H](Cc1ccc(O)cc1)C(=O)N[C@@H](CS)C(=O)N[C@@H](CCC(=O)O)C(=O)O",
+  "image": "structures/basics/b163.svg"
+ },
+ {
+  "id": "b164",
+  "category": "peptide",
+  "name": "Met-His-Trp",
+  "answer": "NH2-MHW-CO2H (Met-His-Trp)",
+  "aliases": [
+   "NH2-MHW-CO2H",
+   "MHW"
+  ],
+  "sequence": "MHW",
+  "smiles": "N[C@@H](CCSC)C(=O)N[C@@H](Cc1c[nH]cn1)C(=O)N[C@@H](Cc1c[nH]c2ccccc12)C(=O)O",
+  "image": "structures/basics/b164.svg"
+ }
+]

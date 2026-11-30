@@ -18,6 +18,17 @@ const EXTRA_ALIASES = {
   'isopropylantipyrine, IPA(Propyphenazone)': ['propyphenazone', 'IPA', '프로피페나존'],
 };
 
+/** "acyclovir, prodrug" → acyclovir / "L-dopa(levodopa)" → L-dopa, levodopa / "a/b" → a, b */
+function nameVariants(n) {
+  const out = new Set();
+  const base = n.replace(/\(?\s*prodrug\s*\)?/gi, '').replace(/,\s*$/, '').trim();
+  out.add(base);
+  const paren = base.match(/^(.*?)\s*\((.+)\)\s*$/);
+  if (paren) { out.add(paren[1].trim()); out.add(paren[2].trim()); }
+  for (const v of [...out]) for (const sep of [',', '/']) if (v.includes(sep)) for (const part of v.split(sep)) out.add(part.trim());
+  return [...out].filter(v => v && v.toLowerCase() !== 'prodrug');
+}
+
 const pages = readPages(openPdf(src));
 const drugs = [];
 let chapter = 0, chapterTitle = '';
@@ -66,11 +77,9 @@ fs.mkdirSync('public/structures/drugs', { recursive: true });
 const out = drugs.map((x, i) => {
   const id = 'd' + String(i + 1).padStart(3, '0');
   fs.writeFileSync(`public/structures/drugs/${id}.png`, x._png);
-  const aliases = new Set(x.aliases);
+  const aliases = new Set([...x.aliases, ...nameVariants(x.name), ...nameVariants(x.nameKo)]);
   for (const a of EXTRA_ALIASES[x.name] ?? []) aliases.add(a);
-  if (x.name.includes(',')) for (const part of x.name.split(',')) aliases.add(part.trim());
-  if (x.nameKo.includes(',')) for (const part of x.nameKo.split(',')) aliases.add(part.trim());
-  if (/\(.+\)/.test(x.nameKo)) aliases.add(x.nameKo.replace(/\s*\(.*\)\s*/, '').trim());
+  aliases.delete(x.name); aliases.delete(x.nameKo);
   const isRedrawn = redrawn.some(r => r.id === id);
   return {
     id, chapter: x.chapter, chapterTitle: x.chapterTitle, name: x.name, nameKo: x.nameKo,

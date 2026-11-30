@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import drugs from '../data/drugs.json';
 import key from '../data/answer-key.json';
 import drugExams from '../data/drug-exams.json';
+import redrawn from '../data/redrawn.json';
 
 const norm = (s: string) => s.replace(/\s+/g, '');
 
@@ -24,6 +25,21 @@ describe('drugs.json', () => {
       expect(norm(d.target), `${k.exam} ${k.no}`).toBe(norm(k.target));
       expect(norm(d.disease), `${k.exam} ${k.no}`).toBe(norm(k.disease));
     }
+  });
+});
+
+describe('redrawn.json', () => {
+  it('새로 그린 약물은 svg를 쓰고 이름이 맞다', () => {
+    for (const r of redrawn) {
+      const d = drugs.find(x => x.id === r.id)!;
+      expect(d.redrawn, r.id).toBe(true);
+      expect(d.image).toMatch(/\.svg$/);
+      expect(d.name.toLowerCase()).toContain(r.name.toLowerCase());
+    }
+    expect(drugs.filter(d => d.redrawn).length).toBe(redrawn.length);
+  });
+  it("별칭에 'prodrug'가 없다", () => {
+    for (const d of drugs) expect(d.aliases.map(a => a.toLowerCase()), d.name).not.toContain('prodrug');
   });
 });
 

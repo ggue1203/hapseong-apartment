@@ -64,8 +64,8 @@
   "target": "GABAA allosteric agonist",
   "disease": "불면, 진정, 간질",
   "structClass": "barbiturate",
-  "image": "structures/drugs/d005.png",
-  "redrawn": false
+  "image": "structures/drugs/d005.svg",
+  "redrawn": true
  },
  {
   "id": "d006",
@@ -451,7 +451,10 @@
   "name": "L-dopa(levodopa)",
   "nameKo": "엘도파 (레보도파)",
   "aliases": [
-   "엘도파"
+   "L-dopa",
+   "levodopa",
+   "엘도파",
+   "레보도파"
   ],
   "target": "dopamine의 prodrug",
   "disease": "파킨슨병",
@@ -742,8 +745,8 @@
   "target": "selective α1-adrenergic receptor agonist",
   "disease": "부분마취 시의 혈관수축제로 사용한다. - 코막힘 완화",
   "structClass": "교감신경길항제, aryloxypropanolamine",
-  "image": "structures/drugs/d057.png",
-  "redrawn": false
+  "image": "structures/drugs/d057.svg",
+  "redrawn": true
  },
  {
   "id": "d058",
@@ -755,8 +758,8 @@
   "target": "alpha&beta1 adrenergic antagonist",
   "disease": "고혈압치료(균형잡힌 혈관 이완)",
   "structClass": "교감신경길항제, phenyloxypropanolamine",
-  "image": "structures/drugs/d058.png",
-  "redrawn": false
+  "image": "structures/drugs/d058.svg",
+  "redrawn": true
  },
  {
   "id": "d059",
@@ -846,8 +849,8 @@
   "target": "Selective serotonin reuptake inhibitor (SSRI)",
   "disease": "항우울제, 항불안약",
   "structClass": "기타 약물",
-  "image": "structures/drugs/d065.png",
-  "redrawn": false
+  "image": "structures/drugs/d065.svg",
+  "redrawn": true
  },
  {
   "id": "d066",
@@ -868,7 +871,10 @@
   "name": "benoxinate(oxybuprocaine)",
   "nameKo": "베녹시네이트 (옥시부프로카인)",
   "aliases": [
-   "베녹시네이트"
+   "benoxinate",
+   "oxybuprocaine",
+   "베녹시네이트",
+   "옥시부프로카인"
   ],
   "target": "voltage -gated Na+ channel blocker",
   "disease": "국소마취",
@@ -1051,8 +1057,8 @@
   "target": "phosphodiesterase 3 (PDE3) inhibitor It potentiates the effect of cyclic adenosine cAMP-> 심장수축력 up",
   "disease": "강심제",
   "structClass": "강심제",
-  "image": "structures/drugs/d081.png",
-  "redrawn": false
+  "image": "structures/drugs/d081.svg",
+  "redrawn": true
  },
  {
   "id": "d082",
@@ -1103,8 +1109,8 @@
   "target": "beta blocker-like and potassium channel blocker-like (Class III)",
   "disease": "부정맥 치료제",
   "structClass": "부정맥치료제",
-  "image": "structures/drugs/d085.png",
-  "redrawn": false
+  "image": "structures/drugs/d085.svg",
+  "redrawn": true
  },
  {
   "id": "d086",
@@ -1246,8 +1252,8 @@
   "target": "irreversible antagonist of P2Y11 (ADP receptor)",
   "disease": "항혈소판제제",
   "structClass": "기타 약물",
-  "image": "structures/drugs/d096.png",
-  "redrawn": false
+  "image": "structures/drugs/d096.svg",
+  "redrawn": true
  },
  {
   "id": "d097",
@@ -1347,7 +1353,10 @@
   "name": "acetaminophen (paracetamol)",
   "nameKo": "아세트아미노펜 (파라세타몰)",
   "aliases": [
-   "아세트아미노펜"
+   "acetaminophen",
+   "paracetamol",
+   "아세트아미노펜",
+   "파라세타몰"
   ],
   "target": "체온중추 작용",
   "disease": "해열진통제",
@@ -1362,12 +1371,14 @@
   "name": "isopropylantipyrine, IPA(Propyphenazone)",
   "nameKo": "이소프로필안티피린 (프로피페나존)",
   "aliases": [
-   "propyphenazone",
-   "IPA",
-   "프로피페나존",
+   "isopropylantipyrine, IPA",
+   "Propyphenazone",
    "isopropylantipyrine",
    "IPA(Propyphenazone)",
-   "이소프로필안티피린"
+   "IPA",
+   "이소프로필안티피린",
+   "프로피페나존",
+   "propyphenazone"
   ],
   "target": "nonselective COX inhibitor",
   "disease": "해열진통제",
@@ -1398,8 +1409,8 @@
   "target": "nonselective COX inhibitor",
   "disease": "소염진통제",
   "structClass": "arylacetic acid 약물",
-  "image": "structures/drugs/d107.png",
-  "redrawn": false
+  "image": "structures/drugs/d107.svg",
+  "redrawn": true
  },
  {
   "id": "d108",
@@ -1407,12 +1418,14 @@
   "chapterTitle": "해열진통제 및 소염진통제",
   "name": "sulindac (prodrug)",
   "nameKo": "설린닥",
-  "aliases": [],
+  "aliases": [
+   "sulindac"
+  ],
   "target": "nonselective COX inhibitor",
   "disease": "소염진통제",
   "structClass": "arylacetic acid 약물",
-  "image": "structures/drugs/d108.png",
-  "redrawn": false
+  "image": "structures/drugs/d108.svg",
+  "redrawn": true
  },
  {
   "id": "d109",
@@ -1424,8 +1437,8 @@
   "target": "nonselective COX inhibitor, COX-2에 친화력이 조금 더 높음",
   "disease": "소염진통제",
   "structClass": "arylacetic acid 약물",
-  "image": "structures/drugs/d109.png",
-  "redrawn": false
+  "image": "structures/drugs/d109.svg",
+  "redrawn": true
  },
  {
   "id": "d110",
@@ -1489,8 +1502,8 @@
   "target": "nonselective COX inhibitor",
   "disease": "소염진통제",
   "structClass": "기타 약물",
-  "image": "structures/drugs/d114.png",
-  "redrawn": false
+  "image": "structures/drugs/d114.svg",
+  "redrawn": true
  },
  {
   "id": "d115",
@@ -1515,8 +1528,8 @@
   "target": "H1 receptor antagonist (active form)",
   "disease": "항알러지 약물",
   "structClass": "항알레르기 약물piperazine",
-  "image": "structures/drugs/d116.png",
-  "redrawn": false
+  "image": "structures/drugs/d116.svg",
+  "redrawn": true
  },
  {
   "id": "d117",
@@ -1619,8 +1632,8 @@
   "target": "말라리아의 lysosozyme에 1000배 축적되어 철이온과 결합하여 대사 방해",
   "disease": "항말라리아제",
   "structClass": "항말라리아",
-  "image": "structures/drugs/d124.png",
-  "redrawn": false
+  "image": "structures/drugs/d124.svg",
+  "redrawn": true
  },
  {
   "id": "d125",
@@ -1642,7 +1655,8 @@
   "name": "penicillin G",
   "nameKo": "페니실린 지 (벤질페니실린)",
   "aliases": [
-   "페니실린 지"
+   "페니실린 지",
+   "벤질페니실린"
   ],
   "target": "transpeptidase inhibitor",
   "disease": "광범위 항생제",
@@ -1710,7 +1724,12 @@
   "chapterTitle": "항생제",
   "name": "sulfamethoxazole/trimethoprim",
   "nameKo": "설파메톡사졸 / 트리메토프림",
-  "aliases": [],
+  "aliases": [
+   "sulfamethoxazole",
+   "trimethoprim",
+   "설파메톡사졸",
+   "트리메토프림"
+  ],
   "target": "Sulfamethoxazole: dihypteroate synthetase 저해제, Trimethoprim : dihydrofolate reductase 저해제",
   "disease": "지속성 항균제, 장내 감염증, 호흡기 및 요로감염증",
   "structClass": "sulfa drug",
@@ -1788,7 +1807,9 @@
   "chapterTitle": "항산성균약물",
   "name": "isoniazid (prodrug)",
   "nameKo": "이소니아지드",
-  "aliases": [],
+  "aliases": [
+   "isoniazid"
+  ],
   "target": "Mycolic acic 합성 억제",
   "disease": "항결핵균 약물",
   "image": "structures/drugs/d137.png",
@@ -1813,7 +1834,10 @@
   "name": "PAS (p-aminosalicylic acid)",
   "nameKo": "파스 (파라아미노살리실산)",
   "aliases": [
-   "파스"
+   "PAS",
+   "p-aminosalicylic acid",
+   "파스",
+   "파라아미노살리실산"
   ],
   "target": "Folate 합성효소 억제제 (PABA와 경쟁)",
   "disease": "항결핵균 약물",
@@ -1827,8 +1851,7 @@
   "name": "acyclovir, prodrug",
   "nameKo": "아시클로버",
   "aliases": [
-   "acyclovir",
-   "prodrug"
+   "acyclovir"
   ],
   "target": "DNA polymerase 억제 작용(deoxyguanosine triphosphate의 경쟁적 억제제),Viral thymidine kinase에 의해 monophosphate가된 후 triphosphate로 변형, 일종의 prodrug",
   "disease": "HSV 감염증, 단순포진",
@@ -1843,14 +1866,13 @@
   "name": "adefovir dipivoxil, prodrug",
   "nameKo": "아데포비어 디피복실",
   "aliases": [
-   "adefovir dipivoxil",
-   "prodrug"
+   "adefovir dipivoxil"
   ],
   "target": "Reverse Transcriptase inhibitor, Adefovir의 prodrug",
   "disease": "B형 간염치료제",
   "structClass": "nucleoside 약물",
-  "image": "structures/drugs/d141.png",
-  "redrawn": false
+  "image": "structures/drugs/d141.svg",
+  "redrawn": true
  },
  {
   "id": "d142",
@@ -1859,8 +1881,7 @@
   "name": "zidovudine, prodrug",
   "nameKo": "지도부딘",
   "aliases": [
-   "zidovudine",
-   "prodrug"
+   "zidovudine"
   ],
   "target": "Reverse transcriptase inhibitor, Celluar enzyme에 의해 triphosphate로 바뀜, HIV DNA termination은 특이적",
   "disease": "AIDS 치료제",
@@ -1878,8 +1899,8 @@
   "target": "HSV-2 DNA polymerase에 대한 deoxyquanosine triphosphate의상경적 대사길항제인 penciclovir triphosphate 로 변환 (by viral thimydine kinase, celluar kinase)",
   "disease": "대상포진",
   "structClass": "nucleoside 약물",
-  "image": "structures/drugs/d143.png",
-  "redrawn": false
+  "image": "structures/drugs/d143.svg",
+  "redrawn": true
  },
  {
   "id": "d144",
@@ -1891,8 +1912,8 @@
   "target": "Nucleoside analog reverse transcriptase 억제작용",
   "disease": "B형 간염치료제",
   "structClass": "nucleoside 약물",
-  "image": "structures/drugs/d144.png",
-  "redrawn": false
+  "image": "structures/drugs/d144.svg",
+  "redrawn": true
  },
  {
   "id": "d145",
@@ -1913,7 +1934,9 @@
   "chapterTitle": "항암제",
   "name": "cyclophosphamide (prodrug)",
   "nameKo": "시클로포스파미드",
-  "aliases": [],
+  "aliases": [
+   "cyclophosphamide"
+  ],
   "target": "alkylating agent",
   "disease": "악성 종양 치료제",
   "structClass": "알킬화제",
@@ -1930,8 +1953,8 @@
   "target": "allosterically inhibits dihydrofolate reductase (DHFR)",
   "disease": "항암제",
   "structClass": "antimetabolite (항대사)",
-  "image": "structures/drugs/d147.png",
-  "redrawn": false
+  "image": "structures/drugs/d147.svg",
+  "redrawn": true
  },
  {
   "id": "d148",
@@ -2101,8 +2124,8 @@
   "target": "자체가 갑상선 호르몬",
   "disease": "갑상선 기능부전",
   "structClass": "갑상선 호르몬 치료제",
-  "image": "structures/drugs/d160.png",
-  "redrawn": false
+  "image": "structures/drugs/d160.svg",
+  "redrawn": true
  },
  {
   "id": "d161",
@@ -2114,8 +2137,8 @@
   "target": "췌장 분비 lipase inhibitor",
   "disease": "항비만제",
   "structClass": "비만치료제",
-  "image": "structures/drugs/d161.png",
-  "redrawn": false
+  "image": "structures/drugs/d161.svg",
+  "redrawn": true
  },
  {
   "id": "d162",

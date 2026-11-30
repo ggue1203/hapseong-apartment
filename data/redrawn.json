@@ -1,0 +1,21 @@
+[
+ {"id":"d005","name":"phenobarbital","smiles":"CCC1(c2ccccc2)C(=O)NC(=O)NC1=O","reason":"위쪽 N-H 잘림"},
+ {"id":"d057","name":"phenylephrine","smiles":"CNC[C@H](O)c1cccc(O)c1","reason":"위쪽 OH 잘림"},
+ {"id":"d058","name":"carvedilol","smiles":"COc1ccccc1OCCNCC(O)COc1cccc2[nH]c3ccccc3c12","reason":"오른쪽 위 OMe 잘림"},
+ {"id":"d065","name":"paroxetine","smiles":"C1CNC[C@H]([C@@H]1c1ccc(F)cc1)COc1ccc2OCOc2c1","reason":"위쪽 F 잘림"},
+ {"id":"d081","name":"milrinone","smiles":"Cc1[nH]c(=O)c(C#N)cc1-c1ccncc1","reason":"위쪽 C=O 잘림"},
+ {"id":"d085","name":"amiodarone","smiles":"CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1","reason":"위쪽 NEt2 잘림"},
+ {"id":"d096","name":"clopidogrel","smiles":"COC(=O)[C@H](c1ccccc1Cl)N1CCc2sccc2C1","reason":"위쪽 CO2CH3 잘림"},
+ {"id":"d107","name":"indomethacin","smiles":"COc1ccc2n(C(=O)c3ccc(Cl)cc3)c(C)c(CC(=O)O)c2c1","reason":"위쪽 CH2COOH 잘림"},
+ {"id":"d108","name":"sulindac","smiles":"CC1=C(CC(=O)O)c2cc(F)ccc2/C1=C\\c1ccc(cc1)S(C)=O","reason":"위쪽 COOH 잘림"},
+ {"id":"d109","name":"diclofenac","smiles":"OC(=O)Cc1ccccc1Nc1c(Cl)cccc1Cl","reason":"위쪽 CH2·고리 잘림"},
+ {"id":"d114","name":"bendazac","smiles":"OC(=O)COc1nn(Cc2ccccc2)c2ccccc12","reason":"위쪽 benzyl 고리 잘림"},
+ {"id":"d116","name":"cetirizine","smiles":"OC(=O)COCCN1CCN(CC1)C(c1ccccc1)c1ccc(Cl)cc1","reason":"좌우 Cl·OH 잘림"},
+ {"id":"d124","name":"hydroxychloroquine","smiles":"CCN(CCO)CCCC(C)Nc1ccnc2cc(Cl)ccc12","reason":"왼쪽 Cl·HN 잘림"},
+ {"id":"d141","name":"adefovir dipivoxil","smiles":"CC(C)(C)C(=O)OCOP(=O)(COCCn1cnc2c(N)ncnc12)OCOC(=O)C(C)(C)C","reason":"위쪽 NH2 잘림"},
+ {"id":"d143","name":"famciclovir","smiles":"CC(=O)OCC(COC(C)=O)CCn1cnc2cnc(N)nc12","reason":"위쪽 고리·NH2 잘림"},
+ {"id":"d144","name":"lamivudine","smiles":"C1[C@H](O[C@H](S1)CO)n1ccc(N)nc1=O","reason":"위쪽 NH2 잘림"},
+ {"id":"d147","name":"methotrexate","smiles":"CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(cc1)C(=O)N[C@@H](CCC(=O)O)C(=O)O","reason":"위쪽 COOH 잘림"},
+ {"id":"d160","name":"levothyroxine","smiles":"N[C@@H](Cc1cc(I)c(Oc2cc(I)c(O)c(I)c2)c(I)c1)C(=O)O","reason":"위쪽 H2N·COOH 잘림"},
+ {"id":"d161","name":"orlistat","smiles":"CCCCCCCCCCC[C@@H](C[C@H]1[C@@H](C(=O)O1)CCCCCC)OC(=O)[C@H](CC(C)C)NC=O","reason":"위쪽 NHCHO 잘림"}
+]

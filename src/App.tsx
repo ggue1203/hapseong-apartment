@@ -1,6 +1,7 @@
 import { useLayout } from './hooks/useLayout';
 import { TABS, go, useRoute } from './nav';
 import { Practice } from './screens/Practice';
+import { MockExam } from './screens/MockExam';
 
 function Screen({ tab }: { tab: string }) {
   return <div className="page"><h1 className="page-title">{TABS.find(t => t.id === tab)?.label}</h1><p className="muted">준비 중</p></div>;
@@ -21,7 +22,9 @@ export default function App() {
         ))}
       </nav>
       <main className="main">
-        {tab === 'practice' ? <Practice key={params.toString()} params={params} /> : <Screen tab={tab} />}
+        {tab === 'practice' ? <Practice key={params.toString()} params={params} />
+          : tab === 'exam' ? <MockExam />
+          : <Screen tab={tab} />}
       </main>
     </div>
   );

@@ -181,3 +181,13 @@ input { font: inherit; }
 .struct-choice.choice-ok { border-color: var(--ok); box-shadow: 0 0 0 2px var(--ok); background: #eefaf2; }
 .struct-choice.choice-bad { border-color: var(--bad); box-shadow: 0 0 0 2px var(--bad); background: #fdeeee; }
 .app-tablet .struct-choices { grid-template-columns: repeat(4, 1fr); }
+
+/* 모의고사 */
+.exam-group { margin-bottom: 18px; }
+.exam-note { margin: 2px 0 8px; font-size: 13px; }
+.exam-list { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.exam-card { display: grid; gap: 10px; }
+.exam-card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.exam-card .row .btn { flex: 1; }
+.resume { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; border-color: var(--lamp-warm); }
+.exam-title { margin: -4px 0 8px; font-size: 13px; }

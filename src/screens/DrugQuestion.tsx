@@ -26,6 +26,8 @@ export function DrugQuestion({ drug, seed, no, onDone }: Props) {
   const [disease, setDisease] = useState<number | null>(null);
   const [result, setResult] = useState<{ name: NameGrade; target: boolean; disease: boolean; ok: boolean } | null>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
+  const nameRef = useRef<HTMLInputElement>(null);
+  const phone = layout === 'phone';
 
   function submit() {
     const n = gradeName(name, drugAnswers(drug));
@@ -38,23 +40,33 @@ export function DrugQuestion({ drug, seed, no, onDone }: Props) {
   const st = (ok: boolean | undefined) => (ok === undefined ? 'none' : ok ? 'ok' : 'bad');
 
   return (
-    <div className={`question question-${layout}`}>
+    <div className={`question question-${layout}${phone ? ' question-fit' : ''}`}>
       <div className="question-figure">
         {no !== undefined && <div className="qno">{no}</div>}
         <Structure image={drug.image} />
         {result && <div className="chapter-tag">{drug.chapter}장 {drug.chapterTitle}</div>}
       </div>
       <form className="question-form" onSubmit={e => { e.preventDefault(); if (result) onDone(result.ok); else submit(); }}>
+        {phone && result ? (
+          <div className={`name-result ${result.name.ok ? 'ok' : 'bad'}`} role="status">
+            <span className="name-result-mine">{result.name.ok ? (result.name.exact ? '⭕ 정답' : `⭕ 정답 (철자: ${result.name.matched})`) : `❌ 내 답: ${name.trim() || '(빈칸)'}`}</span>
+            <span className="name-result-answer"><b>{drug.name}</b> {drug.nameKo}</span>
+          </div>
+        ) : (
         <NameInput
+          ref={nameRef}
+          enterHint="done"
           label="약물명"
           value={name}
           onChange={setName}
           disabled={!!result}
           state={st(result?.name.ok)}
-          placeholder="영어 또는 한국어 발음"
-          onEnter={() => (result ? onDone(result.ok) : undefined)}
+          placeholder={phone ? '약물명 (영어 또는 한국어 발음)' : '영어 또는 한국어 발음'}
+          hideLabel={phone}
+          onEnter={() => (result ? onDone(result.ok) : nameRef.current?.blur())}
         />
-        {result && (
+        )}
+        {result && !phone && (
           <div className={`answer-line ${result.name.ok ? 'ok' : 'bad'}`}>
             {result.name.ok ? (result.name.exact ? '정답' : `정답 (철자 확인: ${result.name.matched})`) : '오답'}
             <b> {drug.name}</b> <span className="muted">{drug.nameKo}</span>
@@ -63,9 +75,9 @@ export function DrugQuestion({ drug, seed, no, onDone }: Props) {
             )}
           </div>
         )}
-        <ChoiceList label="약물타겟" options={choices.target.options} picked={target} onPick={setTarget} answerIndex={result ? choices.target.answerIndex : undefined} />
+        <ChoiceList label="약물타겟" options={choices.target.options} picked={target} onPick={setTarget} answerIndex={result ? choices.target.answerIndex : undefined} grid={phone} />
         {choices.disease && (
-          <ChoiceList label="질환" options={choices.disease.options} picked={disease} onPick={setDisease} answerIndex={result ? choices.disease.answerIndex : undefined} />
+          <ChoiceList label="질환" options={choices.disease.options} picked={disease} onPick={setDisease} answerIndex={result ? choices.disease.answerIndex : undefined} grid={phone} />
         )}
         <div className="form-actions">
           {result ? (

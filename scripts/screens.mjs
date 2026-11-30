@@ -6,7 +6,8 @@ import { chromium } from 'playwright';
 const [out, ...pairs] = process.argv.slice(2);
 fs.mkdirSync(out, { recursive: true });
 const shots = pairs.length ? pairs.map(p => [p.slice(0, p.indexOf('=')), p.slice(p.indexOf('=') + 1)]) : [['apartment', '#/apartment'], ['practice', '#/practice']];
-const devices = { phone: { width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }, ipad: { width: 1180, height: 820, isMobile: true, hasTouch: true, deviceScaleFactor: 1 } };
+const allDevices = { se: { width: 375, height: 667, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }, phone: { width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }, ipad: { width: 1180, height: 820, isMobile: true, hasTouch: true, deviceScaleFactor: 1 } };
+const devices = Object.fromEntries(Object.entries(allDevices).filter(([k]) => (process.env.DEVICES ?? 'phone,ipad').split(',').includes(k)));
 const b = await chromium.launch();
 for (const [dev, vp] of Object.entries(devices)) {
   const ctx = await b.newContext({ serviceWorkers: 'block', viewport: { width: vp.width, height: vp.height }, isMobile: vp.isMobile, hasTouch: vp.hasTouch, deviceScaleFactor: vp.deviceScaleFactor });
@@ -31,6 +32,8 @@ for (const [dev, vp] of Object.entries(devices)) {
     await page.screenshot({ path: `${out}/${dev}-${name}.png` });
     const sw = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
     if (sw) console.log('가로 스크롤 있음:', dev, name);
+    const sh = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
+    if (sh > 0) console.log('세로 스크롤', sh + 'px:', dev, name);
   }
   await ctx.close();
 }

@@ -9,14 +9,16 @@ type Props = {
   state?: 'ok' | 'bad' | 'none';
   placeholder?: string;
   short?: boolean;
+  enterHint?: 'next' | 'done';
+  hideLabel?: boolean;
 };
 
 export const NameInput = forwardRef<HTMLInputElement, Props>(function NameInput(
-  { label, value, onChange, onEnter, disabled, state = 'none', placeholder, short }, ref,
+  { label, value, onChange, onEnter, disabled, state = 'none', placeholder, short, enterHint = 'next', hideLabel }, ref,
 ) {
   return (
     <label className={`field field-${state}${short ? ' field-short' : ''}`}>
-      <span className="field-label">{label}</span>
+      <span className={hideLabel ? 'sr-only' : 'field-label'}>{label}</span>
       <input
         ref={ref}
         value={value}
@@ -28,7 +30,7 @@ export const NameInput = forwardRef<HTMLInputElement, Props>(function NameInput(
         autoCorrect="off"
         autoComplete="off"
         spellCheck={false}
-        enterKeyHint="next"
+        enterKeyHint={enterHint}
       />
     </label>
   );

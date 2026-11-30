@@ -6,6 +6,7 @@ import { progressStore } from '../store/useProgress';
 import { go } from '../nav';
 import { Question, entryKey } from './Question';
 import { Result } from './Result';
+import { usePlaying } from '../hooks/usePlaying';
 
 type Run = { examId: string; title: string; items: ExamItem[]; pos: number; results: { no: number; entry: string; ok: boolean }[]; seed: number };
 const KEY = 'hapseong.exam.v1';
@@ -27,6 +28,7 @@ export function MockExam() {
   const [run, setRunState] = useState<Run | null>(null);
   const [finished, setFinished] = useState<Run | null>(null);
   const setRun = (r: Run | null) => { setRunState(r); saveRun(r); };
+  usePlaying(!!run);
 
   function start(exam: Exam, mixed: boolean) {
     const seed = randomSeed();
@@ -61,6 +63,7 @@ export function MockExam() {
         <div className="play-bar">
           <button className="btn-link" onClick={() => { if (confirm('그만두면 지금까지 푼 기록만 남아요. 그만둘까요?')) setRun(null); }} aria-label="그만두기">✕</button>
           <div className="progress"><div className="progress-fill" style={{ width: `${(run.pos / run.items.length) * 100}%` }} /></div>
+          <span className="play-title">{run.title}</span>
           <span className="play-count">{run.pos + 1}/{run.items.length}</span>
         </div>
         <p className="exam-title muted">{run.title}</p>

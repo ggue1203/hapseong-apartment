@@ -8,6 +8,7 @@ import { progressStore, useProgress } from '../store/useProgress';
 import { go } from '../nav';
 import { Question, entryKey, parseEntry } from './Question';
 import { Result } from './Result';
+import { usePlaying } from '../hooks/usePlaying';
 
 type Building = 'drug' | 'basic';
 type Scope = { kind: 'all' } | { kind: 'unpaid' } | { kind: 'chapters'; chapters: number[] } | { kind: 'categories'; categories: BasicCategory[] };
@@ -49,6 +50,7 @@ export function Practice({ params }: { params: URLSearchParams }) {
   const rnd = useMemo(() => makeRng(seed + 1), [seed]);
 
   const available = entriesFor(building, scope, dir, progress);
+  usePlaying(!!session && !!current(session));
   function start(entries: string[], t: string) {
     const s = randomSeed();
     setSeed(s);

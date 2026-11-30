@@ -25,6 +25,7 @@ export function BasicQuestion(props: Props) {
 
 function NameQuestion({ basic, seed: _seed, no, onDone }: Props) {
   const layout = useLayout();
+  const fit = layout === 'phone' ? ' question-fit' : '';
   const isAA = basic.category === 'aminoacid';
   const [name, setName] = useState('');
   const [c3, setC3] = useState('');
@@ -41,7 +42,7 @@ function NameQuestion({ basic, seed: _seed, no, onDone }: Props) {
   }
   const st = (v?: boolean) => (v === undefined ? 'none' : v ? 'ok' : 'bad');
   return (
-    <div className={`question question-${layout}`}>
+    <div className={`question question-${layout}${fit}`}>
       <div className="question-figure">
         {no !== undefined && <div className="qno">{no}</div>}
         <Structure image={basic.image} />

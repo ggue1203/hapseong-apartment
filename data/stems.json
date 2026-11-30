@@ -1,0 +1,252 @@
+[
+ {
+  "stem": "-azepam / -azolam",
+  "meaning": "benzodiazepine → GABAA",
+  "examples": "diazepam, temazepam, lorazepam / alprazolam, triazolam"
+ },
+ {
+  "stem": "-barbital",
+  "meaning": "barbiturate → GABAA",
+  "examples": "phenobarbital"
+ },
+ {
+  "stem": "-peridol / -peridone",
+  "meaning": "D2 길항 (haloperidol · risperidone 계열)",
+  "examples": "haloperidol, risperidone, domperidone"
+ },
+ {
+  "stem": "-apine",
+  "meaning": "삼환 비정형 항정신병",
+  "examples": "olanzapine, quetiapine"
+ },
+ {
+  "stem": "-triptyline",
+  "meaning": "삼환계 항우울 (TCA)",
+  "examples": "amitriptyline"
+ },
+ {
+  "stem": "-oxetine",
+  "meaning": "재흡수 억제 항우울",
+  "examples": "fluoxetine, paroxetine"
+ },
+ {
+  "stem": "-fentanil / -fentanyl",
+  "meaning": "fentanyl 계열 μ 작용",
+  "examples": "alfentanil, fentanyl"
+ },
+ {
+  "stem": "-capone",
+  "meaning": "COMT 억제",
+  "examples": "entacapone"
+ },
+ {
+  "stem": "-tropium",
+  "meaning": "4급 암모늄 M 길항 (흡입)",
+  "examples": "ipratropium, tiotropium"
+ },
+ {
+  "stem": "-terol",
+  "meaning": "β2 작용 (기관지 확장)",
+  "examples": "formoterol, fenoterol"
+ },
+ {
+  "stem": "-osin",
+  "meaning": "α1 길항 (quinazoline)",
+  "examples": "terazosin, alfuzosin"
+ },
+ {
+  "stem": "-olol / -dilol",
+  "meaning": "β 차단 / 혈관 확장 β 차단 (α+β)",
+  "examples": "propranolol / carvedilol"
+ },
+ {
+  "stem": "-spirone",
+  "meaning": "5-HT1A 부분 작용 (항불안)",
+  "examples": "tandospirone"
+ },
+ {
+  "stem": "-triptan",
+  "meaning": "5-HT1D/1B 작용 (편두통)",
+  "examples": "sumatriptan"
+ },
+ {
+  "stem": "-setron",
+  "meaning": "5-HT3 길항 (진토)",
+  "examples": "ondansetron"
+ },
+ {
+  "stem": "-caine",
+  "meaning": "국소마취 (Na⁺ 채널 차단)",
+  "examples": "benzocaine, lidocaine, bupivacaine, dibucaine"
+ },
+ {
+  "stem": "-afil",
+  "meaning": "PDE5 억제",
+  "examples": "sildenafil, vardenafil"
+ },
+ {
+  "stem": "-lukast",
+  "meaning": "류코트리엔 수용체 길항",
+  "examples": "montelukast, pranlukast"
+ },
+ {
+  "stem": "-dipine",
+  "meaning": "DHP Ca²⁺ 채널 차단",
+  "examples": "nifedipine, amlodipine"
+ },
+ {
+  "stem": "-pril",
+  "meaning": "ACE 억제",
+  "examples": "enalapril, benazepril, ramipril"
+ },
+ {
+  "stem": "-sartan",
+  "meaning": "AT1 수용체 길항",
+  "examples": "valsartan"
+ },
+ {
+  "stem": "-statin",
+  "meaning": "HMG-CoA 환원효소 억제",
+  "examples": "simvastatin, atorvastatin, rosuvastatin"
+ },
+ {
+  "stem": "-fibrozil",
+  "meaning": "fibrate 계열 (PPARα)",
+  "examples": "gemfibrozil"
+ },
+ {
+  "stem": "-grel",
+  "meaning": "P2Y12 길항 (항혈소판)",
+  "examples": "clopidogrel"
+ },
+ {
+  "stem": "-fiban",
+  "meaning": "GP IIb/IIIa 길항",
+  "examples": "tirofiban"
+ },
+ {
+  "stem": "-gatran",
+  "meaning": "직접 트롬빈 억제",
+  "examples": "dabigatran"
+ },
+ {
+  "stem": "-glitazone",
+  "meaning": "PPARγ 작용 (TZD)",
+  "examples": "rosiglitazone"
+ },
+ {
+  "stem": "-glinide",
+  "meaning": "KATP 차단, 인슐린 분비",
+  "examples": "repaglinide"
+ },
+ {
+  "stem": "-profen",
+  "meaning": "arylpropionic acid NSAID",
+  "examples": "ibuprofen"
+ },
+ {
+  "stem": "-fenac",
+  "meaning": "arylacetic acid NSAID",
+  "examples": "diclofenac"
+ },
+ {
+  "stem": "-icam",
+  "meaning": "oxicam (enolic acid) NSAID",
+  "examples": "piroxicam"
+ },
+ {
+  "stem": "-coxib",
+  "meaning": "선택적 COX-2 억제",
+  "examples": "celecoxib"
+ },
+ {
+  "stem": "-tadine",
+  "meaning": "H1 길항 (삼환)",
+  "examples": "loratadine"
+ },
+ {
+  "stem": "-astine",
+  "meaning": "H1 길항",
+  "examples": "azelastine"
+ },
+ {
+  "stem": "-tidine",
+  "meaning": "H2 길항",
+  "examples": "cimetidine"
+ },
+ {
+  "stem": "-prazole",
+  "meaning": "PPI (benzimidazole)",
+  "examples": "omeprazole"
+ },
+ {
+  "stem": "-nidazole",
+  "meaning": "nitroimidazole 항원충·혐기성균",
+  "examples": "metronidazole"
+ },
+ {
+  "stem": "-quine",
+  "meaning": "quinoline 항말라리아",
+  "examples": "hydroxychloroquine, mefloquine"
+ },
+ {
+  "stem": "-cillin / cef-",
+  "meaning": "β-lactam (penam / cephem)",
+  "examples": "penicillin, amoxicillin / cefaclor"
+ },
+ {
+  "stem": "-oxacin",
+  "meaning": "quinolone 항균",
+  "examples": "ofloxacin, ciprofloxacin"
+ },
+ {
+  "stem": "-conazole",
+  "meaning": "azole 항진균 (14α-demethylase)",
+  "examples": "ketoconazole, fluconazole, itraconazole"
+ },
+ {
+  "stem": "-ciclovir",
+  "meaning": "구아노신 유사 항바이러스",
+  "examples": "acyclovir, famciclovir"
+ },
+ {
+  "stem": "-vudine",
+  "meaning": "뉴클레오사이드 RT 억제",
+  "examples": "zidovudine, lamivudine"
+ },
+ {
+  "stem": "-amivir",
+  "meaning": "뉴라미니다제 억제",
+  "examples": "oseltamivir"
+ },
+ {
+  "stem": "-citabine",
+  "meaning": "시티딘 유사 항대사항암",
+  "examples": "gemcitabine"
+ },
+ {
+  "stem": "-rubicin",
+  "meaning": "anthracycline 항암",
+  "examples": "doxorubicin"
+ },
+ {
+  "stem": "-taxel",
+  "meaning": "탁산 (미세관 안정화)",
+  "examples": "docetaxel"
+ },
+ {
+  "stem": "-ifen",
+  "meaning": "항에스트로겐",
+  "examples": "tamoxifen"
+ },
+ {
+  "stem": "-trozole",
+  "meaning": "아로마타제 억제",
+  "examples": "anastrozole"
+ },
+ {
+  "stem": "-tinib / -rafenib",
+  "meaning": "kinase 억제 표적항암",
+  "examples": "imatinib / sorafenib"
+ }
+]

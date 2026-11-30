@@ -3,10 +3,8 @@ import { TABS, go, useRoute } from './nav';
 import { Practice } from './screens/Practice';
 import { MockExam } from './screens/MockExam';
 import { Apartment } from './screens/Apartment';
-
-function Screen({ tab }: { tab: string }) {
-  return <div className="page"><h1 className="page-title">{TABS.find(t => t.id === tab)?.label}</h1><p className="muted">준비 중</p></div>;
-}
+import { Browse } from './screens/Browse';
+import { Settings } from './screens/Settings';
 
 export default function App() {
   const layout = useLayout();
@@ -25,8 +23,9 @@ export default function App() {
       <main className="main">
         {tab === 'practice' ? <Practice key={params.toString()} params={params} />
           : tab === 'exam' ? <MockExam />
-          : tab === 'apartment' ? <Apartment />
-          : <Screen tab={tab} />}
+          : tab === 'browse' ? <Browse />
+          : tab === 'settings' ? <Settings />
+          : <Apartment />}
       </main>
     </div>
   );

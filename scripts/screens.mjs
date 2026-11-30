@@ -10,6 +10,17 @@ const devices = { phone: { width: 390, height: 844, isMobile: true, hasTouch: tr
 const b = await chromium.launch();
 for (const [dev, vp] of Object.entries(devices)) {
   const ctx = await b.newContext({ serviceWorkers: 'block', viewport: { width: vp.width, height: vp.height }, isMobile: vp.isMobile, hasTouch: vp.hasTouch, deviceScaleFactor: vp.deviceScaleFactor });
+  if (process.env.DEMO) {
+    // 화면 확인용 가짜 기록: 약 절반을 풀어 본 상태
+    await ctx.addInitScript(() => {
+      if (localStorage.getItem('hapseong.progress.v1')) return;
+      const items = {};
+      const ids = [...Array(162)].map((_, i) => 'd' + String(i + 1).padStart(3, '0')).concat([...Array(164)].map((_, i) => 'b' + String(i + 1).padStart(3, '0')));
+      ids.forEach((id, i) => { const r = (i * 37) % 10; if (r < 3) items[id] = { streak: 2, last: true, seen: 2, wrong: 0 }; else if (r < 5) items[id] = { streak: 1, last: true, seen: 1, wrong: 0 }; else if (r < 6) items[id] = { streak: 0, last: false, seen: 1, wrong: 1 }; });
+      for (let i = 1; i <= 4; i++) items['d00' + i] = { streak: 2, last: true, seen: 2, wrong: 0 };
+      localStorage.setItem('hapseong.progress.v1', JSON.stringify({ items, days: ['2026-11-29', '2026-11-30'] }));
+    });
+  }
   const page = await ctx.newPage();
   for (const [name, hash] of shots) {
     const [h, action] = hash.split('|');

@@ -1,0 +1,2562 @@
+[
+ {
+  "exam": "drug-A",
+  "no": 1,
+  "id": "d150",
+  "name": "doxorubicin",
+  "target": "DNA intercalating agent",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 2,
+  "id": "d004",
+  "name": "isoflurane, desflurane",
+  "target": "주로 GABA agonist",
+  "disease": "흡입 마취제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 3,
+  "id": "d078",
+  "name": "hydrochlorthiazide",
+  "target": "원위세뇨관 NCC (NaCl co-transporter) blocker",
+  "disease": "이뇨제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 4,
+  "id": "d099",
+  "name": "argatroban",
+  "target": "direct trombin inhibitor",
+  "disease": "응고억제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 5,
+  "id": "d089",
+  "name": "amlodipine",
+  "target": "Dihydropyridine voltage-gated Calcium Channel Blocker (L-type Calcium channel blocker)",
+  "disease": "고혈압, 협심증 (angina) 치료에 사용"
+ },
+ {
+  "exam": "drug-A",
+  "no": 6,
+  "id": "d144",
+  "name": "lamivudine",
+  "target": "Nucleoside analog reverse transcriptase 억제작용",
+  "disease": "B형 간염치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 7,
+  "id": "d070",
+  "name": "bupivacaine",
+  "target": "voltage -gated Na+ channel blocker",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-A",
+  "no": 8,
+  "id": "d009",
+  "name": "olanzapine",
+  "target": "Dopamine, serotonin 생체아민류 길항작용",
+  "disease": "조현병, 양극성장애"
+ },
+ {
+  "exam": "drug-A",
+  "no": 9,
+  "id": "d086",
+  "name": "enalapril",
+  "target": "angiotensin converting enzyme inhibitor",
+  "disease": "고혈압 치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 10,
+  "id": "d104",
+  "name": "acetaminophen (paracetamol)",
+  "target": "체온중추 작용",
+  "disease": "해열진통제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 11,
+  "id": "d046",
+  "name": "donepezil",
+  "target": "acetylchlinesterase inhibitor",
+  "disease": "알츠하이머형 치매증상의 치료, 혈관성 치매 개선, 정신부활약, 중추신경계용,"
+ },
+ {
+  "exam": "drug-A",
+  "no": 12,
+  "id": "d069",
+  "name": "lidocaine",
+  "target": "voltage -gated Na+ channel blocker",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-A",
+  "no": 13,
+  "id": "d160",
+  "name": "levothyroxine",
+  "target": "자체가 갑상선 호르몬",
+  "disease": "갑상선 기능부전"
+ },
+ {
+  "exam": "drug-A",
+  "no": 14,
+  "id": "d033",
+  "name": "methadone",
+  "target": "Levo~ μ 리셉터 full agonist, Dextro~ NMDA antagonist",
+  "disease": "초기 진통효과 -> 헤로인 중독자의 대체약물"
+ },
+ {
+  "exam": "drug-A",
+  "no": 15,
+  "id": "d158",
+  "name": "loperamide",
+  "target": "Opioid-receptor 효능제 (장근육신경총의 mu receptor에 작용)",
+  "disease": "지사제로 사용"
+ },
+ {
+  "exam": "drug-A",
+  "no": 16,
+  "id": "d029",
+  "name": "codeine",
+  "target": "μ-opioid agonist (prodrug)",
+  "disease": "단기 진통제, 마약성 진통보조, 개심술 등에 산소와병행하여 마취"
+ },
+ {
+  "exam": "drug-A",
+  "no": 17,
+  "id": "d022",
+  "name": "doxepine",
+  "target": "NE-5-HT 재흡수 억젲제",
+  "disease": "항우울증 (부작용: 항콜린, 진정작용)"
+ },
+ {
+  "exam": "drug-A",
+  "no": 18,
+  "id": "d057",
+  "name": "phenylephrine",
+  "target": "selective α1-adrenergic receptor agonist",
+  "disease": "부분마취 시의 혈관수축제로 사용한다. - 코막힘 완화"
+ },
+ {
+  "exam": "drug-A",
+  "no": 19,
+  "id": "d098",
+  "name": "tirofiban",
+  "target": "reversible, competitive inhibitor of GP IIb/IIIa receptors",
+  "disease": "혈소판응집저해"
+ },
+ {
+  "exam": "drug-A",
+  "no": 20,
+  "id": "d148",
+  "name": "5-fluorouracil",
+  "target": "Thymidylate synthase inhibitor",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 21,
+  "id": "d139",
+  "name": "PAS (p-aminosalicylic acid)",
+  "target": "Folate 합성효소 억제제 (PABA와 경쟁)",
+  "disease": "항결핵균 약물"
+ },
+ {
+  "exam": "drug-A",
+  "no": 22,
+  "id": "d129",
+  "name": "ofloxacin",
+  "target": "topoisomerase II and IV inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 23,
+  "id": "d083",
+  "name": "verapamil",
+  "target": "L-type Calcium Channel Blocker",
+  "disease": "관상동맥 확장제, 부정맥 치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 24,
+  "id": "d156",
+  "name": "eperisone",
+  "target": "척수, 상위중추 레벨에 작용 단시냅스, 다시냅스반사 억제로 근육이완, 근방추 감도 완화",
+  "disease": "진경제, 근육연축, 경직성 마비, 중추성 근완제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 25,
+  "id": "d120",
+  "name": "azelastine",
+  "target": "potent, second-generation, selective histamine-H1-receptor antagonist",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-A",
+  "no": 26,
+  "id": "d110",
+  "name": "ibuprofen",
+  "target": "nonselective COX inhibitor",
+  "disease": "해열진통소염제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 27,
+  "id": "d153",
+  "name": "anastrozole",
+  "target": "aromatase inhibitor",
+  "disease": "항암제 (유방암, 호르몬 수용체 양성)"
+ },
+ {
+  "exam": "drug-A",
+  "no": 28,
+  "id": "d117",
+  "name": "fexofenadine",
+  "target": "H1 receptor antagonist (뇌에서 펌핑 아웃되어부작용이 낮음)",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-A",
+  "no": 29,
+  "id": "d031",
+  "name": "pentazocin",
+  "target": "opioid receptor partial agonist",
+  "disease": "중증 통증의 완화, 마취전투약 및 보조제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 30,
+  "id": "d136",
+  "name": "terbinafine",
+  "target": "Squalene epoxidase 저해제",
+  "disease": "항진균제, 라미실"
+ },
+ {
+  "exam": "drug-A",
+  "no": 31,
+  "id": "d053",
+  "name": "salbutamol",
+  "target": "β2-Adrenergic receptor agonist",
+  "disease": "천식, COPD 치료"
+ },
+ {
+  "exam": "drug-A",
+  "no": 32,
+  "id": "d081",
+  "name": "milrinone",
+  "target": "phosphodiesterase 3 (PDE3) inhibitor It potentiates the effect of cyclic adenosine cAMP-> 심장수축력 up",
+  "disease": "강심제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 33,
+  "id": "d039",
+  "name": "entacapone",
+  "target": "COMT inhibior",
+  "disease": "dopa의 대사억제, 파킨슨씨병, BBB통과 용이"
+ },
+ {
+  "exam": "drug-A",
+  "no": 34,
+  "id": "d019",
+  "name": "carbamazepine",
+  "target": "problably stabilizes the inactivated state of voltage-gated sodium channels and Na+ channel block",
+  "disease": "간질, 조증, 정신분열증"
+ },
+ {
+  "exam": "drug-A",
+  "no": 35,
+  "id": "d038",
+  "name": "selegiline",
+  "target": "MAOb inhibitor",
+  "disease": "초기파킨슨증후군 단독요법, 레보도파 병용투여"
+ },
+ {
+  "exam": "drug-A",
+  "no": 36,
+  "id": "d034",
+  "name": "biperiden",
+  "target": "muscarinic receptor antagonist",
+  "disease": "특발성 파킨슨증, 기타 파킨슨증"
+ },
+ {
+  "exam": "drug-A",
+  "no": 37,
+  "id": "d112",
+  "name": "piroxicam",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 38,
+  "id": "d018",
+  "name": "Sodium Valproate",
+  "target": "GABA-T inhibitor, Na+ channel blocker",
+  "disease": "간질, 소발작, 부분발작, 전신운동성 발작, 행동장애의 예방"
+ },
+ {
+  "exam": "drug-A",
+  "no": 39,
+  "id": "d132",
+  "name": "chloramphenicol",
+  "target": "세균의 50S ribosome의 길항제로 단백질 합성억제제, 특히 peptidyl transfersase 저해",
+  "disease": "특히 Gram(–) 감염증에 사용"
+ },
+ {
+  "exam": "drug-A",
+  "no": 40,
+  "id": "d006",
+  "name": "triazolam",
+  "target": "GABAA allosteric agonist",
+  "disease": "불면증의 단기간 치료"
+ },
+ {
+  "exam": "drug-A",
+  "no": 41,
+  "id": "d107",
+  "name": "indomethacin",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 42,
+  "id": "d011",
+  "name": "sulpiride",
+  "target": "selective D2 antagonist",
+  "disease": "(스트레스, 우울, 불안 등의 심리적 원인과 밀접한) 기능성 소화불량으로 인한 복부팽만감, 트림, 구역 구토의 완화"
+ },
+ {
+  "exam": "drug-A",
+  "no": 43,
+  "id": "d142",
+  "name": "zidovudine, prodrug",
+  "target": "Reverse transcriptase inhibitor, Celluar enzyme에 의해 triphosphate로 바뀜, HIV DNA termination은 특이적",
+  "disease": "AIDS 치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 44,
+  "id": "d119",
+  "name": "pranlukast",
+  "target": "cysteinyl leukotriene receptor-1 antagonist",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-A",
+  "no": 45,
+  "id": "d155",
+  "name": "sorafenib",
+  "target": "Tyrosine kinase inhibitor, 혈관신생 저해제, VEGF 저해제",
+  "disease": ""
+ },
+ {
+  "exam": "drug-A",
+  "no": 46,
+  "id": "d102",
+  "name": "rosiglitazone",
+  "target": "PPAR-gamma agonist (peroxisome proliferator-activated receptor)",
+  "disease": "인슐린 작용 촉진, 혈중 지방 농도 저하 (지방 흡수 저장 촉진)"
+ },
+ {
+  "exam": "drug-A",
+  "no": 47,
+  "id": "d021",
+  "name": "amitriptyline",
+  "target": "serotonin-norepinephrine reuptake inhibitor",
+  "disease": "우울증, 우울상태, 야뇨증"
+ },
+ {
+  "exam": "drug-A",
+  "no": 48,
+  "id": "d090",
+  "name": "valsartan",
+  "target": "Angiotension II receptor antagonist",
+  "disease": "고혈압 치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 49,
+  "id": "d041",
+  "name": "chlorphenesin",
+  "target": "probably GABAa agonist",
+  "disease": "근육이완제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 50,
+  "id": "d162",
+  "name": "hydralazine",
+  "target": "K+ channel activator",
+  "disease": "혈관확장제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 51,
+  "id": "d015",
+  "name": "lorazepam",
+  "target": "GABAa receptor allosteric agonist",
+  "disease": "신경증 및 정신신체장애 불안, 긴장, 우울 치료"
+ },
+ {
+  "exam": "drug-A",
+  "no": 52,
+  "id": "d076",
+  "name": "ambroxol",
+  "target": "thinner and less sticky by increasing the production of the natural surfactant",
+  "disease": "거담제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 53,
+  "id": "d026",
+  "name": "modafinil",
+  "target": "시상하부 히스타민 농도 증가 -> 각성효과 증대 또는 도파민 재흡수 억제",
+  "disease": "성인 기면증과 관련된 과다졸음"
+ },
+ {
+  "exam": "drug-A",
+  "no": 54,
+  "id": "d159",
+  "name": "domperidone",
+  "target": "selective D2 antagonist",
+  "disease": "Antiemetic (진토효과)"
+ },
+ {
+  "exam": "drug-A",
+  "no": 55,
+  "id": "d016",
+  "name": "alprazolam",
+  "target": "GABAa receptor allosteric agonist",
+  "disease": "불안장애 치료, 우울증 수반 불안, 긴장, 공황장애"
+ },
+ {
+  "exam": "drug-A",
+  "no": 56,
+  "id": "d061",
+  "name": "quetiapine",
+  "target": "5-HT2A receptor antagonist",
+  "disease": "우울증 치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 57,
+  "id": "d133",
+  "name": "ketoconazole",
+  "target": "ergosterol 합성억제제 (14알파-demethylase 억제제)",
+  "disease": "항진균제, 니조랄"
+ },
+ {
+  "exam": "drug-A",
+  "no": 58,
+  "id": "d067",
+  "name": "benoxinate(oxybuprocaine)",
+  "target": "voltage -gated Na+ channel blocker",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-A",
+  "no": 59,
+  "id": "d094",
+  "name": "ezetimibe",
+  "target": "콜레스테롤 흡수 억제제 (Niemann-Pick C1- Like 1 (NPC1L1) protein 억제제)",
+  "disease": "콜레스테롤혈증 치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 60,
+  "id": "d062",
+  "name": "sumatriptan",
+  "target": "5HT1D agonist (뇌동맥, 정맥에 분포, Gi)",
+  "disease": "혈관축소 작용, 편두통치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 61,
+  "id": "d092",
+  "name": "atorvastatin",
+  "target": "3세대 HMG-CoA 환원효소 억제제",
+  "disease": "콜레스테롤혈증 치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 62,
+  "id": "d001",
+  "name": "etomidate",
+  "target": "GABAA allosteric agonist",
+  "disease": "전신마취제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 63,
+  "id": "d154",
+  "name": "imatinib",
+  "target": "Tyrosine kinase inhibitor (ATP binding site에 결합)",
+  "disease": "백혈병 치료제, 글리벡"
+ },
+ {
+  "exam": "drug-A",
+  "no": 64,
+  "id": "d024",
+  "name": "theophylline",
+  "target": "adenosine receptors antagonist",
+  "disease": "호흡곤란 완화, 기관지천식"
+ },
+ {
+  "exam": "drug-A",
+  "no": 65,
+  "id": "d050",
+  "name": "propiverine",
+  "target": "Muscarinic receptor antagonist",
+  "disease": "요실금 치료에 사용"
+ },
+ {
+  "exam": "drug-A",
+  "no": 66,
+  "id": "d109",
+  "name": "Diclofenac",
+  "target": "nonselective COX inhibitor, COX-2에 친화력이 조금 더 높음",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 67,
+  "id": "d072",
+  "name": "vardenafil",
+  "target": "PDE 5 inhibitor",
+  "disease": "발기부전 치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 68,
+  "id": "d122",
+  "name": "omeprazole",
+  "target": "proton pump inhibitor(PPI)",
+  "disease": "위산억제제, 위궤양치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 69,
+  "id": "d055",
+  "name": "alfuzosin",
+  "target": "Alpha-1 adrenergic antagonist",
+  "disease": "전립선비대증으로 인한 배뇨장애치료 – 평활근긴장도 해소"
+ },
+ {
+  "exam": "drug-A",
+  "no": 70,
+  "id": "d114",
+  "name": "bendazac",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 71,
+  "id": "d054",
+  "name": "terazosin",
+  "target": "Alpha-1 adrenergic antagonist",
+  "disease": "전립선비대증으로 인한 배뇨장애치료 – 평활근긴장도 해소"
+ },
+ {
+  "exam": "drug-A",
+  "no": 72,
+  "id": "d124",
+  "name": "hydroxychloroquine",
+  "target": "말라리아의 lysosozyme에 1000배 축적되어 철이온과 결합하여 대사 방해",
+  "disease": "항말라리아제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 73,
+  "id": "d052",
+  "name": "epinephrine",
+  "target": "adrenergic receptor agonist",
+  "disease": "마취제와 함께 사용"
+ },
+ {
+  "exam": "drug-A",
+  "no": 74,
+  "id": "d101",
+  "name": "glimepiride",
+  "target": "ATP-dependent K+(KATP) channel blocker on the cell membrane of pancreatic beta cells.",
+  "disease": "당뇨병 치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 75,
+  "id": "d127",
+  "name": "amoxicillin",
+  "target": "transpeptidase inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 76,
+  "id": "d023",
+  "name": "fluoxetine",
+  "target": "selective serotonin reuptake inhibitor (SSRI)",
+  "disease": "우울증, 신경성 식용과항진증, 월경전 불쾌장애"
+ },
+ {
+  "exam": "drug-A",
+  "no": 77,
+  "id": "d047",
+  "name": "atropine",
+  "target": "Non-selective muscarinic receptor antagonist",
+  "disease": "동공산대"
+ },
+ {
+  "exam": "drug-A",
+  "no": 78,
+  "id": "d141",
+  "name": "adefovir dipivoxil, prodrug",
+  "target": "Reverse Transcriptase inhibitor, Adefovir의 prodrug",
+  "disease": "B형 간염치료제"
+ },
+ {
+  "exam": "drug-A",
+  "no": 79,
+  "id": "d131",
+  "name": "sulfamethoxazole/trimethoprim",
+  "target": "Sulfamethoxazole: dihypteroate synthetase 저해제, Trimethoprim : dihydrofolate reductase 저해제",
+  "disease": "지속성 항균제, 장내 감염증, 호흡기 및 요로감염증"
+ },
+ {
+  "exam": "drug-A",
+  "no": 80,
+  "id": "d075",
+  "name": "tiotropium bromide",
+  "target": "Muscarinic receptor antagonist",
+  "disease": "기관지 확장제, COPD 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 1,
+  "id": "d111",
+  "name": "naproxen",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 2,
+  "id": "d152",
+  "name": "tamoxifen",
+  "target": "estrogen receptor antagonist",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 3,
+  "id": "d095",
+  "name": "gemfibrozil",
+  "target": "lipoprotein lipase activator and PPAR알파 agonist",
+  "disease": "고지혈증 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 4,
+  "id": "d037",
+  "name": "ropinirole",
+  "target": "D2 agonist",
+  "disease": "특발성 파킨슨씨병, 중증의 원발성 하지불안증후군"
+ },
+ {
+  "exam": "drug-B",
+  "no": 5,
+  "id": "d065",
+  "name": "paroxetine",
+  "target": "Selective serotonin reuptake inhibitor (SSRI)",
+  "disease": "항우울제, 항불안약"
+ },
+ {
+  "exam": "drug-B",
+  "no": 6,
+  "id": "d088",
+  "name": "ramipril",
+  "target": "angiotensin converting enzyme inhibitor",
+  "disease": "고혈압 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 7,
+  "id": "d056",
+  "name": "propranolol",
+  "target": "Beta-blocker",
+  "disease": "고혈압, 협심증, 편두통 등의 치료에 사용"
+ },
+ {
+  "exam": "drug-B",
+  "no": 8,
+  "id": "d063",
+  "name": "ondansetron",
+  "target": "Selective 5-HT3 receptor (ligand-gated Na+ and K+ channel) antagonist",
+  "disease": "진토제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 9,
+  "id": "d147",
+  "name": "methotrexate",
+  "target": "allosterically inhibits dihydrofolate reductase (DHFR)",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 10,
+  "id": "d044",
+  "name": "Baclofen",
+  "target": "GABAb receptor agonist",
+  "disease": "골격근의 경직, 뇌성마비로 인한 근육경축"
+ },
+ {
+  "exam": "drug-B",
+  "no": 11,
+  "id": "d043",
+  "name": "diazepam",
+  "target": "GABAa receptor allosteric agonist",
+  "disease": "신경성 불안, 알코올 금단증상, 간질치료보조제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 12,
+  "id": "d003",
+  "name": "alfetanil",
+  "target": "opioid receptor agonist",
+  "disease": "(마약성) 전신마취제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 13,
+  "id": "d030",
+  "name": "naloxone",
+  "target": "μ-opioid antagonist, 아편과다복용을 길항 특히우울증에 효과가 있음",
+  "disease": "마약용량초과로 인한 억제작용의 역전, 미취제 호흡억제의 역전, 일산화탄소 중독 쇼크 개선, 뇌졸증, 안면신경, 사지마비개선"
+ },
+ {
+  "exam": "drug-B",
+  "no": 14,
+  "id": "d028",
+  "name": "morphine",
+  "target": "μ-opioid agonist",
+  "disease": "단기 진통제, 마약성 진통보조, 개심술 등에 산소와 병행하여마취"
+ },
+ {
+  "exam": "drug-B",
+  "no": 15,
+  "id": "d130",
+  "name": "cyprofloxacin",
+  "target": "topoisomerase II and IV inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 16,
+  "id": "d042",
+  "name": "cyclobenzaprine",
+  "target": "CNS(청반)에 작용하여 NE의 분비를 증가시킴",
+  "disease": "근육이완제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 17,
+  "id": "d097",
+  "name": "cilostazol",
+  "target": "선택적 PDE III 저해제",
+  "disease": "혈소판응집저해"
+ },
+ {
+  "exam": "drug-B",
+  "no": 18,
+  "id": "d084",
+  "name": "diltiazem",
+  "target": "L-type calcium channel blockers",
+  "disease": "고혈압, 협심증 (때때로 부정맥) 치료에 사용"
+ },
+ {
+  "exam": "drug-B",
+  "no": 19,
+  "id": "d051",
+  "name": "succinylcholine chloride",
+  "target": "depolarizing neuromuscular blocking agent (탈분극 근골격계 블로커)",
+  "disease": "탈분극의 연장으로 근육마비 유발, 수술 시 사용"
+ },
+ {
+  "exam": "drug-B",
+  "no": 20,
+  "id": "d134",
+  "name": "fluconazole",
+  "target": "ergosterol 합성억제제 (14알파-demethylase 억제제)",
+  "disease": "항진균제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 21,
+  "id": "d100",
+  "name": "dabigatran etexilate",
+  "target": "direct and reversible thrombin inhibitor",
+  "disease": "응고억제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 22,
+  "id": "d096",
+  "name": "clopidogrel",
+  "target": "irreversible antagonist of P2Y11 (ADP receptor)",
+  "disease": "항혈소판제제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 23,
+  "id": "d060",
+  "name": "tandospirone",
+  "target": "5-HT1A partial agonist",
+  "disease": "항불안제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 24,
+  "id": "d151",
+  "name": "decetaxel",
+  "target": "tubulin depolimerization inhibitor",
+  "disease": "항암제 by 미세관 안정화"
+ },
+ {
+  "exam": "drug-B",
+  "no": 25,
+  "id": "d115",
+  "name": "leflunomide",
+  "target": "mitochondrial enzyme dihydroorotate dehydrogenase (DHODH) inhibitor",
+  "disease": "면역억제제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 26,
+  "id": "d014",
+  "name": "temazepam",
+  "target": "GABAa receptor allosteric agonist",
+  "disease": "불안장애의 치료 및 불안증상의 단기완화, 우울증에 수반하는불안, 알코올 금단증상"
+ },
+ {
+  "exam": "drug-B",
+  "no": 27,
+  "id": "d140",
+  "name": "acyclovir, prodrug",
+  "target": "DNA polymerase 억제 작용(deoxyguanosine triphosphate의 경쟁적 억제제),Viral thymidine kinase에 의해 monophosphate가된 후 triphosphate로 변형, 일종의 prodrug",
+  "disease": "HSV 감염증, 단순포진"
+ },
+ {
+  "exam": "drug-B",
+  "no": 28,
+  "id": "d125",
+  "name": "mefloquine",
+  "target": "chloroquine과 같음",
+  "disease": "클로로퀸에 내성이 있는 지역의 대체예방약"
+ },
+ {
+  "exam": "drug-B",
+  "no": 29,
+  "id": "d008",
+  "name": "chlorpromazine",
+  "target": "dopamine receptor antagonist",
+  "disease": "조현병, 조증, 불안, 흥분"
+ },
+ {
+  "exam": "drug-B",
+  "no": 30,
+  "id": "d087",
+  "name": "benazepril",
+  "target": "angiotensin converting enzyme inhibitor",
+  "disease": "고혈압 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 31,
+  "id": "d123",
+  "name": "metronidazole",
+  "target": "nitro 대사 중간체인 nitro radical anion or nitroso가 독성 발휘",
+  "disease": "원충류 중 아메바증 치료제 및 혐기성 세균 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 32,
+  "id": "d048",
+  "name": "ipratropium bromide",
+  "target": "Muscarinic receptor antagonist",
+  "disease": "기관지이완"
+ },
+ {
+  "exam": "drug-B",
+  "no": 33,
+  "id": "d157",
+  "name": "tolterodine",
+  "target": "muscarinic antagonist",
+  "disease": "요실금 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 34,
+  "id": "d128",
+  "name": "cefaclor",
+  "target": "transpeptidase inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 35,
+  "id": "d073",
+  "name": "formoterol",
+  "target": "약효지속성 β2-adrenergic agonist",
+  "disease": "천식, 만성기관지염 (COPD) 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 36,
+  "id": "d145",
+  "name": "oseltamivir",
+  "target": "Neuramidase inhibitor for Influenza",
+  "disease": "조류독감 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 37,
+  "id": "d146",
+  "name": "cyclophosphamide (prodrug)",
+  "target": "alkylating agent",
+  "disease": "악성 종양 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 38,
+  "id": "d071",
+  "name": "sildenafil",
+  "target": "PDE 5 inhibitor",
+  "disease": "발기부전 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 39,
+  "id": "d085",
+  "name": "amiodarone",
+  "target": "beta blocker-like and potassium channel blocker-like (Class III)",
+  "disease": "부정맥 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 40,
+  "id": "d035",
+  "name": "L-dopa(levodopa)",
+  "target": "dopamine의 prodrug",
+  "disease": "파킨슨병"
+ },
+ {
+  "exam": "drug-B",
+  "no": 41,
+  "id": "d032",
+  "name": "fentanyl",
+  "target": "μ-opioid agonist",
+  "disease": "단기 진통제, 마약성 진통보조, 개심술 등에 산소와 병행하여마취"
+ },
+ {
+  "exam": "drug-B",
+  "no": 42,
+  "id": "d025",
+  "name": "amphetamine",
+  "target": "dopamine reuptake inhibitor",
+  "disease": "성인 ADHD, 각성 (부작용: 혈압상승, 동공확대)"
+ },
+ {
+  "exam": "drug-B",
+  "no": 43,
+  "id": "d106",
+  "name": "mefenamic acid",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 44,
+  "id": "d074",
+  "name": "fenoterol",
+  "target": "β2-adrenergic agonist",
+  "disease": "기관지확장제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 45,
+  "id": "d027",
+  "name": "methylphenidate",
+  "target": "dopamine reuptake inhibitor",
+  "disease": "소아, 청소년 성인의 주의력결핍과잉행동장애 (ADHD)의 치료"
+ },
+ {
+  "exam": "drug-B",
+  "no": 46,
+  "id": "d149",
+  "name": "gemcitabine",
+  "target": "DNA polymerase inhibitor the triphosphate analogue inserted during DNA replication. And ribonucleotide reductase (RNR) inhibitor",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 47,
+  "id": "d138",
+  "name": "Pyrazinamide",
+  "target": "pyrazinamidase에 의해 대사되어 pyrazinoic acid로 됨 --> pH 낮추어 독성 보임",
+  "disease": "항결핵균 약물"
+ },
+ {
+  "exam": "drug-B",
+  "no": 48,
+  "id": "d007",
+  "name": "zolpidem",
+  "target": "GABAA allosteric agonist",
+  "disease": "잠들거나 숙면유지가 어려운 불면증"
+ },
+ {
+  "exam": "drug-B",
+  "no": 49,
+  "id": "d077",
+  "name": "montelukast",
+  "target": "leukotriene receptor antagonists",
+  "disease": "항천식, 항알러지"
+ },
+ {
+  "exam": "drug-B",
+  "no": 50,
+  "id": "d045",
+  "name": "pilocarpine",
+  "target": "Muscarinic receptor (M3) agonist",
+  "disease": "과실(청초) 야보란디 (Pilocarpus jaborandi) 알칼로이드, 안압감소효과로 녹내장 치료에 사용 타액분비 촉진, 동공축소"
+ },
+ {
+  "exam": "drug-B",
+  "no": 51,
+  "id": "d135",
+  "name": "itraconazole",
+  "target": "ergosterol 합성억제제 (14알파-demethylase 억제제)",
+  "disease": "항진균제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 52,
+  "id": "d068",
+  "name": "dibucaine",
+  "target": "voltage -gated Na+ channel blocker",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-B",
+  "no": 53,
+  "id": "d049",
+  "name": "oxybutynin",
+  "target": "Muscarinic receptor antagonist",
+  "disease": "요실금 치료에 사용"
+ },
+ {
+  "exam": "drug-B",
+  "no": 54,
+  "id": "d143",
+  "name": "famciclovir",
+  "target": "HSV-2 DNA polymerase에 대한 deoxyquanosine triphosphate의상경적 대사길항제인 penciclovir triphosphate 로 변환 (by viral thimydine kinase, celluar kinase)",
+  "disease": "대상포진"
+ },
+ {
+  "exam": "drug-B",
+  "no": 55,
+  "id": "d113",
+  "name": "celecoxib",
+  "target": "selective COX-2 inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 56,
+  "id": "d064",
+  "name": "sertraline",
+  "target": "Selective serotonin reuptake inhibitor (SSRI)",
+  "disease": "항우울제, 항불안약"
+ },
+ {
+  "exam": "drug-B",
+  "no": 57,
+  "id": "d066",
+  "name": "benzocaine",
+  "target": "Sodium ion channel blockade at binding sites on the interior",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-B",
+  "no": 58,
+  "id": "d091",
+  "name": "simvastatin",
+  "target": "2세대 HMG-CoA 환원효소 억제제",
+  "disease": "콜레스테롤혈증 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 59,
+  "id": "d020",
+  "name": "Lamotrigine",
+  "target": "Na+ channel blocker",
+  "disease": "간질, 양극성 1형 장애 환자에서의 우울삽화의 재발 방지"
+ },
+ {
+  "exam": "drug-B",
+  "no": 60,
+  "id": "d058",
+  "name": "carvedilol",
+  "target": "alpha&beta1 adrenergic antagonist",
+  "disease": "고혈압치료(균형잡힌 혈관 이완)"
+ },
+ {
+  "exam": "drug-B",
+  "no": 61,
+  "id": "d012",
+  "name": "risperidone",
+  "target": "생체아민류 길항작용(뇌 내의 도파민, 아드레날린수치를 낮춤)",
+  "disease": "조현병, 항정신약물"
+ },
+ {
+  "exam": "drug-B",
+  "no": 62,
+  "id": "d161",
+  "name": "orlistat",
+  "target": "췌장 분비 lipase inhibitor",
+  "disease": "항비만제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 63,
+  "id": "d040",
+  "name": "carisoprodol",
+  "target": "GABAa agonist, meprobamate의 prodrug",
+  "disease": "근육이완제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 64,
+  "id": "d118",
+  "name": "loratadine",
+  "target": "H1 receptor inverse agonist",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-B",
+  "no": 65,
+  "id": "d093",
+  "name": "rosuvastatin",
+  "target": "3세대 HMG-CoA 환원효소 억제제",
+  "disease": "콜레스테롤혈증 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 66,
+  "id": "d010",
+  "name": "haloperidol",
+  "target": "D2 수용체 길항제 (급성조증에 효과)",
+  "disease": "조현병, 조증, 투렛증후군, 구토"
+ },
+ {
+  "exam": "drug-B",
+  "no": 67,
+  "id": "d082",
+  "name": "nifedipine",
+  "target": "Dihydropyridine voltage-gated Calcium Channel Blocker (L-type Calcium channel blocker)",
+  "disease": "고혈압, 협심증 (angina) 치료에 사용"
+ },
+ {
+  "exam": "drug-B",
+  "no": 68,
+  "id": "d105",
+  "name": "isopropylantipyrine, IPA(Propyphenazone)",
+  "target": "nonselective COX inhibitor",
+  "disease": "해열진통제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 69,
+  "id": "d137",
+  "name": "isoniazid (prodrug)",
+  "target": "Mycolic acic 합성 억제",
+  "disease": "항결핵균 약물"
+ },
+ {
+  "exam": "drug-B",
+  "no": 70,
+  "id": "d103",
+  "name": "Repaglinide",
+  "target": "ATP-dependent K+(KATP) channel blocker on the cell membrane of pancreatic beta cells.",
+  "disease": "당뇨병 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 71,
+  "id": "d005",
+  "name": "phenobarbital",
+  "target": "GABAA allosteric agonist",
+  "disease": "불면, 진정, 간질"
+ },
+ {
+  "exam": "drug-B",
+  "no": 72,
+  "id": "d108",
+  "name": "sulindac (prodrug)",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 73,
+  "id": "d002",
+  "name": "ketamine",
+  "target": "Noncompetitive NMDA receptor antagonist",
+  "disease": "전신마취, 흡입마취 유도, 보조마취"
+ },
+ {
+  "exam": "drug-B",
+  "no": 74,
+  "id": "d079",
+  "name": "furosemide",
+  "target": "NKCC2 (Na K Cl co-transporter) blocker",
+  "disease": "루프이뇨제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 75,
+  "id": "d121",
+  "name": "cimetidine",
+  "target": "H2 receptor antagonist",
+  "disease": "위산억제제, 위궤양치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 76,
+  "id": "d036",
+  "name": "carbidopa",
+  "target": "dopa decarboxylase inhibitor 결국 dopamine agonist 효과",
+  "disease": "파킨슨병, BBB 통과 어려움"
+ },
+ {
+  "exam": "drug-B",
+  "no": 77,
+  "id": "d080",
+  "name": "doxapram",
+  "target": "경동맥 화학수용체 (산소, 이산화탄소 분압 조절) 작용 - 연수자극 호흡 촉진",
+  "disease": "호흡 자극제, 심장의 박출량 증가"
+ },
+ {
+  "exam": "drug-B",
+  "no": 78,
+  "id": "d116",
+  "name": "cetirizine",
+  "target": "H1 receptor antagonist (active form)",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-B",
+  "no": 79,
+  "id": "d059",
+  "name": "aripiprazole",
+  "target": "5-HT2A receptor antagonist",
+  "disease": "우울증 치료제"
+ },
+ {
+  "exam": "drug-B",
+  "no": 80,
+  "id": "d126",
+  "name": "penicillin G",
+  "target": "transpeptidase inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 1,
+  "id": "d026",
+  "name": "modafinil",
+  "target": "시상하부 히스타민 농도 증가 -> 각성효과 증대 또는 도파민 재흡수 억제",
+  "disease": "성인 기면증과 관련된 과다졸음"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 2,
+  "id": "d036",
+  "name": "carbidopa",
+  "target": "dopa decarboxylase inhibitor 결국 dopamine agonist 효과",
+  "disease": "파킨슨병, BBB 통과 어려움"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 3,
+  "id": "d024",
+  "name": "theophylline",
+  "target": "adenosine receptors antagonist",
+  "disease": "호흡곤란 완화, 기관지천식"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 4,
+  "id": "d043",
+  "name": "diazepam",
+  "target": "GABAa receptor allosteric agonist",
+  "disease": "신경성 불안, 알코올 금단증상, 간질치료보조제"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 5,
+  "id": "d004",
+  "name": "isoflurane, desflurane",
+  "target": "주로 GABA agonist",
+  "disease": "흡입 마취제"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 6,
+  "id": "d027",
+  "name": "methylphenidate",
+  "target": "dopamine reuptake inhibitor",
+  "disease": "소아, 청소년 성인의 주의력결핍과잉행동장애 (ADHD)의 치료"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 7,
+  "id": "d011",
+  "name": "sulpiride",
+  "target": "selective D2 antagonist",
+  "disease": "(스트레스, 우울, 불안 등의 심리적 원인과 밀접한) 기능성 소화불량으로 인한 복부팽만감, 트림, 구역 구토의 완화"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 8,
+  "id": "d007",
+  "name": "zolpidem",
+  "target": "GABAA allosteric agonist",
+  "disease": "잠들거나 숙면유지가 어려운 불면증"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 9,
+  "id": "d021",
+  "name": "amitriptyline",
+  "target": "serotonin-norepinephrine reuptake inhibitor",
+  "disease": "우울증, 우울상태, 야뇨증"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 10,
+  "id": "d019",
+  "name": "carbamazepine",
+  "target": "problably stabilizes the inactivated state of voltage-gated sodium channels and Na+ channel block",
+  "disease": "간질, 조증, 정신분열증"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 11,
+  "id": "d035",
+  "name": "L-dopa(levodopa)",
+  "target": "dopamine의 prodrug",
+  "disease": "파킨슨병"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 12,
+  "id": "d029",
+  "name": "codeine",
+  "target": "μ-opioid agonist (prodrug)",
+  "disease": "단기 진통제, 마약성 진통보조, 개심술 등에 산소와 병행하여마취"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 13,
+  "id": "d031",
+  "name": "pentazocin",
+  "target": "opioid receptor partial agonist",
+  "disease": "중증 통증의 완화, 마취전투약 및 보조제"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 14,
+  "id": "d002",
+  "name": "ketamine",
+  "target": "Noncompetitive NMDA receptor antagonist",
+  "disease": "전신마취, 흡입마취 유도, 보조마취"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 15,
+  "id": "d022",
+  "name": "doxepine",
+  "target": "NE-5-HT 재흡수 억젲제",
+  "disease": "항우울증 (부작용: 항콜린, 진정작용)"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 16,
+  "id": "d020",
+  "name": "Lamotrigine",
+  "target": "Na+ channel blocker",
+  "disease": "간질, 양극성 1형 장애 환자에서의 우울삽화의 재발 방지"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 17,
+  "id": "d042",
+  "name": "cyclobenzaprine",
+  "target": "CNS(청반)에 작용하여 NE의 분비를 증가시킴",
+  "disease": "근육이완제"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 18,
+  "id": "d032",
+  "name": "fentanyl",
+  "target": "μ-opioid agonist",
+  "disease": "단기 진통제, 마약성 진통보조, 개심술 등에 산소와 병행하여마취"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 19,
+  "id": "d039",
+  "name": "entacapone",
+  "target": "COMT inhibior",
+  "disease": "dopa의 대사억제, 파킨슨씨병, BBB통과 용이"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 20,
+  "id": "d015",
+  "name": "lorazepam",
+  "target": "GABAa receptor allosteric agonist",
+  "disease": "신경증 및 정신신체장애 불안, 긴장, 우울 치료"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 21,
+  "id": "d044",
+  "name": "Baclofen",
+  "target": "GABAb receptor agonist",
+  "disease": "골격근의 경직, 뇌성마비로 인한 근육경축"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 22,
+  "id": "d033",
+  "name": "methadone",
+  "target": "Levo~ μ 리셉터 full agonist, Dextro~ NMDA antagonist",
+  "disease": "초기 진통효과 -> 헤로인 중독자의 대체약물"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 23,
+  "id": "d028",
+  "name": "morphine",
+  "target": "μ-opioid agonist",
+  "disease": "단기 진통제, 마약성 진통보조, 개심술 등에 산소와 병행하여마취"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 24,
+  "id": "d009",
+  "name": "olanzapine",
+  "target": "Dopamine, serotonin 생체아민류 길항작용",
+  "disease": "조현병, 양극성장애"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 25,
+  "id": "d041",
+  "name": "chlorphenesin",
+  "target": "probably GABAa agonist",
+  "disease": "근육이완제"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 26,
+  "id": "d008",
+  "name": "chlorpromazine",
+  "target": "dopamine receptor antagonist",
+  "disease": "조현병, 조증, 불안, 흥분"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 27,
+  "id": "d018",
+  "name": "Sodium Valproate",
+  "target": "GABA-T inhibitor, Na+ channel blocker",
+  "disease": "간질, 소발작, 부분발작, 전신운동성 발작, 행동장애의 예방"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 28,
+  "id": "d014",
+  "name": "temazepam",
+  "target": "GABAa receptor allosteric agonist",
+  "disease": "불안장애의 치료 및 불안증상의 단기완화, 우울증에 수반하는불안, 알코올 금단증상"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 29,
+  "id": "d040",
+  "name": "carisoprodol",
+  "target": "GABAa agonist, meprobamate의 prodrug",
+  "disease": "근육이완제"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 30,
+  "id": "d010",
+  "name": "haloperidol",
+  "target": "D2 수용체 길항제 (급성조증에 효과)",
+  "disease": "조현병, 조증, 투렛증후군, 구토"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 31,
+  "id": "d001",
+  "name": "etomidate",
+  "target": "GABAA allosteric agonist",
+  "disease": "전신마취제"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 32,
+  "id": "d038",
+  "name": "selegiline",
+  "target": "MAOb inhibitor",
+  "disease": "초기파킨슨증후군 단독요법, 레보도파 병용투여"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 33,
+  "id": "d030",
+  "name": "naloxone",
+  "target": "μ-opioid antagonist, 아편과다복용을 길항 특히우울증에 효과가 있음",
+  "disease": "마약용량초과로 인한 억제작용의 역전, 미취제 호흡억제의 역전, 일산화탄소 중독 쇼크 개선, 뇌졸증, 안면신경, 사지마비개선"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 34,
+  "id": "d037",
+  "name": "ropinirole",
+  "target": "D2 agonist",
+  "disease": "특발성 파킨슨씨병, 중증의 원발성 하지불안증후군"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 35,
+  "id": "d016",
+  "name": "alprazolam",
+  "target": "GABAa receptor allosteric agonist",
+  "disease": "불안장애 치료, 우울증 수반 불안, 긴장, 공황장애"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 36,
+  "id": "d006",
+  "name": "triazolam",
+  "target": "GABAA allosteric agonist",
+  "disease": "불면증의 단기간 치료"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 37,
+  "id": "d005",
+  "name": "phenobarbital",
+  "target": "GABAA allosteric agonist",
+  "disease": "불면, 진정, 간질"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 38,
+  "id": "d012",
+  "name": "risperidone",
+  "target": "생체아민류 길항작용(뇌 내의 도파민, 아드레날린수치를 낮춤)",
+  "disease": "조현병, 항정신약물"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 39,
+  "id": "d025",
+  "name": "amphetamine",
+  "target": "dopamine reuptake inhibitor",
+  "disease": "성인 ADHD, 각성 (부작용: 혈압상승, 동공확대)"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 40,
+  "id": "d034",
+  "name": "biperiden",
+  "target": "muscarinic receptor antagonist",
+  "disease": "특발성 파킨슨증, 기타 파킨슨증"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 41,
+  "id": "d023",
+  "name": "fluoxetine",
+  "target": "selective serotonin reuptake inhibitor (SSRI)",
+  "disease": "우울증, 신경성 식용과항진증, 월경전 불쾌장애"
+ },
+ {
+  "exam": "drug-ch01",
+  "no": 42,
+  "id": "d003",
+  "name": "alfetanil",
+  "target": "opioid receptor agonist",
+  "disease": "(마약성) 전신마취제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 1,
+  "id": "d046",
+  "name": "donepezil",
+  "target": "acetylchlinesterase inhibitor",
+  "disease": "알츠하이머형 치매증상의 치료, 혈관성 치매 개선, 정신부활약, 중추신경계용,"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 2,
+  "id": "d076",
+  "name": "ambroxol",
+  "target": "thinner and less sticky by increasing the production of the natural surfactant",
+  "disease": "거담제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 3,
+  "id": "d091",
+  "name": "simvastatin",
+  "target": "2세대 HMG-CoA 환원효소 억제제",
+  "disease": "콜레스테롤혈증 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 4,
+  "id": "d048",
+  "name": "ipratropium bromide",
+  "target": "Muscarinic receptor antagonist",
+  "disease": "기관지이완"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 5,
+  "id": "d085",
+  "name": "amiodarone",
+  "target": "beta blocker-like and potassium channel blocker-like (Class III)",
+  "disease": "부정맥 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 6,
+  "id": "d083",
+  "name": "verapamil",
+  "target": "L-type Calcium Channel Blocker",
+  "disease": "관상동맥 확장제, 부정맥 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 7,
+  "id": "d047",
+  "name": "atropine",
+  "target": "Non-selective muscarinic receptor antagonist",
+  "disease": "동공산대"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 8,
+  "id": "d090",
+  "name": "valsartan",
+  "target": "Angiotension II receptor antagonist",
+  "disease": "고혈압 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 9,
+  "id": "d088",
+  "name": "ramipril",
+  "target": "angiotensin converting enzyme inhibitor",
+  "disease": "고혈압 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 10,
+  "id": "d071",
+  "name": "sildenafil",
+  "target": "PDE 5 inhibitor",
+  "disease": "발기부전 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 11,
+  "id": "d093",
+  "name": "rosuvastatin",
+  "target": "3세대 HMG-CoA 환원효소 억제제",
+  "disease": "콜레스테롤혈증 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 12,
+  "id": "d062",
+  "name": "sumatriptan",
+  "target": "5HT1D agonist (뇌동맥, 정맥에 분포, Gi)",
+  "disease": "혈관축소 작용, 편두통치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 13,
+  "id": "d053",
+  "name": "salbutamol",
+  "target": "β2-Adrenergic receptor agonist",
+  "disease": "천식, COPD 치료"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 14,
+  "id": "d080",
+  "name": "doxapram",
+  "target": "경동맥 화학수용체 (산소, 이산화탄소 분압 조절) 작용 - 연수자극 호흡 촉진",
+  "disease": "호흡 자극제, 심장의 박출량 증가"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 15,
+  "id": "d100",
+  "name": "dabigatran etexilate",
+  "target": "direct and reversible thrombin inhibitor",
+  "disease": "응고억제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 16,
+  "id": "d060",
+  "name": "tandospirone",
+  "target": "5-HT1A partial agonist",
+  "disease": "항불안제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 17,
+  "id": "d045",
+  "name": "pilocarpine",
+  "target": "Muscarinic receptor (M3) agonist",
+  "disease": "과실(청초) 야보란디 (Pilocarpus jaborandi) 알칼로이드, 안압감소효과로 녹내장 치료에 사용 타액분비 촉진, 동공축소"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 18,
+  "id": "d082",
+  "name": "nifedipine",
+  "target": "Dihydropyridine voltage-gated Calcium Channel Blocker (L-type Calcium channel blocker)",
+  "disease": "고혈압, 협심증 (angina) 치료에 사용"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 19,
+  "id": "d089",
+  "name": "amlodipine",
+  "target": "Dihydropyridine voltage-gated Calcium Channel Blocker (L-type Calcium channel blocker)",
+  "disease": "고혈압, 협심증 (angina) 치료에 사용"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 20,
+  "id": "d084",
+  "name": "diltiazem",
+  "target": "L-type calcium channel blockers",
+  "disease": "고혈압, 협심증 (때때로 부정맥) 치료에 사용"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 21,
+  "id": "d095",
+  "name": "gemfibrozil",
+  "target": "lipoprotein lipase activator and PPAR알파 agonist",
+  "disease": "고지혈증 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 22,
+  "id": "d066",
+  "name": "benzocaine",
+  "target": "Sodium ion channel blockade at binding sites on the interior",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 23,
+  "id": "d075",
+  "name": "tiotropium bromide",
+  "target": "Muscarinic receptor antagonist",
+  "disease": "기관지 확장제, COPD 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 24,
+  "id": "d061",
+  "name": "quetiapine",
+  "target": "5-HT2A receptor antagonist",
+  "disease": "우울증 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 25,
+  "id": "d057",
+  "name": "phenylephrine",
+  "target": "selective α1-adrenergic receptor agonist",
+  "disease": "부분마취 시의 혈관수축제로 사용한다. - 코막힘 완화"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 26,
+  "id": "d079",
+  "name": "furosemide",
+  "target": "NKCC2 (Na K Cl co-transporter) blocker",
+  "disease": "루프이뇨제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 27,
+  "id": "d096",
+  "name": "clopidogrel",
+  "target": "irreversible antagonist of P2Y11 (ADP receptor)",
+  "disease": "항혈소판제제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 28,
+  "id": "d050",
+  "name": "propiverine",
+  "target": "Muscarinic receptor antagonist",
+  "disease": "요실금 치료에 사용"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 29,
+  "id": "d065",
+  "name": "paroxetine",
+  "target": "Selective serotonin reuptake inhibitor (SSRI)",
+  "disease": "항우울제, 항불안약"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 30,
+  "id": "d099",
+  "name": "argatroban",
+  "target": "direct trombin inhibitor",
+  "disease": "응고억제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 31,
+  "id": "d056",
+  "name": "propranolol",
+  "target": "Beta-blocker",
+  "disease": "고혈압, 협심증, 편두통 등의 치료에 사용"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 32,
+  "id": "d087",
+  "name": "benazepril",
+  "target": "angiotensin converting enzyme inhibitor",
+  "disease": "고혈압 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 33,
+  "id": "d059",
+  "name": "aripiprazole",
+  "target": "5-HT2A receptor antagonist",
+  "disease": "우울증 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 34,
+  "id": "d070",
+  "name": "bupivacaine",
+  "target": "voltage -gated Na+ channel blocker",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 35,
+  "id": "d069",
+  "name": "lidocaine",
+  "target": "voltage -gated Na+ channel blocker",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 36,
+  "id": "d052",
+  "name": "epinephrine",
+  "target": "adrenergic receptor agonist",
+  "disease": "마취제와 함께 사용"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 37,
+  "id": "d077",
+  "name": "montelukast",
+  "target": "leukotriene receptor antagonists",
+  "disease": "항천식, 항알러지"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 38,
+  "id": "d074",
+  "name": "fenoterol",
+  "target": "β2-adrenergic agonist",
+  "disease": "기관지확장제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 39,
+  "id": "d049",
+  "name": "oxybutynin",
+  "target": "Muscarinic receptor antagonist",
+  "disease": "요실금 치료에 사용"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 40,
+  "id": "d068",
+  "name": "dibucaine",
+  "target": "voltage -gated Na+ channel blocker",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 41,
+  "id": "d094",
+  "name": "ezetimibe",
+  "target": "콜레스테롤 흡수 억제제 (Niemann-Pick C1- Like 1 (NPC1L1) protein 억제제)",
+  "disease": "콜레스테롤혈증 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 42,
+  "id": "d055",
+  "name": "alfuzosin",
+  "target": "Alpha-1 adrenergic antagonist",
+  "disease": "전립선비대증으로 인한 배뇨장애치료 – 평활근긴장도 해소"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 43,
+  "id": "d073",
+  "name": "formoterol",
+  "target": "약효지속성 β2-adrenergic agonist",
+  "disease": "천식, 만성기관지염 (COPD) 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 44,
+  "id": "d097",
+  "name": "cilostazol",
+  "target": "선택적 PDE III 저해제",
+  "disease": "혈소판응집저해"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 45,
+  "id": "d054",
+  "name": "terazosin",
+  "target": "Alpha-1 adrenergic antagonist",
+  "disease": "전립선비대증으로 인한 배뇨장애치료 – 평활근긴장도 해소"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 46,
+  "id": "d098",
+  "name": "tirofiban",
+  "target": "reversible, competitive inhibitor of GP IIb/IIIa receptors",
+  "disease": "혈소판응집저해"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 47,
+  "id": "d072",
+  "name": "vardenafil",
+  "target": "PDE 5 inhibitor",
+  "disease": "발기부전 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 48,
+  "id": "d078",
+  "name": "hydrochlorthiazide",
+  "target": "원위세뇨관 NCC (NaCl co-transporter) blocker",
+  "disease": "이뇨제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 49,
+  "id": "d067",
+  "name": "benoxinate(oxybuprocaine)",
+  "target": "voltage -gated Na+ channel blocker",
+  "disease": "국소마취"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 50,
+  "id": "d064",
+  "name": "sertraline",
+  "target": "Selective serotonin reuptake inhibitor (SSRI)",
+  "disease": "항우울제, 항불안약"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 51,
+  "id": "d081",
+  "name": "milrinone",
+  "target": "phosphodiesterase 3 (PDE3) inhibitor It potentiates the effect of cyclic adenosine cAMP-> 심장수축력 up",
+  "disease": "강심제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 52,
+  "id": "d086",
+  "name": "enalapril",
+  "target": "angiotensin converting enzyme inhibitor",
+  "disease": "고혈압 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 53,
+  "id": "d058",
+  "name": "carvedilol",
+  "target": "alpha&beta1 adrenergic antagonist",
+  "disease": "고혈압치료(균형잡힌 혈관 이완)"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 54,
+  "id": "d051",
+  "name": "succinylcholine chloride",
+  "target": "depolarizing neuromuscular blocking agent (탈분극 근골격계 블로커)",
+  "disease": "탈분극의 연장으로 근육마비 유발, 수술 시 사용"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 55,
+  "id": "d092",
+  "name": "atorvastatin",
+  "target": "3세대 HMG-CoA 환원효소 억제제",
+  "disease": "콜레스테롤혈증 치료제"
+ },
+ {
+  "exam": "drug-ch11",
+  "no": 56,
+  "id": "d063",
+  "name": "ondansetron",
+  "target": "Selective 5-HT3 receptor (ligand-gated Na+ and K+ channel) antagonist",
+  "disease": "진토제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 1,
+  "id": "d106",
+  "name": "mefenamic acid",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 2,
+  "id": "d107",
+  "name": "indomethacin",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 3,
+  "id": "d154",
+  "name": "imatinib",
+  "target": "Tyrosine kinase inhibitor (ATP binding site에 결합)",
+  "disease": "백혈병 치료제, 글리벡"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 4,
+  "id": "d137",
+  "name": "isoniazid (prodrug)",
+  "target": "Mycolic acic 합성 억제",
+  "disease": "항결핵균 약물"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 5,
+  "id": "d128",
+  "name": "cefaclor",
+  "target": "transpeptidase inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 6,
+  "id": "d135",
+  "name": "itraconazole",
+  "target": "ergosterol 합성억제제 (14알파-demethylase 억제제)",
+  "disease": "항진균제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 7,
+  "id": "d162",
+  "name": "hydralazine",
+  "target": "K+ channel activator",
+  "disease": "혈관확장제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 8,
+  "id": "d126",
+  "name": "penicillin G",
+  "target": "transpeptidase inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 9,
+  "id": "d114",
+  "name": "bendazac",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 10,
+  "id": "d143",
+  "name": "famciclovir",
+  "target": "HSV-2 DNA polymerase에 대한 deoxyquanosine triphosphate의상경적 대사길항제인 penciclovir triphosphate 로 변환 (by viral thimydine kinase, celluar kinase)",
+  "disease": "대상포진"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 11,
+  "id": "d138",
+  "name": "Pyrazinamide",
+  "target": "pyrazinamidase에 의해 대사되어 pyrazinoic acid로 됨 --> pH 낮추어 독성 보임",
+  "disease": "항결핵균 약물"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 12,
+  "id": "d132",
+  "name": "chloramphenicol",
+  "target": "세균의 50S ribosome의 길항제로 단백질 합성억제제, 특히 peptidyl transfersase 저해",
+  "disease": "특히 Gram(–) 감염증에 사용"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 13,
+  "id": "d113",
+  "name": "celecoxib",
+  "target": "selective COX-2 inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 14,
+  "id": "d109",
+  "name": "Diclofenac",
+  "target": "nonselective COX inhibitor, COX-2에 친화력이 조금 더 높음",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 15,
+  "id": "d155",
+  "name": "sorafenib",
+  "target": "Tyrosine kinase inhibitor, 혈관신생 저해제, VEGF 저해제",
+  "disease": ""
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 16,
+  "id": "d136",
+  "name": "terbinafine",
+  "target": "Squalene epoxidase 저해제",
+  "disease": "항진균제, 라미실"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 17,
+  "id": "d117",
+  "name": "fexofenadine",
+  "target": "H1 receptor antagonist (뇌에서 펌핑 아웃되어부작용이 낮음)",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 18,
+  "id": "d124",
+  "name": "hydroxychloroquine",
+  "target": "말라리아의 lysosozyme에 1000배 축적되어 철이온과 결합하여 대사 방해",
+  "disease": "항말라리아제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 19,
+  "id": "d122",
+  "name": "omeprazole",
+  "target": "proton pump inhibitor(PPI)",
+  "disease": "위산억제제, 위궤양치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 20,
+  "id": "d142",
+  "name": "zidovudine, prodrug",
+  "target": "Reverse transcriptase inhibitor, Celluar enzyme에 의해 triphosphate로 바뀜, HIV DNA termination은 특이적",
+  "disease": "AIDS 치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 21,
+  "id": "d110",
+  "name": "ibuprofen",
+  "target": "nonselective COX inhibitor",
+  "disease": "해열진통소염제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 22,
+  "id": "d146",
+  "name": "cyclophosphamide (prodrug)",
+  "target": "alkylating agent",
+  "disease": "악성 종양 치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 23,
+  "id": "d104",
+  "name": "acetaminophen (paracetamol)",
+  "target": "체온중추 작용",
+  "disease": "해열진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 24,
+  "id": "d141",
+  "name": "adefovir dipivoxil, prodrug",
+  "target": "Reverse Transcriptase inhibitor, Adefovir의 prodrug",
+  "disease": "B형 간염치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 25,
+  "id": "d152",
+  "name": "tamoxifen",
+  "target": "estrogen receptor antagonist",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 26,
+  "id": "d149",
+  "name": "gemcitabine",
+  "target": "DNA polymerase inhibitor the triphosphate analogue inserted during DNA replication. And ribonucleotide reductase (RNR) inhibitor",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 27,
+  "id": "d119",
+  "name": "pranlukast",
+  "target": "cysteinyl leukotriene receptor-1 antagonist",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 28,
+  "id": "d148",
+  "name": "5-fluorouracil",
+  "target": "Thymidylate synthase inhibitor",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 29,
+  "id": "d150",
+  "name": "doxorubicin",
+  "target": "DNA intercalating agent",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 30,
+  "id": "d105",
+  "name": "isopropylantipyrine, IPA(Propyphenazone)",
+  "target": "nonselective COX inhibitor",
+  "disease": "해열진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 31,
+  "id": "d125",
+  "name": "mefloquine",
+  "target": "chloroquine과 같음",
+  "disease": "클로로퀸에 내성이 있는 지역의 대체예방약"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 32,
+  "id": "d115",
+  "name": "leflunomide",
+  "target": "mitochondrial enzyme dihydroorotate dehydrogenase (DHODH) inhibitor",
+  "disease": "면역억제제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 33,
+  "id": "d147",
+  "name": "methotrexate",
+  "target": "allosterically inhibits dihydrofolate reductase (DHFR)",
+  "disease": "항암제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 34,
+  "id": "d118",
+  "name": "loratadine",
+  "target": "H1 receptor inverse agonist",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 35,
+  "id": "d151",
+  "name": "decetaxel",
+  "target": "tubulin depolimerization inhibitor",
+  "disease": "항암제 by 미세관 안정화"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 36,
+  "id": "d116",
+  "name": "cetirizine",
+  "target": "H1 receptor antagonist (active form)",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 37,
+  "id": "d129",
+  "name": "ofloxacin",
+  "target": "topoisomerase II and IV inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 38,
+  "id": "d111",
+  "name": "naproxen",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 39,
+  "id": "d158",
+  "name": "loperamide",
+  "target": "Opioid-receptor 효능제 (장근육신경총의 mu receptor에 작용)",
+  "disease": "지사제로 사용"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 40,
+  "id": "d112",
+  "name": "piroxicam",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 41,
+  "id": "d120",
+  "name": "azelastine",
+  "target": "potent, second-generation, selective histamine-H1-receptor antagonist",
+  "disease": "항알러지 약물"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 42,
+  "id": "d123",
+  "name": "metronidazole",
+  "target": "nitro 대사 중간체인 nitro radical anion or nitroso가 독성 발휘",
+  "disease": "원충류 중 아메바증 치료제 및 혐기성 세균 치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 43,
+  "id": "d153",
+  "name": "anastrozole",
+  "target": "aromatase inhibitor",
+  "disease": "항암제 (유방암, 호르몬 수용체 양성)"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 44,
+  "id": "d140",
+  "name": "acyclovir, prodrug",
+  "target": "DNA polymerase 억제 작용(deoxyguanosine triphosphate의 경쟁적 억제제),Viral thymidine kinase에 의해 monophosphate가된 후 triphosphate로 변형, 일종의 prodrug",
+  "disease": "HSV 감염증, 단순포진"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 45,
+  "id": "d145",
+  "name": "oseltamivir",
+  "target": "Neuramidase inhibitor for Influenza",
+  "disease": "조류독감 치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 46,
+  "id": "d133",
+  "name": "ketoconazole",
+  "target": "ergosterol 합성억제제 (14알파-demethylase 억제제)",
+  "disease": "항진균제, 니조랄"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 47,
+  "id": "d161",
+  "name": "orlistat",
+  "target": "췌장 분비 lipase inhibitor",
+  "disease": "항비만제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 48,
+  "id": "d157",
+  "name": "tolterodine",
+  "target": "muscarinic antagonist",
+  "disease": "요실금 치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 49,
+  "id": "d159",
+  "name": "domperidone",
+  "target": "selective D2 antagonist",
+  "disease": "Antiemetic (진토효과)"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 50,
+  "id": "d156",
+  "name": "eperisone",
+  "target": "척수, 상위중추 레벨에 작용 단시냅스, 다시냅스반사 억제로 근육이완, 근방추 감도 완화",
+  "disease": "진경제, 근육연축, 경직성 마비, 중추성 근완제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 51,
+  "id": "d127",
+  "name": "amoxicillin",
+  "target": "transpeptidase inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 52,
+  "id": "d108",
+  "name": "sulindac (prodrug)",
+  "target": "nonselective COX inhibitor",
+  "disease": "소염진통제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 53,
+  "id": "d139",
+  "name": "PAS (p-aminosalicylic acid)",
+  "target": "Folate 합성효소 억제제 (PABA와 경쟁)",
+  "disease": "항결핵균 약물"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 54,
+  "id": "d103",
+  "name": "Repaglinide",
+  "target": "ATP-dependent K+(KATP) channel blocker on the cell membrane of pancreatic beta cells.",
+  "disease": "당뇨병 치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 55,
+  "id": "d160",
+  "name": "levothyroxine",
+  "target": "자체가 갑상선 호르몬",
+  "disease": "갑상선 기능부전"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 56,
+  "id": "d102",
+  "name": "rosiglitazone",
+  "target": "PPAR-gamma agonist (peroxisome proliferator-activated receptor)",
+  "disease": "인슐린 작용 촉진, 혈중 지방 농도 저하 (지방 흡수 저장 촉진)"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 57,
+  "id": "d131",
+  "name": "sulfamethoxazole/trimethoprim",
+  "target": "Sulfamethoxazole: dihypteroate synthetase 저해제, Trimethoprim : dihydrofolate reductase 저해제",
+  "disease": "지속성 항균제, 장내 감염증, 호흡기 및 요로감염증"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 58,
+  "id": "d134",
+  "name": "fluconazole",
+  "target": "ergosterol 합성억제제 (14알파-demethylase 억제제)",
+  "disease": "항진균제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 59,
+  "id": "d121",
+  "name": "cimetidine",
+  "target": "H2 receptor antagonist",
+  "disease": "위산억제제, 위궤양치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 60,
+  "id": "d130",
+  "name": "cyprofloxacin",
+  "target": "topoisomerase II and IV inhibitor",
+  "disease": "광범위 항생제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 61,
+  "id": "d144",
+  "name": "lamivudine",
+  "target": "Nucleoside analog reverse transcriptase 억제작용",
+  "disease": "B형 간염치료제"
+ },
+ {
+  "exam": "drug-ch21",
+  "no": 62,
+  "id": "d101",
+  "name": "glimepiride",
+  "target": "ATP-dependent K+(KATP) channel blocker on the cell membrane of pancreatic beta cells.",
+  "disease": "당뇨병 치료제"
+ }
+]

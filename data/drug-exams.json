@@ -1,0 +1,1637 @@
+[
+ {
+  "id": "drug-A",
+  "title": "약물 실전형 A형",
+  "kind": "drug",
+  "items": [
+   {
+    "no": 1,
+    "ref": "d150",
+    "mode": "drug-id"
+   },
+   {
+    "no": 2,
+    "ref": "d004",
+    "mode": "drug-id"
+   },
+   {
+    "no": 3,
+    "ref": "d078",
+    "mode": "drug-id"
+   },
+   {
+    "no": 4,
+    "ref": "d099",
+    "mode": "drug-id"
+   },
+   {
+    "no": 5,
+    "ref": "d089",
+    "mode": "drug-id"
+   },
+   {
+    "no": 6,
+    "ref": "d144",
+    "mode": "drug-id"
+   },
+   {
+    "no": 7,
+    "ref": "d070",
+    "mode": "drug-id"
+   },
+   {
+    "no": 8,
+    "ref": "d009",
+    "mode": "drug-id"
+   },
+   {
+    "no": 9,
+    "ref": "d086",
+    "mode": "drug-id"
+   },
+   {
+    "no": 10,
+    "ref": "d104",
+    "mode": "drug-id"
+   },
+   {
+    "no": 11,
+    "ref": "d046",
+    "mode": "drug-id"
+   },
+   {
+    "no": 12,
+    "ref": "d069",
+    "mode": "drug-id"
+   },
+   {
+    "no": 13,
+    "ref": "d160",
+    "mode": "drug-id"
+   },
+   {
+    "no": 14,
+    "ref": "d033",
+    "mode": "drug-id"
+   },
+   {
+    "no": 15,
+    "ref": "d158",
+    "mode": "drug-id"
+   },
+   {
+    "no": 16,
+    "ref": "d029",
+    "mode": "drug-id"
+   },
+   {
+    "no": 17,
+    "ref": "d022",
+    "mode": "drug-id"
+   },
+   {
+    "no": 18,
+    "ref": "d057",
+    "mode": "drug-id"
+   },
+   {
+    "no": 19,
+    "ref": "d098",
+    "mode": "drug-id"
+   },
+   {
+    "no": 20,
+    "ref": "d148",
+    "mode": "drug-id"
+   },
+   {
+    "no": 21,
+    "ref": "d139",
+    "mode": "drug-id"
+   },
+   {
+    "no": 22,
+    "ref": "d129",
+    "mode": "drug-id"
+   },
+   {
+    "no": 23,
+    "ref": "d083",
+    "mode": "drug-id"
+   },
+   {
+    "no": 24,
+    "ref": "d156",
+    "mode": "drug-id"
+   },
+   {
+    "no": 25,
+    "ref": "d120",
+    "mode": "drug-id"
+   },
+   {
+    "no": 26,
+    "ref": "d110",
+    "mode": "drug-id"
+   },
+   {
+    "no": 27,
+    "ref": "d153",
+    "mode": "drug-id"
+   },
+   {
+    "no": 28,
+    "ref": "d117",
+    "mode": "drug-id"
+   },
+   {
+    "no": 29,
+    "ref": "d031",
+    "mode": "drug-id"
+   },
+   {
+    "no": 30,
+    "ref": "d136",
+    "mode": "drug-id"
+   },
+   {
+    "no": 31,
+    "ref": "d053",
+    "mode": "drug-id"
+   },
+   {
+    "no": 32,
+    "ref": "d081",
+    "mode": "drug-id"
+   },
+   {
+    "no": 33,
+    "ref": "d039",
+    "mode": "drug-id"
+   },
+   {
+    "no": 34,
+    "ref": "d019",
+    "mode": "drug-id"
+   },
+   {
+    "no": 35,
+    "ref": "d038",
+    "mode": "drug-id"
+   },
+   {
+    "no": 36,
+    "ref": "d034",
+    "mode": "drug-id"
+   },
+   {
+    "no": 37,
+    "ref": "d112",
+    "mode": "drug-id"
+   },
+   {
+    "no": 38,
+    "ref": "d018",
+    "mode": "drug-id"
+   },
+   {
+    "no": 39,
+    "ref": "d132",
+    "mode": "drug-id"
+   },
+   {
+    "no": 40,
+    "ref": "d006",
+    "mode": "drug-id"
+   },
+   {
+    "no": 41,
+    "ref": "d107",
+    "mode": "drug-id"
+   },
+   {
+    "no": 42,
+    "ref": "d011",
+    "mode": "drug-id"
+   },
+   {
+    "no": 43,
+    "ref": "d142",
+    "mode": "drug-id"
+   },
+   {
+    "no": 44,
+    "ref": "d119",
+    "mode": "drug-id"
+   },
+   {
+    "no": 45,
+    "ref": "d155",
+    "mode": "drug-id"
+   },
+   {
+    "no": 46,
+    "ref": "d102",
+    "mode": "drug-id"
+   },
+   {
+    "no": 47,
+    "ref": "d021",
+    "mode": "drug-id"
+   },
+   {
+    "no": 48,
+    "ref": "d090",
+    "mode": "drug-id"
+   },
+   {
+    "no": 49,
+    "ref": "d041",
+    "mode": "drug-id"
+   },
+   {
+    "no": 50,
+    "ref": "d162",
+    "mode": "drug-id"
+   },
+   {
+    "no": 51,
+    "ref": "d015",
+    "mode": "drug-id"
+   },
+   {
+    "no": 52,
+    "ref": "d076",
+    "mode": "drug-id"
+   },
+   {
+    "no": 53,
+    "ref": "d026",
+    "mode": "drug-id"
+   },
+   {
+    "no": 54,
+    "ref": "d159",
+    "mode": "drug-id"
+   },
+   {
+    "no": 55,
+    "ref": "d016",
+    "mode": "drug-id"
+   },
+   {
+    "no": 56,
+    "ref": "d061",
+    "mode": "drug-id"
+   },
+   {
+    "no": 57,
+    "ref": "d133",
+    "mode": "drug-id"
+   },
+   {
+    "no": 58,
+    "ref": "d067",
+    "mode": "drug-id"
+   },
+   {
+    "no": 59,
+    "ref": "d094",
+    "mode": "drug-id"
+   },
+   {
+    "no": 60,
+    "ref": "d062",
+    "mode": "drug-id"
+   },
+   {
+    "no": 61,
+    "ref": "d092",
+    "mode": "drug-id"
+   },
+   {
+    "no": 62,
+    "ref": "d001",
+    "mode": "drug-id"
+   },
+   {
+    "no": 63,
+    "ref": "d154",
+    "mode": "drug-id"
+   },
+   {
+    "no": 64,
+    "ref": "d024",
+    "mode": "drug-id"
+   },
+   {
+    "no": 65,
+    "ref": "d050",
+    "mode": "drug-id"
+   },
+   {
+    "no": 66,
+    "ref": "d109",
+    "mode": "drug-id"
+   },
+   {
+    "no": 67,
+    "ref": "d072",
+    "mode": "drug-id"
+   },
+   {
+    "no": 68,
+    "ref": "d122",
+    "mode": "drug-id"
+   },
+   {
+    "no": 69,
+    "ref": "d055",
+    "mode": "drug-id"
+   },
+   {
+    "no": 70,
+    "ref": "d114",
+    "mode": "drug-id"
+   },
+   {
+    "no": 71,
+    "ref": "d054",
+    "mode": "drug-id"
+   },
+   {
+    "no": 72,
+    "ref": "d124",
+    "mode": "drug-id"
+   },
+   {
+    "no": 73,
+    "ref": "d052",
+    "mode": "drug-id"
+   },
+   {
+    "no": 74,
+    "ref": "d101",
+    "mode": "drug-id"
+   },
+   {
+    "no": 75,
+    "ref": "d127",
+    "mode": "drug-id"
+   },
+   {
+    "no": 76,
+    "ref": "d023",
+    "mode": "drug-id"
+   },
+   {
+    "no": 77,
+    "ref": "d047",
+    "mode": "drug-id"
+   },
+   {
+    "no": 78,
+    "ref": "d141",
+    "mode": "drug-id"
+   },
+   {
+    "no": 79,
+    "ref": "d131",
+    "mode": "drug-id"
+   },
+   {
+    "no": 80,
+    "ref": "d075",
+    "mode": "drug-id"
+   }
+  ]
+ },
+ {
+  "id": "drug-B",
+  "title": "약물 실전형 B형",
+  "kind": "drug",
+  "items": [
+   {
+    "no": 1,
+    "ref": "d111",
+    "mode": "drug-id"
+   },
+   {
+    "no": 2,
+    "ref": "d152",
+    "mode": "drug-id"
+   },
+   {
+    "no": 3,
+    "ref": "d095",
+    "mode": "drug-id"
+   },
+   {
+    "no": 4,
+    "ref": "d037",
+    "mode": "drug-id"
+   },
+   {
+    "no": 5,
+    "ref": "d065",
+    "mode": "drug-id"
+   },
+   {
+    "no": 6,
+    "ref": "d088",
+    "mode": "drug-id"
+   },
+   {
+    "no": 7,
+    "ref": "d056",
+    "mode": "drug-id"
+   },
+   {
+    "no": 8,
+    "ref": "d063",
+    "mode": "drug-id"
+   },
+   {
+    "no": 9,
+    "ref": "d147",
+    "mode": "drug-id"
+   },
+   {
+    "no": 10,
+    "ref": "d044",
+    "mode": "drug-id"
+   },
+   {
+    "no": 11,
+    "ref": "d043",
+    "mode": "drug-id"
+   },
+   {
+    "no": 12,
+    "ref": "d003",
+    "mode": "drug-id"
+   },
+   {
+    "no": 13,
+    "ref": "d030",
+    "mode": "drug-id"
+   },
+   {
+    "no": 14,
+    "ref": "d028",
+    "mode": "drug-id"
+   },
+   {
+    "no": 15,
+    "ref": "d130",
+    "mode": "drug-id"
+   },
+   {
+    "no": 16,
+    "ref": "d042",
+    "mode": "drug-id"
+   },
+   {
+    "no": 17,
+    "ref": "d097",
+    "mode": "drug-id"
+   },
+   {
+    "no": 18,
+    "ref": "d084",
+    "mode": "drug-id"
+   },
+   {
+    "no": 19,
+    "ref": "d051",
+    "mode": "drug-id"
+   },
+   {
+    "no": 20,
+    "ref": "d134",
+    "mode": "drug-id"
+   },
+   {
+    "no": 21,
+    "ref": "d100",
+    "mode": "drug-id"
+   },
+   {
+    "no": 22,
+    "ref": "d096",
+    "mode": "drug-id"
+   },
+   {
+    "no": 23,
+    "ref": "d060",
+    "mode": "drug-id"
+   },
+   {
+    "no": 24,
+    "ref": "d151",
+    "mode": "drug-id"
+   },
+   {
+    "no": 25,
+    "ref": "d115",
+    "mode": "drug-id"
+   },
+   {
+    "no": 26,
+    "ref": "d014",
+    "mode": "drug-id"
+   },
+   {
+    "no": 27,
+    "ref": "d140",
+    "mode": "drug-id"
+   },
+   {
+    "no": 28,
+    "ref": "d125",
+    "mode": "drug-id"
+   },
+   {
+    "no": 29,
+    "ref": "d008",
+    "mode": "drug-id"
+   },
+   {
+    "no": 30,
+    "ref": "d087",
+    "mode": "drug-id"
+   },
+   {
+    "no": 31,
+    "ref": "d123",
+    "mode": "drug-id"
+   },
+   {
+    "no": 32,
+    "ref": "d048",
+    "mode": "drug-id"
+   },
+   {
+    "no": 33,
+    "ref": "d157",
+    "mode": "drug-id"
+   },
+   {
+    "no": 34,
+    "ref": "d128",
+    "mode": "drug-id"
+   },
+   {
+    "no": 35,
+    "ref": "d073",
+    "mode": "drug-id"
+   },
+   {
+    "no": 36,
+    "ref": "d145",
+    "mode": "drug-id"
+   },
+   {
+    "no": 37,
+    "ref": "d146",
+    "mode": "drug-id"
+   },
+   {
+    "no": 38,
+    "ref": "d071",
+    "mode": "drug-id"
+   },
+   {
+    "no": 39,
+    "ref": "d085",
+    "mode": "drug-id"
+   },
+   {
+    "no": 40,
+    "ref": "d035",
+    "mode": "drug-id"
+   },
+   {
+    "no": 41,
+    "ref": "d032",
+    "mode": "drug-id"
+   },
+   {
+    "no": 42,
+    "ref": "d025",
+    "mode": "drug-id"
+   },
+   {
+    "no": 43,
+    "ref": "d106",
+    "mode": "drug-id"
+   },
+   {
+    "no": 44,
+    "ref": "d074",
+    "mode": "drug-id"
+   },
+   {
+    "no": 45,
+    "ref": "d027",
+    "mode": "drug-id"
+   },
+   {
+    "no": 46,
+    "ref": "d149",
+    "mode": "drug-id"
+   },
+   {
+    "no": 47,
+    "ref": "d138",
+    "mode": "drug-id"
+   },
+   {
+    "no": 48,
+    "ref": "d007",
+    "mode": "drug-id"
+   },
+   {
+    "no": 49,
+    "ref": "d077",
+    "mode": "drug-id"
+   },
+   {
+    "no": 50,
+    "ref": "d045",
+    "mode": "drug-id"
+   },
+   {
+    "no": 51,
+    "ref": "d135",
+    "mode": "drug-id"
+   },
+   {
+    "no": 52,
+    "ref": "d068",
+    "mode": "drug-id"
+   },
+   {
+    "no": 53,
+    "ref": "d049",
+    "mode": "drug-id"
+   },
+   {
+    "no": 54,
+    "ref": "d143",
+    "mode": "drug-id"
+   },
+   {
+    "no": 55,
+    "ref": "d113",
+    "mode": "drug-id"
+   },
+   {
+    "no": 56,
+    "ref": "d064",
+    "mode": "drug-id"
+   },
+   {
+    "no": 57,
+    "ref": "d066",
+    "mode": "drug-id"
+   },
+   {
+    "no": 58,
+    "ref": "d091",
+    "mode": "drug-id"
+   },
+   {
+    "no": 59,
+    "ref": "d020",
+    "mode": "drug-id"
+   },
+   {
+    "no": 60,
+    "ref": "d058",
+    "mode": "drug-id"
+   },
+   {
+    "no": 61,
+    "ref": "d012",
+    "mode": "drug-id"
+   },
+   {
+    "no": 62,
+    "ref": "d161",
+    "mode": "drug-id"
+   },
+   {
+    "no": 63,
+    "ref": "d040",
+    "mode": "drug-id"
+   },
+   {
+    "no": 64,
+    "ref": "d118",
+    "mode": "drug-id"
+   },
+   {
+    "no": 65,
+    "ref": "d093",
+    "mode": "drug-id"
+   },
+   {
+    "no": 66,
+    "ref": "d010",
+    "mode": "drug-id"
+   },
+   {
+    "no": 67,
+    "ref": "d082",
+    "mode": "drug-id"
+   },
+   {
+    "no": 68,
+    "ref": "d105",
+    "mode": "drug-id"
+   },
+   {
+    "no": 69,
+    "ref": "d137",
+    "mode": "drug-id"
+   },
+   {
+    "no": 70,
+    "ref": "d103",
+    "mode": "drug-id"
+   },
+   {
+    "no": 71,
+    "ref": "d005",
+    "mode": "drug-id"
+   },
+   {
+    "no": 72,
+    "ref": "d108",
+    "mode": "drug-id"
+   },
+   {
+    "no": 73,
+    "ref": "d002",
+    "mode": "drug-id"
+   },
+   {
+    "no": 74,
+    "ref": "d079",
+    "mode": "drug-id"
+   },
+   {
+    "no": 75,
+    "ref": "d121",
+    "mode": "drug-id"
+   },
+   {
+    "no": 76,
+    "ref": "d036",
+    "mode": "drug-id"
+   },
+   {
+    "no": 77,
+    "ref": "d080",
+    "mode": "drug-id"
+   },
+   {
+    "no": 78,
+    "ref": "d116",
+    "mode": "drug-id"
+   },
+   {
+    "no": 79,
+    "ref": "d059",
+    "mode": "drug-id"
+   },
+   {
+    "no": 80,
+    "ref": "d126",
+    "mode": "drug-id"
+   }
+  ]
+ },
+ {
+  "id": "drug-ch01",
+  "title": "약물 1~10장",
+  "kind": "drug",
+  "items": [
+   {
+    "no": 1,
+    "ref": "d026",
+    "mode": "drug-id"
+   },
+   {
+    "no": 2,
+    "ref": "d036",
+    "mode": "drug-id"
+   },
+   {
+    "no": 3,
+    "ref": "d024",
+    "mode": "drug-id"
+   },
+   {
+    "no": 4,
+    "ref": "d043",
+    "mode": "drug-id"
+   },
+   {
+    "no": 5,
+    "ref": "d004",
+    "mode": "drug-id"
+   },
+   {
+    "no": 6,
+    "ref": "d027",
+    "mode": "drug-id"
+   },
+   {
+    "no": 7,
+    "ref": "d011",
+    "mode": "drug-id"
+   },
+   {
+    "no": 8,
+    "ref": "d007",
+    "mode": "drug-id"
+   },
+   {
+    "no": 9,
+    "ref": "d021",
+    "mode": "drug-id"
+   },
+   {
+    "no": 10,
+    "ref": "d019",
+    "mode": "drug-id"
+   },
+   {
+    "no": 11,
+    "ref": "d035",
+    "mode": "drug-id"
+   },
+   {
+    "no": 12,
+    "ref": "d029",
+    "mode": "drug-id"
+   },
+   {
+    "no": 13,
+    "ref": "d031",
+    "mode": "drug-id"
+   },
+   {
+    "no": 14,
+    "ref": "d002",
+    "mode": "drug-id"
+   },
+   {
+    "no": 15,
+    "ref": "d022",
+    "mode": "drug-id"
+   },
+   {
+    "no": 16,
+    "ref": "d020",
+    "mode": "drug-id"
+   },
+   {
+    "no": 17,
+    "ref": "d042",
+    "mode": "drug-id"
+   },
+   {
+    "no": 18,
+    "ref": "d032",
+    "mode": "drug-id"
+   },
+   {
+    "no": 19,
+    "ref": "d039",
+    "mode": "drug-id"
+   },
+   {
+    "no": 20,
+    "ref": "d015",
+    "mode": "drug-id"
+   },
+   {
+    "no": 21,
+    "ref": "d044",
+    "mode": "drug-id"
+   },
+   {
+    "no": 22,
+    "ref": "d033",
+    "mode": "drug-id"
+   },
+   {
+    "no": 23,
+    "ref": "d028",
+    "mode": "drug-id"
+   },
+   {
+    "no": 24,
+    "ref": "d009",
+    "mode": "drug-id"
+   },
+   {
+    "no": 25,
+    "ref": "d041",
+    "mode": "drug-id"
+   },
+   {
+    "no": 26,
+    "ref": "d008",
+    "mode": "drug-id"
+   },
+   {
+    "no": 27,
+    "ref": "d018",
+    "mode": "drug-id"
+   },
+   {
+    "no": 28,
+    "ref": "d014",
+    "mode": "drug-id"
+   },
+   {
+    "no": 29,
+    "ref": "d040",
+    "mode": "drug-id"
+   },
+   {
+    "no": 30,
+    "ref": "d010",
+    "mode": "drug-id"
+   },
+   {
+    "no": 31,
+    "ref": "d001",
+    "mode": "drug-id"
+   },
+   {
+    "no": 32,
+    "ref": "d038",
+    "mode": "drug-id"
+   },
+   {
+    "no": 33,
+    "ref": "d030",
+    "mode": "drug-id"
+   },
+   {
+    "no": 34,
+    "ref": "d037",
+    "mode": "drug-id"
+   },
+   {
+    "no": 35,
+    "ref": "d016",
+    "mode": "drug-id"
+   },
+   {
+    "no": 36,
+    "ref": "d006",
+    "mode": "drug-id"
+   },
+   {
+    "no": 37,
+    "ref": "d005",
+    "mode": "drug-id"
+   },
+   {
+    "no": 38,
+    "ref": "d012",
+    "mode": "drug-id"
+   },
+   {
+    "no": 39,
+    "ref": "d025",
+    "mode": "drug-id"
+   },
+   {
+    "no": 40,
+    "ref": "d034",
+    "mode": "drug-id"
+   },
+   {
+    "no": 41,
+    "ref": "d023",
+    "mode": "drug-id"
+   },
+   {
+    "no": 42,
+    "ref": "d003",
+    "mode": "drug-id"
+   }
+  ]
+ },
+ {
+  "id": "drug-ch11",
+  "title": "약물 11~20장",
+  "kind": "drug",
+  "items": [
+   {
+    "no": 1,
+    "ref": "d046",
+    "mode": "drug-id"
+   },
+   {
+    "no": 2,
+    "ref": "d076",
+    "mode": "drug-id"
+   },
+   {
+    "no": 3,
+    "ref": "d091",
+    "mode": "drug-id"
+   },
+   {
+    "no": 4,
+    "ref": "d048",
+    "mode": "drug-id"
+   },
+   {
+    "no": 5,
+    "ref": "d085",
+    "mode": "drug-id"
+   },
+   {
+    "no": 6,
+    "ref": "d083",
+    "mode": "drug-id"
+   },
+   {
+    "no": 7,
+    "ref": "d047",
+    "mode": "drug-id"
+   },
+   {
+    "no": 8,
+    "ref": "d090",
+    "mode": "drug-id"
+   },
+   {
+    "no": 9,
+    "ref": "d088",
+    "mode": "drug-id"
+   },
+   {
+    "no": 10,
+    "ref": "d071",
+    "mode": "drug-id"
+   },
+   {
+    "no": 11,
+    "ref": "d093",
+    "mode": "drug-id"
+   },
+   {
+    "no": 12,
+    "ref": "d062",
+    "mode": "drug-id"
+   },
+   {
+    "no": 13,
+    "ref": "d053",
+    "mode": "drug-id"
+   },
+   {
+    "no": 14,
+    "ref": "d080",
+    "mode": "drug-id"
+   },
+   {
+    "no": 15,
+    "ref": "d100",
+    "mode": "drug-id"
+   },
+   {
+    "no": 16,
+    "ref": "d060",
+    "mode": "drug-id"
+   },
+   {
+    "no": 17,
+    "ref": "d045",
+    "mode": "drug-id"
+   },
+   {
+    "no": 18,
+    "ref": "d082",
+    "mode": "drug-id"
+   },
+   {
+    "no": 19,
+    "ref": "d089",
+    "mode": "drug-id"
+   },
+   {
+    "no": 20,
+    "ref": "d084",
+    "mode": "drug-id"
+   },
+   {
+    "no": 21,
+    "ref": "d095",
+    "mode": "drug-id"
+   },
+   {
+    "no": 22,
+    "ref": "d066",
+    "mode": "drug-id"
+   },
+   {
+    "no": 23,
+    "ref": "d075",
+    "mode": "drug-id"
+   },
+   {
+    "no": 24,
+    "ref": "d061",
+    "mode": "drug-id"
+   },
+   {
+    "no": 25,
+    "ref": "d057",
+    "mode": "drug-id"
+   },
+   {
+    "no": 26,
+    "ref": "d079",
+    "mode": "drug-id"
+   },
+   {
+    "no": 27,
+    "ref": "d096",
+    "mode": "drug-id"
+   },
+   {
+    "no": 28,
+    "ref": "d050",
+    "mode": "drug-id"
+   },
+   {
+    "no": 29,
+    "ref": "d065",
+    "mode": "drug-id"
+   },
+   {
+    "no": 30,
+    "ref": "d099",
+    "mode": "drug-id"
+   },
+   {
+    "no": 31,
+    "ref": "d056",
+    "mode": "drug-id"
+   },
+   {
+    "no": 32,
+    "ref": "d087",
+    "mode": "drug-id"
+   },
+   {
+    "no": 33,
+    "ref": "d059",
+    "mode": "drug-id"
+   },
+   {
+    "no": 34,
+    "ref": "d070",
+    "mode": "drug-id"
+   },
+   {
+    "no": 35,
+    "ref": "d069",
+    "mode": "drug-id"
+   },
+   {
+    "no": 36,
+    "ref": "d052",
+    "mode": "drug-id"
+   },
+   {
+    "no": 37,
+    "ref": "d077",
+    "mode": "drug-id"
+   },
+   {
+    "no": 38,
+    "ref": "d074",
+    "mode": "drug-id"
+   },
+   {
+    "no": 39,
+    "ref": "d049",
+    "mode": "drug-id"
+   },
+   {
+    "no": 40,
+    "ref": "d068",
+    "mode": "drug-id"
+   },
+   {
+    "no": 41,
+    "ref": "d094",
+    "mode": "drug-id"
+   },
+   {
+    "no": 42,
+    "ref": "d055",
+    "mode": "drug-id"
+   },
+   {
+    "no": 43,
+    "ref": "d073",
+    "mode": "drug-id"
+   },
+   {
+    "no": 44,
+    "ref": "d097",
+    "mode": "drug-id"
+   },
+   {
+    "no": 45,
+    "ref": "d054",
+    "mode": "drug-id"
+   },
+   {
+    "no": 46,
+    "ref": "d098",
+    "mode": "drug-id"
+   },
+   {
+    "no": 47,
+    "ref": "d072",
+    "mode": "drug-id"
+   },
+   {
+    "no": 48,
+    "ref": "d078",
+    "mode": "drug-id"
+   },
+   {
+    "no": 49,
+    "ref": "d067",
+    "mode": "drug-id"
+   },
+   {
+    "no": 50,
+    "ref": "d064",
+    "mode": "drug-id"
+   },
+   {
+    "no": 51,
+    "ref": "d081",
+    "mode": "drug-id"
+   },
+   {
+    "no": 52,
+    "ref": "d086",
+    "mode": "drug-id"
+   },
+   {
+    "no": 53,
+    "ref": "d058",
+    "mode": "drug-id"
+   },
+   {
+    "no": 54,
+    "ref": "d051",
+    "mode": "drug-id"
+   },
+   {
+    "no": 55,
+    "ref": "d092",
+    "mode": "drug-id"
+   },
+   {
+    "no": 56,
+    "ref": "d063",
+    "mode": "drug-id"
+   }
+  ]
+ },
+ {
+  "id": "drug-ch21",
+  "title": "약물 21~31장",
+  "kind": "drug",
+  "items": [
+   {
+    "no": 1,
+    "ref": "d106",
+    "mode": "drug-id"
+   },
+   {
+    "no": 2,
+    "ref": "d107",
+    "mode": "drug-id"
+   },
+   {
+    "no": 3,
+    "ref": "d154",
+    "mode": "drug-id"
+   },
+   {
+    "no": 4,
+    "ref": "d137",
+    "mode": "drug-id"
+   },
+   {
+    "no": 5,
+    "ref": "d128",
+    "mode": "drug-id"
+   },
+   {
+    "no": 6,
+    "ref": "d135",
+    "mode": "drug-id"
+   },
+   {
+    "no": 7,
+    "ref": "d162",
+    "mode": "drug-id"
+   },
+   {
+    "no": 8,
+    "ref": "d126",
+    "mode": "drug-id"
+   },
+   {
+    "no": 9,
+    "ref": "d114",
+    "mode": "drug-id"
+   },
+   {
+    "no": 10,
+    "ref": "d143",
+    "mode": "drug-id"
+   },
+   {
+    "no": 11,
+    "ref": "d138",
+    "mode": "drug-id"
+   },
+   {
+    "no": 12,
+    "ref": "d132",
+    "mode": "drug-id"
+   },
+   {
+    "no": 13,
+    "ref": "d113",
+    "mode": "drug-id"
+   },
+   {
+    "no": 14,
+    "ref": "d109",
+    "mode": "drug-id"
+   },
+   {
+    "no": 15,
+    "ref": "d155",
+    "mode": "drug-id"
+   },
+   {
+    "no": 16,
+    "ref": "d136",
+    "mode": "drug-id"
+   },
+   {
+    "no": 17,
+    "ref": "d117",
+    "mode": "drug-id"
+   },
+   {
+    "no": 18,
+    "ref": "d124",
+    "mode": "drug-id"
+   },
+   {
+    "no": 19,
+    "ref": "d122",
+    "mode": "drug-id"
+   },
+   {
+    "no": 20,
+    "ref": "d142",
+    "mode": "drug-id"
+   },
+   {
+    "no": 21,
+    "ref": "d110",
+    "mode": "drug-id"
+   },
+   {
+    "no": 22,
+    "ref": "d146",
+    "mode": "drug-id"
+   },
+   {
+    "no": 23,
+    "ref": "d104",
+    "mode": "drug-id"
+   },
+   {
+    "no": 24,
+    "ref": "d141",
+    "mode": "drug-id"
+   },
+   {
+    "no": 25,
+    "ref": "d152",
+    "mode": "drug-id"
+   },
+   {
+    "no": 26,
+    "ref": "d149",
+    "mode": "drug-id"
+   },
+   {
+    "no": 27,
+    "ref": "d119",
+    "mode": "drug-id"
+   },
+   {
+    "no": 28,
+    "ref": "d148",
+    "mode": "drug-id"
+   },
+   {
+    "no": 29,
+    "ref": "d150",
+    "mode": "drug-id"
+   },
+   {
+    "no": 30,
+    "ref": "d105",
+    "mode": "drug-id"
+   },
+   {
+    "no": 31,
+    "ref": "d125",
+    "mode": "drug-id"
+   },
+   {
+    "no": 32,
+    "ref": "d115",
+    "mode": "drug-id"
+   },
+   {
+    "no": 33,
+    "ref": "d147",
+    "mode": "drug-id"
+   },
+   {
+    "no": 34,
+    "ref": "d118",
+    "mode": "drug-id"
+   },
+   {
+    "no": 35,
+    "ref": "d151",
+    "mode": "drug-id"
+   },
+   {
+    "no": 36,
+    "ref": "d116",
+    "mode": "drug-id"
+   },
+   {
+    "no": 37,
+    "ref": "d129",
+    "mode": "drug-id"
+   },
+   {
+    "no": 38,
+    "ref": "d111",
+    "mode": "drug-id"
+   },
+   {
+    "no": 39,
+    "ref": "d158",
+    "mode": "drug-id"
+   },
+   {
+    "no": 40,
+    "ref": "d112",
+    "mode": "drug-id"
+   },
+   {
+    "no": 41,
+    "ref": "d120",
+    "mode": "drug-id"
+   },
+   {
+    "no": 42,
+    "ref": "d123",
+    "mode": "drug-id"
+   },
+   {
+    "no": 43,
+    "ref": "d153",
+    "mode": "drug-id"
+   },
+   {
+    "no": 44,
+    "ref": "d140",
+    "mode": "drug-id"
+   },
+   {
+    "no": 45,
+    "ref": "d145",
+    "mode": "drug-id"
+   },
+   {
+    "no": 46,
+    "ref": "d133",
+    "mode": "drug-id"
+   },
+   {
+    "no": 47,
+    "ref": "d161",
+    "mode": "drug-id"
+   },
+   {
+    "no": 48,
+    "ref": "d157",
+    "mode": "drug-id"
+   },
+   {
+    "no": 49,
+    "ref": "d159",
+    "mode": "drug-id"
+   },
+   {
+    "no": 50,
+    "ref": "d156",
+    "mode": "drug-id"
+   },
+   {
+    "no": 51,
+    "ref": "d127",
+    "mode": "drug-id"
+   },
+   {
+    "no": 52,
+    "ref": "d108",
+    "mode": "drug-id"
+   },
+   {
+    "no": 53,
+    "ref": "d139",
+    "mode": "drug-id"
+   },
+   {
+    "no": 54,
+    "ref": "d103",
+    "mode": "drug-id"
+   },
+   {
+    "no": 55,
+    "ref": "d160",
+    "mode": "drug-id"
+   },
+   {
+    "no": 56,
+    "ref": "d102",
+    "mode": "drug-id"
+   },
+   {
+    "no": 57,
+    "ref": "d131",
+    "mode": "drug-id"
+   },
+   {
+    "no": 58,
+    "ref": "d134",
+    "mode": "drug-id"
+   },
+   {
+    "no": 59,
+    "ref": "d121",
+    "mode": "drug-id"
+   },
+   {
+    "no": 60,
+    "ref": "d130",
+    "mode": "drug-id"
+   },
+   {
+    "no": 61,
+    "ref": "d144",
+    "mode": "drug-id"
+   },
+   {
+    "no": 62,
+    "ref": "d101",
+    "mode": "drug-id"
+   }
+  ]
+ }
+]

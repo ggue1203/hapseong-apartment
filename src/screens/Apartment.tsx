@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react';
 import { basics, CATEGORIES, CATEGORY_LABEL, chapters, drugById, basicById } from '../data';
 import { dayStreak, todayStr, unitState, type Unit } from '../store/progress';
 import { useProgress } from '../store/useProgress';
 import { useLayout } from '../hooks/useLayout';
 import { go } from '../nav';
 import { BasicCard, DrugCard } from '../components/ItemCard';
+import { skyFor } from '../lib/sky';
 
 type Floor = { key: string; no: number; title: string; ids: string[]; practice: Record<string, string> };
 
@@ -22,6 +23,7 @@ function Building({ name, floors, units, celebrate, onUnit }: { name: string; fl
   const moved = floors.reduce((n, f) => n + f.ids.filter(id => units[id] === 'moved').length, 0);
   return (
     <section className="building" aria-label={name}>
+      <div className="rooftop" aria-hidden><span className="antenna" /><span className="cross-sign" /></div>
       <div className="roof"><span>{name}</span><span className="roof-count">{moved}/{total} 입주</span></div>
       <div className="floors">
         {[...floors].reverse().map(f => {
@@ -40,8 +42,29 @@ function Building({ name, floors, units, celebrate, onUnit }: { name: string; fl
           );
         })}
       </div>
-      <div className="ground" />
+      <div className="lobby" aria-hidden />
     </section>
+  );
+}
+
+// 하늘 위쪽 별 자리(%): 왼쪽, 위
+const STARS: [number, number][] = [[6, 14], [14, 52], [23, 8], [31, 70], [44, 22], [57, 58], [66, 12], [74, 44], [88, 30], [95, 64]];
+
+/** 입주율에 따라 새벽 → 맑은 아침으로 밝아지는 하늘, 그 앞에 건물 */
+function Skyline({ rate, children }: { rate: number; children: ReactNode }) {
+  const s = skyFor(rate);
+  const style = { '--sky-top': s.top, '--sky-mid': s.mid, '--sky-bottom': s.bottom, '--stars': s.stars, '--sun': s.sun } as CSSProperties;
+  return (
+    <div className="skyline" style={style}>
+      <div className="sky-deco" aria-hidden>
+        <span className="sun" /><span className="moon" />
+        <span className="cloud cloud-1" /><span className="cloud cloud-2" />
+        {STARS.map(([x, y], i) => <span key={i} className="star" style={{ left: x + '%', top: y + '%' }} />)}
+      </div>
+      <p className="sky-phase">{s.phase} · 입주 {Math.round(rate * 100)}%</p>
+      {children}
+      <div className="street" aria-hidden />
+    </div>
   );
 }
 
@@ -69,6 +92,7 @@ export function Apartment() {
   const all = Object.values(units);
   const count = (s: Unit) => all.filter(x => x === s).length;
   const streak = dayStreak(progress.days, todayStr());
+  const rate = all.length ? count('moved') / all.length : 0;
   const unpaidDrug = drugFloors.flatMap(f => f.ids).filter(id => units[id] === 'unpaid').length;
   const unpaidBasic = basicFloors.flatMap(f => f.ids).filter(id => units[id] === 'unpaid').length;
 
@@ -79,7 +103,7 @@ export function Apartment() {
 
   return (
     <div className="page apartment">
-      <h1 className="page-title">합성학 아파트</h1>
+      <h1 className="page-title"><span className="brand-cross" aria-hidden />합성학 아파트</h1>
       <section className="card apt-summary">
         <div className="stats">
           <div><span className="stat-num">{count('moved')}</span><span className="stat-label">입주 완료</span></div>
@@ -96,14 +120,14 @@ export function Apartment() {
         </div>
       </section>
       {layout === 'tablet' ? (
-        <div className="buildings">{drugB}{basicB}</div>
+        <Skyline rate={rate}><div className="buildings">{drugB}{basicB}</div></Skyline>
       ) : (
         <>
           <div className="seg" role="tablist">
             <button role="tab" aria-selected={dong === 'drug'} className={`seg-item${dong === 'drug' ? ' on' : ''}`} onClick={() => setDong('drug')}>💊 약물동</button>
             <button role="tab" aria-selected={dong === 'basic'} className={`seg-item${dong === 'basic' ? ' on' : ''}`} onClick={() => setDong('basic')}>🧪 기초동</button>
           </div>
-          {dong === 'drug' ? drugB : basicB}
+          <Skyline rate={rate}>{dong === 'drug' ? drugB : basicB}</Skyline>
         </>
       )}
       <p className="muted apt-tip">층 이름을 누르면 그 층만 풀고, 창문을 누르면 그 세대를 볼 수 있어요.</p>

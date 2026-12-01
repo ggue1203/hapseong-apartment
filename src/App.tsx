@@ -12,7 +12,7 @@ export default function App() {
   return (
     <div className={`app app-${layout}`}>
       <nav className="nav" aria-label="메뉴">
-        {layout === 'tablet' && <div className="brand">합성학 아파트</div>}
+        {layout === 'tablet' && <div className="brand"><span className="brand-cross" aria-hidden />합성학 아파트</div>}
         {TABS.map(t => (
           <button key={t.id} className={`nav-item${t.id === tab ? ' on' : ''}`} onClick={() => go(t.id)} aria-current={t.id === tab ? 'page' : undefined}>
             <span className="nav-icon" aria-hidden>{t.icon}</span>

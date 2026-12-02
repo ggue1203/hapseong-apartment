@@ -18,7 +18,15 @@ function saveSeen(v: string[]) { try { localStorage.setItem(SEEN_KEY, JSON.strin
 
 const UNIT_LABEL: Record<Unit, string> = { empty: '빈집', lit: '불 켜짐', moved: '입주 완료', unpaid: '미납' };
 
-function Building({ name, floors, units, celebrate, onUnit }: { name: string; floors: Floor[]; units: Record<string, Unit>; celebrate: string[]; onUnit: (id: string) => void }) {
+function unitName(id: string): { main: string; sub?: string } {
+  const d = drugById(id);
+  if (d) return { main: d.name, sub: d.nameKo };
+  const b = basicById(id);
+  return { main: b?.name ?? id, sub: b && b.answer !== b.name ? b.answer : undefined };
+}
+
+/** 한 층 = 얇은 한 줄. 줄 전체를 누르면 그 층 시트가 열린다. */
+function Building({ name, floors, units, celebrate, onFloor }: { name: string; floors: Floor[]; units: Record<string, Unit>; celebrate: string[]; onFloor: (key: string) => void }) {
   const total = floors.reduce((n, f) => n + f.ids.length, 0);
   const moved = floors.reduce((n, f) => n + f.ids.filter(id => units[id] === 'moved').length, 0);
   return (
@@ -28,17 +36,14 @@ function Building({ name, floors, units, celebrate, onUnit }: { name: string; fl
       <div className="floors">
         {[...floors].reverse().map(f => {
           const done = f.ids.every(id => units[id] === 'moved');
+          const fm = f.ids.filter(id => units[id] === 'moved').length;
           return (
-            <div key={f.key} className={`floor${done ? ' floor-done' : ''}${celebrate.includes(f.key) ? ' floor-celebrate' : ''}`}>
-              <button className="floor-label" onClick={() => go('practice', f.practice)} title={`${f.title} 풀기`}>
-                <b>{f.no}층</b><span>{f.title}</span>{done && <span aria-label="전 세대 입주">🎉</span>}
-              </button>
-              <div className="windows">
-                {f.ids.map((id, i) => (
-                  <button key={id} className={`win win-${units[id]}`} style={{ ['--i' as string]: i }} onClick={() => onUnit(id)} aria-label={`${f.no}${String(i + 1).padStart(2, '0')}호 ${UNIT_LABEL[units[id]]}`} />
-                ))}
-              </div>
-            </div>
+            <button key={f.key} className={`floor${done ? ' floor-done' : ''}${celebrate.includes(f.key) ? ' floor-celebrate' : ''}`} onClick={() => onFloor(f.key)} aria-label={`${f.no}층 ${f.title}, ${f.ids.length}세대 중 ${fm}세대 입주`}>
+              <span className="floor-label"><b>{f.no}</b><span>{f.title}</span></span>
+              <span className="windows" aria-hidden>
+                {f.ids.map((id, i) => <i key={id} className={`win win-${units[id]}`} style={{ ['--i' as string]: i }} />)}
+              </span>
+            </button>
           );
         })}
       </div>
@@ -62,8 +67,68 @@ function Skyline({ rate, children }: { rate: number; children: ReactNode }) {
         {STARS.map(([x, y], i) => <span key={i} className="star" style={{ left: x + '%', top: y + '%' }} />)}
       </div>
       <p className="sky-phase">{s.phase} · 입주 {Math.round(rate * 100)}%</p>
+      <div className="legend" aria-label="창문 색">
+        <span><i className="win win-empty" />빈집</span><span><i className="win win-lit" />한 번</span><span><i className="win win-moved" />입주</span><span><i className="win win-unpaid" />틀림</span>
+      </div>
       {children}
       <div className="street" aria-hidden />
+    </div>
+  );
+}
+
+/** 층 시트: 세대 목록(이름) → 누르면 그 세대 카드. ▲▼로 옆 층. */
+function FloorSheet({ floors, floorKey, units, onFloor, onClose }: { floors: Floor[]; floorKey: string; units: Record<string, Unit>; onFloor: (key: string) => void; onClose: () => void }) {
+  const [unit, setUnit] = useState<string | null>(null);
+  useEffect(() => setUnit(null), [floorKey]);
+  const idx = floors.findIndex(f => f.key === floorKey);
+  const f = floors[idx];
+  const isDrug = f.key.startsWith('d');
+  const up = floors[idx + 1]?.key.startsWith(f.key[0]) ? floors[idx + 1] : undefined;
+  const down = floors[idx - 1]?.key.startsWith(f.key[0]) ? floors[idx - 1] : undefined;
+  const moved = f.ids.filter(id => units[id] === 'moved').length;
+  const d = unit ? drugById(unit) : undefined;
+  const b = unit ? basicById(unit) : undefined;
+  return (
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet floor-sheet" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={`${f.no}층 ${f.title}`}>
+        <div className="sheet-top">
+          {unit
+            ? <button className="btn-link back" onClick={() => setUnit(null)}>‹ {f.no}층</button>
+            : <div className="fs-title"><b>{isDrug ? '💊' : '🧪'} {f.no}층</b><span>{f.title}</span></div>}
+          <div className="fs-nav">
+            {!unit && <>
+              <button className="btn-link" disabled={!up} onClick={() => up && onFloor(up.key)} aria-label="위층">▲</button>
+              <button className="btn-link" disabled={!down} onClick={() => down && onFloor(down.key)} aria-label="아래층">▼</button>
+            </>}
+            <button className="btn-link" onClick={onClose} aria-label="닫기">✕</button>
+          </div>
+        </div>
+        {unit && (d || b) ? (
+          <>
+            <p className="muted fs-state">{UNIT_LABEL[units[unit]]}</p>
+            {d ? <DrugCard d={d} /> : <BasicCard b={b!} />}
+          </>
+        ) : (
+          <>
+            <button className="btn btn-primary btn-block" onClick={() => go('practice', f.practice)}>✏️ 이 층 풀기 <span className="fs-count">{moved}/{f.ids.length} 입주</span></button>
+            <ul className="unit-list">
+              {f.ids.map((id, i) => {
+                const n = unitName(id);
+                return (
+                  <li key={id}>
+                    <button className="unit-row" onClick={() => setUnit(id)}>
+                      <i className={`win win-${units[id]}`} aria-hidden />
+                      <span className="unit-no">{f.no}{String(i + 1).padStart(2, '0')}</span>
+                      <span className="unit-name">{n.main}{n.sub && <small>{n.sub}</small>}</span>
+                      <span className={`unit-state unit-state-${units[id]}`}>{UNIT_LABEL[units[id]]}</span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </>
+        )}
+      </div>
     </div>
   );
 }
@@ -72,7 +137,7 @@ export function Apartment() {
   const progress = useProgress();
   const layout = useLayout();
   const [dong, setDong] = useState<'drug' | 'basic'>('drug');
-  const [sheet, setSheet] = useState<string | null>(null);
+  const [floor, setFloor] = useState<string | null>(null);
 
   const units = useMemo(() => {
     const u: Record<string, Unit> = {};
@@ -96,23 +161,17 @@ export function Apartment() {
   const unpaidDrug = drugFloors.flatMap(f => f.ids).filter(id => units[id] === 'unpaid').length;
   const unpaidBasic = basicFloors.flatMap(f => f.ids).filter(id => units[id] === 'unpaid').length;
 
-  const drugB = <Building name="💊 약물동" floors={drugFloors} units={units} celebrate={celebrate} onUnit={setSheet} />;
-  const basicB = <Building name="🧪 기초동" floors={basicFloors} units={units} celebrate={celebrate} onUnit={setSheet} />;
-  const d = sheet ? drugById(sheet) : undefined;
-  const b = sheet ? basicById(sheet) : undefined;
+  const drugB = <Building name="💊 약물동" floors={drugFloors} units={units} celebrate={celebrate} onFloor={setFloor} />;
+  const basicB = <Building name="🧪 기초동" floors={basicFloors} units={units} celebrate={celebrate} onFloor={setFloor} />;
 
   return (
     <div className="page apartment">
-      <h1 className="page-title"><span className="brand-cross" aria-hidden />합성학 아파트</h1>
       <section className="card apt-summary">
         <div className="stats">
-          <div><span className="stat-num">{count('moved')}</span><span className="stat-label">입주 완료</span></div>
+          <div><span className="stat-num">{count('moved')}</span><span className="stat-label">입주</span></div>
           <div><span className="stat-num lit">{count('lit')}</span><span className="stat-label">불 켜짐</span></div>
           <div><span className="stat-num bad">{count('unpaid')}</span><span className="stat-label">미납</span></div>
-          <div><span className="stat-num">{streak}</span><span className="stat-label">연속 공부일</span></div>
-        </div>
-        <div className="legend">
-          <span><i className="win win-empty" />빈집</span><span><i className="win win-lit" />한 번 맞힘</span><span><i className="win win-moved" />두 번 연속(입주)</span><span><i className="win win-unpaid" />최근에 틀림</span>
+          <div><span className="stat-num">{streak}</span><span className="stat-label">연속일</span></div>
         </div>
         <div className="row">
           <button className="btn btn-primary" disabled={!unpaidDrug} onClick={() => go('practice', { scope: 'unpaid', go: '1' })}>🔦 약물 미납 {unpaidDrug}</button>
@@ -130,15 +189,8 @@ export function Apartment() {
           <Skyline rate={rate}>{dong === 'drug' ? drugB : basicB}</Skyline>
         </>
       )}
-      <p className="muted apt-tip">층 이름을 누르면 그 층만 풀고, 창문을 누르면 그 세대를 볼 수 있어요.</p>
-      {sheet && (d || b) && (
-        <div className="sheet-backdrop" onClick={() => setSheet(null)}>
-          <div className="sheet" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true">
-            <div className="sheet-top"><span className="muted">{UNIT_LABEL[units[sheet]]}</span><button className="btn-link" onClick={() => setSheet(null)} aria-label="닫기">✕</button></div>
-            {d ? <DrugCard d={d} /> : <BasicCard b={b!} />}
-          </div>
-        </div>
-      )}
+      <p className="muted apt-tip">층을 누르면 그 층 약물·구조 목록과 [이 층 풀기]가 나와요.</p>
+      {floor && <FloorSheet floors={[...drugFloors, ...basicFloors]} floorKey={floor} units={units} onFloor={setFloor} onClose={() => setFloor(null)} />}
     </div>
   );
 }
